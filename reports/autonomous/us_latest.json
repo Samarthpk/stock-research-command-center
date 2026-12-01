@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "mission_id": "20261128T040917Z-US",
+  "mission_id": "20261201T110808Z-US",
   "market": "US",
   "currency": "USD",
-  "market_session_date": "2026-11-27",
+  "market_session_date": "2026-11-30",
   "market_schedule": {
     "market": "US",
     "market_name": "United States (NYSE / NASDAQ)",
@@ -12,35 +12,20 @@
     "timezone": "America/New_York",
     "tz_abbrev": "EST",
     "is_dst": false,
-    "local_time": "2026-11-27 23:09 EST",
-    "local_time_iso": "2026-11-27T23:09:17.070681-05:00",
-    "local_date": "2026-11-27",
+    "local_time": "2026-12-01 06:08 EST",
+    "local_time_iso": "2026-12-01T06:08:08.102138-05:00",
+    "local_date": "2026-12-01",
     "is_weekend": false,
     "is_holiday": false,
     "holiday_name": null,
-    "special_session": {
-      "name": "Day After Thanksgiving (Early Close 13:00 ET)",
-      "type": "EARLY_CLOSE",
-      "open_hm": [
-        9,
-        30
-      ],
-      "close_hm": [
-        13,
-        0
-      ],
-      "post_close_hm": [
-        13,
-        15
-      ]
-    },
+    "special_session": null,
     "is_trading_day": true,
     "is_open_now": false,
-    "market_phase": "POST_CLOSE",
-    "ready_for_post_close_run": true,
-    "latest_completed_session": "2026-11-27"
+    "market_phase": "PRE_MARKET",
+    "ready_for_post_close_run": false,
+    "latest_completed_session": "2026-11-30"
   },
-  "started_at": "2026-11-28T04:09:17.071969+00:00",
+  "started_at": "2026-12-01T11:08:08.103158+00:00",
   "data_policy": "historical and public sources; native currencies preserved (USD/INR); no trading",
   "symbols": [
     "AAPL",
@@ -77,19 +62,19 @@
         "isin": null,
         "nse_bse_interchangeable": false
       },
-      "started_at": "2026-11-28T04:09:17.531933+00:00",
+      "started_at": "2026-12-01T11:08:08.457730+00:00",
       "agents": {
         "news": {
           "status": "COMPLETE",
-          "at": "2026-11-28T04:09:17.882391+00:00"
+          "at": "2026-12-01T11:08:08.812327+00:00"
         },
         "filings": {
           "status": "COMPLETE",
-          "at": "2026-11-28T04:09:18.001204+00:00"
+          "at": "2026-12-01T11:08:09.035317+00:00"
         },
         "fundamentals": {
           "status": "COMPLETE",
-          "at": "2026-11-28T04:09:18.202302+00:00"
+          "at": "2026-12-01T11:08:09.335045+00:00"
         },
         "market_data": {
           "status": "COMPLETE",
@@ -109,10 +94,10 @@
       "news": [
         {
           "source": "Google News RSS (headline only)",
-          "title": "Apple Inc. (AAPL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TSWlVaERqVVBsb2hTVzZaa3l2bkpRTGZVT0lzaGo2TDNNRzVKMkttcFRXV2U1T1RDLVBLNktsRmxVcTNtbXpmTGFLUHdsT3VmR1E?oc=5",
-          "published": "Thu, 26 Nov 2026 01:02:14 GMT",
-          "retrieved_at": "2026-11-28T04:09:17.882295+00:00",
+          "title": "Apple Stock Has 3 Things Going for It in 2027. Here\u2019s My Price Target - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSUhjckIzQThzNXJUVXhqNzRLVUp1eEhsY1p2VDVNTGhOblRmOFJxXzRKV09wZkFhbmF1U3JIaEsxclB4Y0Fwc0RiajhCMGJDanpSbEVZdGg1SlhaNy1VNGxaTWJKU1RnUmdPSFMxdkxSYkFXb2F3azV3TGdlVVhDT1pmQldxVklzTXJiR3E2bVppNkQzeVE?oc=5",
+          "published": "Tue, 24 Nov 2026 17:03:57 GMT",
+          "retrieved_at": "2026-12-01T11:08:08.812260+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         },
@@ -121,43 +106,43 @@
           "title": "What Changed In Apple Stock\u2019s Story? - Trefis",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcEVVdkd3OHBjVmhXRHRHaVJ2WHR3ZElLN0gxS1p5MVM3dlYxWlZFMmYtb3dIdkZXRnktcVBORG9QdVpoVmhxTklQRy1sY2ltdW9ySk11dTdaVHptUlJDUWNqN3dKNnpmRlFicEktZGNfc3ZGWkRmbkVveXRlQ2NhR2tZU21ZeHVBV1o4V1kwaDVycS1vdGswQTlyVnU?oc=5",
           "published": "Tue, 24 Nov 2026 11:18:49 GMT",
-          "retrieved_at": "2026-11-28T04:09:17.882336+00:00",
+          "retrieved_at": "2026-12-01T11:08:08.812294+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         },
         {
           "source": "Google News RSS (headline only)",
-          "title": "Apple Inc. (AAPL) stock price, news, quote and history - Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RekFrNTdjZWx5T0FxTHdGWE9RWlJEakdYdWtNRkJNOGdka3FSdkdwWEgzYUgtanJUb0llSVdZdW5QTE9Mb3pPUGI0LV9jcXpvRVE?oc=5",
-          "published": "Wed, 25 Nov 2026 19:28:29 GMT",
-          "retrieved_at": "2026-11-28T04:09:17.882345+00:00",
+          "title": "Apple Is Beating the Rest of the \"Magnificent Seven\" in 2026. Can It Do It Again in 2027? - Webull",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1RczlIUXgtOEJQdFV2YkViWXRDc1hzdGNabkMxNmEtSGdPblp6SFdIcURyV04xZHlaNS1HejkzNURjUlBYUnlpSGxuaUMyMmNJX290dnZ3SGg?oc=5",
+          "published": "Sat, 28 Nov 2026 03:22:59 GMT",
+          "retrieved_at": "2026-12-01T11:08:08.812301+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         },
         {
           "source": "Google News RSS (headline only)",
-          "title": "Apple Stock Has Run Too Far - Barchart.com",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5EZy1ZeEhpMnQ0aXBTRXdQOXMxMkY2dTNuN0UzeXRkZzBiQWFWUHp2VEstSWJkYUo5S2RhaEZkVWRzQzQtVUhYTkkybDZEX3o0b1JaRUtIZzFzb3VCelhmSE9uNHAyajZFQk1lam13WnI2bmU5Tmd0UzlzNA?oc=5",
-          "published": "Fri, 27 Nov 2026 14:00:02 GMT",
-          "retrieved_at": "2026-11-28T04:09:17.882351+00:00",
+          "title": "Apple Is Beating the Rest of the \"Magnificent Seven\" in 2026. Can It Do It Again in 2027? - The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQ3ExdmNON0dtWE44VGhyTVVsNEJYWnV0X2E4aVBjdzJKUlZyLXQwS3pNRDBPRFF4aUlwcUpNcHR0QWZzSXNrNzQ0RHVCV1A0X0tzcm5lNWNhd0hfMEVBaGlTMFFnSDdJdVA3bkFBTmV3ZnAtczNDZkJtMjk5SXdDSjBTYkpyN0NuakdnMVhXcjZBOTUtT1ktQUw4RzFfY0NPTVRYc1ZyMHQtZTF5S3JIcmQ0VVMyajFIZ04tTy04Y1NBMjNIYkxn?oc=5",
+          "published": "Sat, 28 Nov 2026 00:59:00 GMT",
+          "retrieved_at": "2026-12-01T11:08:08.812306+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         },
         {
           "source": "Google News RSS (headline only)",
-          "title": "Apple Stock Has 3 Things Going for It in 2027. Here\u2019s My Price Target - 24/7 Wall St.",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd3Q4bDB2UEZPeThmaDdXeHBJNm8wcUU3ZzJmeWFTZTItV3lCeVVqQ1Bpanp6R3Y1SzlYZTN1M05PdGV6SFZBWU5JLWtvdGtfMlBGMHNMa1NwemRheFJPaVRUa09rQ3pJNVlxMGxWYkw0QzlDRXNGeU5jQXRjRHBHQ0toeTYtNTBQM1VOem9XeGNsUkxCUE0tanRpdHVJVDF0S21LcjVZWE9NY1hGRzQxVQ?oc=5",
-          "published": "Tue, 24 Nov 2026 17:03:00 GMT",
-          "retrieved_at": "2026-11-28T04:09:17.882357+00:00",
+          "title": "Apple, Amgen Lead 5 Dow Jones Stocks Holding In Or Near Buy Zones - Investor's Business Daily",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeWFZTUlUckVQb3hXd0RLdG9xT1d0Wmtqdlh3akJOVW5sc0wyUXdTRlloR0JwS2VJdnItWWxadW5vYVFDUG5vN0JOb1pFMFBIaElfMVA2SEpKVWFKWGNaX3libnpmQXRfMl9xWHVoLU5VelBSSGpwTnVZNGMtRU8xcF9xUFhGUkJZR19PZkNpN0ZuemJNNm44?oc=5",
+          "published": "Mon, 30 Nov 2026 16:01:00 GMT",
+          "retrieved_at": "2026-12-01T11:08:08.812310+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         },
         {
           "source": "Google News RSS (headline only)",
-          "title": "Apple Stock Defies AI Selloff: Is It the Market's Safe Haven? - BeInCrypto",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82a01DUHNCbGVoR3dxYWlCa2c3ZXNUdVFkVmV2MkFYWV9kVExUeDhFRWthMUJhOG1qOElLZjAzV3I2SFlwbk5LbFF1ZHpxV2gzSjZyVFo5N3hVc21YSzV1d0F0enFpd0c2?oc=5",
-          "published": "Fri, 27 Nov 2026 07:15:45 GMT",
-          "retrieved_at": "2026-11-28T04:09:17.882361+00:00",
+          "title": "Apple\u2019s COO Has Now Filed to Sell $39 Million of Stock in 3 Days - 24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcFNoc2twV1pkNXpJNnFfWFNXcjU3MkRYZ3pjbHhqaTNxb0tnS2R4Mk1zYUJGQjhYakJ0SjZ6TWloNDJJQkhwQlJic2ZxS3hTTkFuMFQ1SlZLQU5zblJvNEpsRjQ3QXVRejJiZVpheVp3eVd6RlFEdDFabVNnY1FRV3gwbGxkRmxlM1JfWUNab21Xc1BZdjFRQlB6WVJTcm44WW91bkdGcFVYUQ?oc=5",
+          "published": "Sat, 28 Nov 2026 12:18:00 GMT",
+          "retrieved_at": "2026-12-01T11:08:08.812313+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         }
@@ -171,7 +156,7 @@
             "title": "8-K \u2014 Apple Inc.",
             "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126042798/ef20085077_8k.htm",
             "published": "2026-11-09",
-            "retrieved_at": "2026-11-28T04:09:18.000979+00:00",
+            "retrieved_at": "2026-12-01T11:08:09.035199+00:00",
             "summary": "Official SEC EDGAR 8-K filing metadata (Accn: 0001140361-26-042798 | Period End: 2026-11-05 | 8-K Items: 8.01,9.01); full narrative document not parsed",
             "form": "8-K",
             "accession_number": "0001140361-26-042798",
@@ -186,7 +171,7 @@
             "title": "10-K \u2014 Apple Inc.",
             "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
             "published": "2026-11-03",
-            "retrieved_at": "2026-11-28T04:09:18.001026+00:00",
+            "retrieved_at": "2026-12-01T11:08:09.035223+00:00",
             "summary": "Official SEC EDGAR 10-K filing metadata (Accn: 0000320193-26-000026 | Period End: 2026-09-26); full narrative document not parsed",
             "form": "10-K",
             "accession_number": "0000320193-26-000026",
@@ -201,7 +186,7 @@
             "title": "8-K \u2014 Apple Inc.",
             "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/aapl-20261102.htm",
             "published": "2026-11-02",
-            "retrieved_at": "2026-11-28T04:09:18.001040+00:00",
+            "retrieved_at": "2026-12-01T11:08:09.035233+00:00",
             "summary": "Official SEC EDGAR 8-K filing metadata (Accn: 0000320193-26-000024 | Period End: 2026-11-02 | 8-K Items: 2.02,9.01); full narrative document not parsed",
             "form": "8-K",
             "accession_number": "0000320193-26-000024",
@@ -216,7 +201,7 @@
             "title": "10-Q \u2014 Apple Inc.",
             "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm",
             "published": "2026-07-31",
-            "retrieved_at": "2026-11-28T04:09:18.001053+00:00",
+            "retrieved_at": "2026-12-01T11:08:09.035240+00:00",
             "summary": "Official SEC EDGAR 10-Q filing metadata (Accn: 0000320193-26-000020 | Period End: 2026-06-27); full narrative document not parsed",
             "form": "10-Q",
             "accession_number": "0000320193-26-000020",
@@ -231,7 +216,7 @@
             "title": "8-K \u2014 Apple Inc.",
             "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000018/aapl-20260730.htm",
             "published": "2026-07-30",
-            "retrieved_at": "2026-11-28T04:09:18.001063+00:00",
+            "retrieved_at": "2026-12-01T11:08:09.035245+00:00",
             "summary": "Official SEC EDGAR 8-K filing metadata (Accn: 0000320193-26-000018 | Period End: 2026-07-30 | 8-K Items: 2.02,9.01); full narrative document not parsed",
             "form": "8-K",
             "accession_number": "0000320193-26-000018",
@@ -246,7 +231,7 @@
             "title": "10-Q \u2014 Apple Inc.",
             "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000013/aapl-20260328.htm",
             "published": "2026-05-01",
-            "retrieved_at": "2026-11-28T04:09:18.001073+00:00",
+            "retrieved_at": "2026-12-01T11:08:09.035249+00:00",
             "summary": "Official SEC EDGAR 10-Q filing metadata (Accn: 0000320193-26-000013 | Period End: 2026-03-28); full narrative document not parsed",
             "form": "10-Q",
             "accession_number": "0000320193-26-000013",
@@ -365,21 +350,21 @@
         "price_basis": "UNADJUSTED_DAILY_OHLCV (Alpha Vantage TIME_SERIES_DAILY)",
         "ohlcv_verified": true,
         "latest_ohlcv": {
-          "open": 358.21,
-          "high": 359.5,
-          "low": 355.64,
-          "close": 358.54,
-          "volume": 22683910
+          "open": 359.045,
+          "high": 359.44,
+          "low": 352.11,
+          "close": 354.0,
+          "volume": 62214861
         },
-        "as_of": "2026-11-27",
-        "close": 358.54,
-        "ma20": 349.153,
-        "ma50": 343.4759,
-        "return20_pct": 2.76,
-        "volatility_pct": 28.86,
+        "as_of": "2026-11-30",
+        "close": 354.0,
+        "ma20": 349.6215,
+        "ma50": 343.8333,
+        "return20_pct": 2.719,
+        "volatility_pct": 28.36,
         "trend": "POSITIVE",
         "source_url": "https://www.alphavantage.co/documentation/",
-        "retrieved_at": "2026-11-28T04:09:17.508637+00:00",
+        "retrieved_at": "2026-12-01T11:08:08.445967+00:00",
         "is_realtime": false
       },
       "quality": "PRIMARY_EVIDENCE_PRESENT",
@@ -392,13 +377,13 @@
         "reason": "Historical moving-average trend (USD) backed by verified primary filings and official financial metrics; not investment advice",
         "market": "US",
         "currency": "USD",
-        "as_of": "2026-11-27",
+        "as_of": "2026-11-30",
         "evidence_count": 8,
         "evidence_citations": [
           {
             "type": "market_data",
             "title": "Alpha Vantage Daily OHLCV Close (AAPL)",
-            "as_of": "2026-11-27",
+            "as_of": "2026-11-30",
             "url": "https://www.alphavantage.co/documentation/"
           },
           {
@@ -427,9 +412,9 @@
           },
           {
             "type": "headline_discovery",
-            "title": "Apple Inc. (AAPL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "as_of": "Thu, 26 Nov 2026 01:02:14 GMT",
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TSWlVaERqVVBsb2hTVzZaa3l2bkpRTGZVT0lzaGo2TDNNRzVKMkttcFRXV2U1T1RDLVBLNktsRmxVcTNtbXpmTGFLUHdsT3VmR1E?oc=5"
+            "title": "Apple Stock Has 3 Things Going for It in 2027. Here\u2019s My Price Target - Yahoo Finance",
+            "as_of": "Tue, 24 Nov 2026 17:03:57 GMT",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSUhjckIzQThzNXJUVXhqNzRLVUp1eEhsY1p2VDVNTGhOblRmOFJxXzRKV09wZkFhbmF1U3JIaEsxclB4Y0Fwc0RiajhCMGJDanpSbEVZdGg1SlhaNy1VNGxaTWJKU1RnUmdPSFMxdkxSYkFXb2F3azV3TGdlVVhDT1pmQldxVklzTXJiR3E2bVppNkQzeVE?oc=5"
           },
           {
             "type": "headline_discovery",
@@ -439,9 +424,9 @@
           },
           {
             "type": "headline_discovery",
-            "title": "Apple Inc. (AAPL) stock price, news, quote and history - Yahoo Finance UK",
-            "as_of": "Wed, 25 Nov 2026 19:28:29 GMT",
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RekFrNTdjZWx5T0FxTHdGWE9RWlJEakdYdWtNRkJNOGdka3FSdkdwWEgzYUgtanJUb0llSVdZdW5QTE9Mb3pPUGI0LV9jcXpvRVE?oc=5"
+            "title": "Apple Is Beating the Rest of the \"Magnificent Seven\" in 2026. Can It Do It Again in 2027? - Webull",
+            "as_of": "Sat, 28 Nov 2026 03:22:59 GMT",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1RczlIUXgtOEJQdFV2YkViWXRDc1hzdGNabkMxNmEtSGdPblp6SFdIcURyV04xZHlaNS1HejkzNURjUlBYUnlpSGxuaUMyMmNJX290dnZ3SGg?oc=5"
           }
         ],
         "uncertainty": "Historical end-of-day technicals (USD) and point-in-time reported accounting facts only; no forward earnings estimates or valuation multiples are fabricated."
@@ -455,19 +440,19 @@
       "pillars": {
         "technical": {
           "status": "VERIFIED_HISTORICAL_OHLCV",
-          "as_of": "2026-11-27",
+          "as_of": "2026-11-30",
           "currency": "USD",
-          "close_formatted": "USD $358.54",
-          "ma20_formatted": "USD $349.15",
-          "ma50_formatted": "USD $343.48",
-          "return20_pct": 2.76,
+          "close_formatted": "USD $354.00",
+          "ma20_formatted": "USD $349.62",
+          "ma50_formatted": "USD $343.83",
+          "return20_pct": 2.719,
           "trend": "POSITIVE",
           "latest_ohlcv": {
-            "open": 358.21,
-            "high": 359.5,
-            "low": 355.64,
-            "close": 358.54,
-            "volume": 22683910
+            "open": 359.045,
+            "high": 359.44,
+            "low": 352.11,
+            "close": 354.0,
+            "volume": 62214861
           }
         },
         "fundamental": {
@@ -578,11 +563,11 @@
         "sentiment": {
           "status": "HEADLINE_DISCOVERY_ONLY",
           "headlines_count": 6,
-          "latest_published": "Thu, 26 Nov 2026 01:02:14 GMT",
+          "latest_published": "Tue, 24 Nov 2026 17:03:57 GMT",
           "note": "Company-filtered RSS headlines indicate topic activity only; article claims are unverified and never used alone to rank stocks."
         },
         "risk": {
-          "annualized_volatility_20d_pct": 28.86,
+          "annualized_volatility_20d_pct": 28.36,
           "data_quality_tier": "PRIMARY_EVIDENCE_PRESENT",
           "research_outcome": "COMPLETE",
           "uncertainties": []
@@ -591,19 +576,19 @@
       "five_pillar_summary": {
         "technical": {
           "status": "VERIFIED_HISTORICAL_OHLCV",
-          "as_of": "2026-11-27",
+          "as_of": "2026-11-30",
           "currency": "USD",
-          "close_formatted": "USD $358.54",
-          "ma20_formatted": "USD $349.15",
-          "ma50_formatted": "USD $343.48",
-          "return20_pct": 2.76,
+          "close_formatted": "USD $354.00",
+          "ma20_formatted": "USD $349.62",
+          "ma50_formatted": "USD $343.83",
+          "return20_pct": 2.719,
           "trend": "POSITIVE",
           "latest_ohlcv": {
-            "open": 358.21,
-            "high": 359.5,
-            "low": 355.64,
-            "close": 358.54,
-            "volume": 22683910
+            "open": 359.045,
+            "high": 359.44,
+            "low": 352.11,
+            "close": 354.0,
+            "volume": 62214861
           }
         },
         "fundamental": {
@@ -714,17 +699,17 @@
         "sentiment": {
           "status": "HEADLINE_DISCOVERY_ONLY",
           "headlines_count": 6,
-          "latest_published": "Thu, 26 Nov 2026 01:02:14 GMT",
+          "latest_published": "Tue, 24 Nov 2026 17:03:57 GMT",
           "note": "Company-filtered RSS headlines indicate topic activity only; article claims are unverified and never used alone to rank stocks."
         },
         "risk": {
-          "annualized_volatility_20d_pct": 28.86,
+          "annualized_volatility_20d_pct": 28.36,
           "data_quality_tier": "PRIMARY_EVIDENCE_PRESENT",
           "research_outcome": "COMPLETE",
           "uncertainties": []
         }
       },
-      "finished_at": "2026-11-28T04:09:18.202482+00:00"
+      "finished_at": "2026-12-01T11:08:09.335212+00:00"
     },
     {
       "ticker": "MSFT",
@@ -752,19 +737,19 @@
         "isin": null,
         "nse_bse_interchangeable": false
       },
-      "started_at": "2026-11-28T04:09:19.977092+00:00",
+      "started_at": "2026-12-01T11:08:11.184862+00:00",
       "agents": {
         "news": {
           "status": "COMPLETE",
-          "at": "2026-11-28T04:09:20.338423+00:00"
+          "at": "2026-12-01T11:08:11.555119+00:00"
         },
         "filings": {
           "status": "COMPLETE",
-          "at": "2026-11-28T04:09:20.402428+00:00"
+          "at": "2026-12-01T11:08:11.732179+00:00"
         },
         "fundamentals": {
           "status": "COMPLETE",
-          "at": "2026-11-28T04:09:20.641396+00:00"
+          "at": "2026-12-01T11:08:11.953188+00:00"
         },
         "market_data": {
           "status": "COMPLETE",
@@ -787,16 +772,16 @@
           "title": "Why Is Microsoft (MSFT) Down 7.6% Since Last Earnings Report? - Yahoo Finance",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNHFVMmZSRUw3SnZ0YmZrQmlXcjFOWFQ5bi10U1pKSlR3ZlZYNWN3dkZZSnh5bHJlX2xSaFJvdWR1WW9xcjAxTXZ4U0NKcDFGaXAxZHo3aHJrQ3VkUmJwdmY5YnZpTkJLYlV4d2g3aG5kS1NHTzFKTVJSb0JtMWFBT1ZwMjBVVWtzX2lqbHZmMDlWTnV0?oc=5",
           "published": "Fri, 27 Nov 2026 15:30:27 GMT",
-          "retrieved_at": "2026-11-28T04:09:20.338341+00:00",
+          "retrieved_at": "2026-12-01T11:08:11.555067+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         },
         {
           "source": "Google News RSS (headline only)",
-          "title": "Microsoft (NasdaqGS:MSFT) Stock Forecast & Analyst Predictions - Simply Wall St",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE43aFRLX2kycEp5MDJvbkQtMVBjTDdXSVlCWlVCNER5elNWVVN1NV9EU0FPTkU4RVF6cG9VWVVrWXRSOFZFdWd4MGp3eGRRZ2hFbVNhb3hPNEp0aU1Fbzc4X2NISFdXRVo0NDVVb1Y2MkNwMjhhTVJVSg?oc=5",
-          "published": "Tue, 24 Nov 2026 08:00:00 GMT",
-          "retrieved_at": "2026-11-28T04:09:20.338377+00:00",
+          "title": "MSFT News | MICROSOFT CORP (NASDAQ:MSFT) - ChartMill",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZWXR3V2FDeGoxTld2ZkppTVVoVXR2Q0xOLVR2Tnk2TjloWGtUMGV0cmZUd2tTX3hzSUtIVGVvNlA4YlRBUllmWjFRY2MtSG0tS0wya0RuMzFJdnc?oc=5",
+          "published": "Sat, 28 Nov 2026 03:00:05 GMT",
+          "retrieved_at": "2026-12-01T11:08:11.555087+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         },
@@ -805,34 +790,34 @@
           "title": "Microsoft beats earnings estimates and lifts dividend: Can MSFT sustain gains? - Traders Union",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONWdLNmU3ckxKNHE2MUk5ZFdyZ0p1cmlRcjhsUHI4YktvcWN3S2wtb09nT0pZdElRMnVUa3Ewc3FoMU1FTGkzd2FuSlNIVEN0UVVyREFpejFmdTBBSEg1eDdLY2ZjZDljdGNzeVRqVkc3VmtCUkNLRnd0azlXc1hOaGlKNU1ON0lLOUNJTTdGU01tQjNrOWc?oc=5",
           "published": "Tue, 24 Nov 2026 14:12:43 GMT",
-          "retrieved_at": "2026-11-28T04:09:20.338383+00:00",
+          "retrieved_at": "2026-12-01T11:08:11.555091+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         },
         {
           "source": "Google News RSS (headline only)",
-          "title": "SpaceX Could Hit Microsoft-Scale Revenue in 2027\u2014Then the Math and Mechanics Get Murky - 24/7 Wall St.",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRFdDNXp3U3NQYTVxMm1QZzRzZzJoTnhmaHh1d0tBVXh0QUFxRzMydDZJc0lSbnl2dTVVMkM1Ti1WVEpkZm0yMjkwTXJERmVydENoTTNXOExHcjctMVNGMG5oeDRRcGVLWm16UUwxQ082Wk9Sc01hcmNGVC1UUHprTUFPYnh1NlNaVUphVVp6TmVTS2xpcFNJeUdXMmpKZXhCWU9ZZjBBRVlWZm9abXRLNHQ2Z2JxMHlXRFFIOExOUzZtRWhERlMxazZn?oc=5",
-          "published": "Mon, 23 Nov 2026 15:45:00 GMT",
-          "retrieved_at": "2026-11-28T04:09:20.338388+00:00",
+          "title": "Is Trending Stock Microsoft Corporation (MSFT) a Buy Now? - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOczhLNHJyVmVxRGtOVUFpd1VOclc2TWpZNDY0WkNOXzZ0VnB1dEdQU0lEZi1ySGdJUEVqdUdSbDc5eEgzNm5LRFdlNmZWNEtueTRMQkxXTXdEMW1PVHNLbGZhbF9YWW0yNEJLaWxzNzJjTmZDOXljUnk1V1ppaXl3dGNvd05ZdktieHM5czllWkphUE1TZEJ6R0Vxc080NWZweEctVEkxazlmUQ?oc=5",
+          "published": "Tue, 24 Nov 2026 13:00:05 GMT",
+          "retrieved_at": "2026-12-01T11:08:11.555094+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         },
         {
           "source": "Google News RSS (headline only)",
-          "title": "Is Microsoft Stock Worth Owning as AI Capex Weighs on Free Cash Flow? - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYTFrRzFPS2FrbHk2TjJGR1NvdDd5eGFyd1o3bjY1blFYU045bElKUGQwUHpNWHh5SEszU0p2SkwtS1VDUE8zdWY5aFhvaWQ3ZHV4T0tWOXR0U3FjTndpM1RMQTRNZjk1My04OGFMTW9HejRVcWdkR2RoOC0wZGFkQzNOZ3FrSml5OVNzZ2JnajBGRlZzOWRPWmF5dlRONm9MTDQyb2ZHUGdSenB4T3psNlZUb0cxeTVvSFFjaEVZOERadw?oc=5",
-          "published": "Wed, 25 Nov 2026 12:40:00 GMT",
-          "retrieved_at": "2026-11-28T04:09:20.338393+00:00",
+          "title": "Microsoft: The CapEx Is Turning Into $196 Billion Of Cash From Operations - Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQWFJd3hGSlp5YnRSeEhtQ2ZxMDlvc1FkN01BY3VnVnI4UnRYdGNpcThjWks0UFhxazA1cnd2X1pkRUVmOTZjb2QyNGtLRlE3VWtTQmJrYjFSYUpLd2Q1LVVydE5BZVh5REVLQzJmY1FUTGxscWlUOGJWZ3dxRzI0WXdrQUU3TWJtbXNTX3NpaE9WMEh0VEpNR2Y1aldIRHhmdHVDcGxKWjNVanBIcVZCTmlR?oc=5",
+          "published": "Sun, 29 Nov 2026 13:30:00 GMT",
+          "retrieved_at": "2026-12-01T11:08:11.555098+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         },
         {
           "source": "Google News RSS (headline only)",
-          "title": "Can Microsoft Stock Sustain Margins as AI Data Center Spending Climbs? - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOR1ZJZlljaHdDZVFSMVlmanM0SV9PTjk0ZFlOc1FCZnNJSDVZUGRaVENxLXBIVkFhRjIteUdoRHVoWHJKQzEzTWRJQzZyREJGWE1kRkpOWWtyU1V2SmxuQTRuMUZSVnAtdDJBS1VvQTRkWEN6STlCMXg2YkZmNEx4aFloQkZUREhVQW05ZVYtOF9NZ1BLRTNfLTJVdGJpY3JrYU53S0g0RXNySUNGZmxmUUtCMmI1LUVYMDNxWmtJYl9obDRQamxvd1E5MDhjRWlyLXo0REJIeFp0SW9SRy1aVE9Jc0RJTGY2bmc?oc=5",
-          "published": "Fri, 27 Nov 2026 14:14:38 GMT",
-          "retrieved_at": "2026-11-28T04:09:20.338397+00:00",
+          "title": "Amazon Is Coming for the Office Franchise. Buy, Sell or Hold Microsoft Now? - 24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY3g0dFB4aklTaHhXOHduejViaDJEV1MxeDlRVGZkZ2l0OG56TGgzcDFaVXBZNENpdVB6bGY2NG5zcDBvYTZmWDJVcDNYLUFSYXJHT2NJRUo1T01ZTHpaRWQ2V0pqc3lSR1dqVXllOFFuSHVWNVptMDFpdmVpWjlPdFh5c003VnRxcHpJR3Izdmk4MXBfc25lYVN6Nms1TjZ5d2ZpSHg0bG9YUmxKTXJxaGRlZlZNNTg?oc=5",
+          "published": "Mon, 30 Nov 2026 12:03:00 GMT",
+          "retrieved_at": "2026-12-01T11:08:11.555101+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         }
@@ -846,7 +831,7 @@
             "title": "8-K \u2014 MICROSOFT CORP",
             "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526448357/d177209d8k.htm",
             "published": "2026-11-05",
-            "retrieved_at": "2026-11-28T04:09:20.402279+00:00",
+            "retrieved_at": "2026-12-01T11:08:11.732072+00:00",
             "summary": "Official SEC EDGAR 8-K filing metadata (Accn: 0001193125-26-448357 | Period End: 2026-11-04 | 8-K Items: 5.02); full narrative document not parsed",
             "form": "8-K",
             "accession_number": "0001193125-26-448357",
@@ -861,7 +846,7 @@
             "title": "8-K \u2014 MICROSOFT CORP",
             "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526447173/d178557d8k.htm",
             "published": "2026-11-04",
-            "retrieved_at": "2026-11-28T04:09:20.402307+00:00",
+            "retrieved_at": "2026-12-01T11:08:11.732095+00:00",
             "summary": "Official SEC EDGAR 8-K filing metadata (Accn: 0001193125-26-447173 | Period End: 2026-10-29 | 8-K Items: 8.01,9.01); full narrative document not parsed",
             "form": "8-K",
             "accession_number": "0001193125-26-447173",
@@ -876,7 +861,7 @@
             "title": "8-K \u2014 MICROSOFT CORP",
             "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436149/msft-20261028.htm",
             "published": "2026-10-28",
-            "retrieved_at": "2026-11-28T04:09:20.402317+00:00",
+            "retrieved_at": "2026-12-01T11:08:11.732102+00:00",
             "summary": "Official SEC EDGAR 8-K filing metadata (Accn: 0001193125-26-436149 | Period End: 2026-10-28 | 8-K Items: 8.01,9.01); full narrative document not parsed",
             "form": "8-K",
             "accession_number": "0001193125-26-436149",
@@ -891,7 +876,7 @@
             "title": "10-Q \u2014 MICROSOFT CORP",
             "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
             "published": "2026-10-28",
-            "retrieved_at": "2026-11-28T04:09:20.402325+00:00",
+            "retrieved_at": "2026-12-01T11:08:11.732107+00:00",
             "summary": "Official SEC EDGAR 10-Q filing metadata (Accn: 0001193125-26-436133 | Period End: 2026-09-30); full narrative document not parsed",
             "form": "10-Q",
             "accession_number": "0001193125-26-436133",
@@ -906,7 +891,7 @@
             "title": "8-K \u2014 MICROSOFT CORP",
             "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436122/msft-20261028.htm",
             "published": "2026-10-28",
-            "retrieved_at": "2026-11-28T04:09:20.402331+00:00",
+            "retrieved_at": "2026-12-01T11:08:11.732112+00:00",
             "summary": "Official SEC EDGAR 8-K filing metadata (Accn: 0001193125-26-436122 | Period End: 2026-10-28 | 8-K Items: 2.02,9.01); full narrative document not parsed",
             "form": "8-K",
             "accession_number": "0001193125-26-436122",
@@ -921,7 +906,7 @@
             "title": "8-K \u2014 MICROSOFT CORP",
             "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526380280/d291965d8k.htm",
             "published": "2026-09-02",
-            "retrieved_at": "2026-11-28T04:09:20.402340+00:00",
+            "retrieved_at": "2026-12-01T11:08:11.732118+00:00",
             "summary": "Official SEC EDGAR 8-K filing metadata (Accn: 0001193125-26-380280 | Period End: 2026-09-02 | 8-K Items: 7.01,9.01); full narrative document not parsed",
             "form": "8-K",
             "accession_number": "0001193125-26-380280",
@@ -1040,21 +1025,21 @@
         "price_basis": "UNADJUSTED_DAILY_OHLCV (Alpha Vantage TIME_SERIES_DAILY)",
         "ohlcv_verified": true,
         "latest_ohlcv": {
-          "open": 499.755,
-          "high": 500.465,
-          "low": 488.83,
-          "close": 492.85,
-          "volume": 12489428
+          "open": 494.0,
+          "high": 495.9,
+          "low": 485.79,
+          "close": 487.2,
+          "volume": 40284347
         },
-        "as_of": "2026-11-27",
-        "close": 492.85,
-        "ma20": 515.2727,
-        "ma50": 519.4531,
-        "return20_pct": -7.034,
-        "volatility_pct": 39.85,
+        "as_of": "2026-11-30",
+        "close": 487.2,
+        "ma20": 513.5372,
+        "ma50": 519.3215,
+        "return20_pct": -6.651,
+        "volatility_pct": 38.79,
         "trend": "NEGATIVE",
         "source_url": "https://www.alphavantage.co/documentation/",
-        "retrieved_at": "2026-11-28T04:09:19.976343+00:00",
+        "retrieved_at": "2026-12-01T11:08:11.184203+00:00",
         "is_realtime": false
       },
       "quality": "PRIMARY_EVIDENCE_PRESENT",
@@ -1067,13 +1052,13 @@
         "reason": "Historical moving-average trend (USD) backed by verified primary filings and official financial metrics; not investment advice",
         "market": "US",
         "currency": "USD",
-        "as_of": "2026-11-27",
+        "as_of": "2026-11-30",
         "evidence_count": 8,
         "evidence_citations": [
           {
             "type": "market_data",
             "title": "Alpha Vantage Daily OHLCV Close (MSFT)",
-            "as_of": "2026-11-27",
+            "as_of": "2026-11-30",
             "url": "https://www.alphavantage.co/documentation/"
           },
           {
@@ -1108,9 +1093,9 @@
           },
           {
             "type": "headline_discovery",
-            "title": "Microsoft (NasdaqGS:MSFT) Stock Forecast & Analyst Predictions - Simply Wall St",
-            "as_of": "Tue, 24 Nov 2026 08:00:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE43aFRLX2kycEp5MDJvbkQtMVBjTDdXSVlCWlVCNER5elNWVVN1NV9EU0FPTkU4RVF6cG9VWVVrWXRSOFZFdWd4MGp3eGRRZ2hFbVNhb3hPNEp0aU1Fbzc4X2NISFdXRVo0NDVVb1Y2MkNwMjhhTVJVSg?oc=5"
+            "title": "MSFT News | MICROSOFT CORP (NASDAQ:MSFT) - ChartMill",
+            "as_of": "Sat, 28 Nov 2026 03:00:05 GMT",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZWXR3V2FDeGoxTld2ZkppTVVoVXR2Q0xOLVR2Tnk2TjloWGtUMGV0cmZUd2tTX3hzSUtIVGVvNlA4YlRBUllmWjFRY2MtSG0tS0wya0RuMzFJdnc?oc=5"
           },
           {
             "type": "headline_discovery",
@@ -1130,19 +1115,19 @@
       "pillars": {
         "technical": {
           "status": "VERIFIED_HISTORICAL_OHLCV",
-          "as_of": "2026-11-27",
+          "as_of": "2026-11-30",
           "currency": "USD",
-          "close_formatted": "USD $492.85",
-          "ma20_formatted": "USD $515.27",
-          "ma50_formatted": "USD $519.45",
-          "return20_pct": -7.034,
+          "close_formatted": "USD $487.20",
+          "ma20_formatted": "USD $513.54",
+          "ma50_formatted": "USD $519.32",
+          "return20_pct": -6.651,
           "trend": "NEGATIVE",
           "latest_ohlcv": {
-            "open": 499.755,
-            "high": 500.465,
-            "low": 488.83,
-            "close": 492.85,
-            "volume": 12489428
+            "open": 494.0,
+            "high": 495.9,
+            "low": 485.79,
+            "close": 487.2,
+            "volume": 40284347
           }
         },
         "fundamental": {
@@ -1257,7 +1242,7 @@
           "note": "Company-filtered RSS headlines indicate topic activity only; article claims are unverified and never used alone to rank stocks."
         },
         "risk": {
-          "annualized_volatility_20d_pct": 39.85,
+          "annualized_volatility_20d_pct": 38.79,
           "data_quality_tier": "PRIMARY_EVIDENCE_PRESENT",
           "research_outcome": "COMPLETE",
           "uncertainties": []
@@ -1266,19 +1251,19 @@
       "five_pillar_summary": {
         "technical": {
           "status": "VERIFIED_HISTORICAL_OHLCV",
-          "as_of": "2026-11-27",
+          "as_of": "2026-11-30",
           "currency": "USD",
-          "close_formatted": "USD $492.85",
-          "ma20_formatted": "USD $515.27",
-          "ma50_formatted": "USD $519.45",
-          "return20_pct": -7.034,
+          "close_formatted": "USD $487.20",
+          "ma20_formatted": "USD $513.54",
+          "ma50_formatted": "USD $519.32",
+          "return20_pct": -6.651,
           "trend": "NEGATIVE",
           "latest_ohlcv": {
-            "open": 499.755,
-            "high": 500.465,
-            "low": 488.83,
-            "close": 492.85,
-            "volume": 12489428
+            "open": 494.0,
+            "high": 495.9,
+            "low": 485.79,
+            "close": 487.2,
+            "volume": 40284347
           }
         },
         "fundamental": {
@@ -1393,13 +1378,13 @@
           "note": "Company-filtered RSS headlines indicate topic activity only; article claims are unverified and never used alone to rank stocks."
         },
         "risk": {
-          "annualized_volatility_20d_pct": 39.85,
+          "annualized_volatility_20d_pct": 38.79,
           "data_quality_tier": "PRIMARY_EVIDENCE_PRESENT",
           "research_outcome": "COMPLETE",
           "uncertainties": []
         }
       },
-      "finished_at": "2026-11-28T04:09:20.641560+00:00"
+      "finished_at": "2026-12-01T11:08:11.953339+00:00"
     },
     {
       "ticker": "NVDA",
@@ -1427,19 +1412,19 @@
         "isin": null,
         "nse_bse_interchangeable": false
       },
-      "started_at": "2026-11-28T04:09:22.409935+00:00",
+      "started_at": "2026-12-01T11:08:13.782110+00:00",
       "agents": {
         "news": {
           "status": "COMPLETE",
-          "at": "2026-11-28T04:09:22.747118+00:00"
+          "at": "2026-12-01T11:08:14.111665+00:00"
         },
         "filings": {
           "status": "COMPLETE",
-          "at": "2026-11-28T04:09:22.820473+00:00"
+          "at": "2026-12-01T11:08:14.273221+00:00"
         },
         "fundamentals": {
           "status": "COMPLETE",
-          "at": "2026-11-28T04:09:22.944622+00:00"
+          "at": "2026-12-01T11:08:14.453844+00:00"
         },
         "market_data": {
           "status": "COMPLETE",
@@ -1461,26 +1446,8 @@
           "source": "Google News RSS (headline only)",
           "title": "NVIDIA Corporation (NVDA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51M3YyYUhDNzU1Y2Rjb1RZakJNc2s1NWlnbHBYS1RWTTJyNnpzNUFiUEVJQmRoSElldkd0Z3Bva0s1UURoUFpJcDVxZnRJZXdDcGc?oc=5",
-          "published": "Fri, 27 Nov 2026 19:21:29 GMT",
-          "retrieved_at": "2026-11-28T04:09:22.747034+00:00",
-          "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
-          "is_primary_regulatory_evidence": false
-        },
-        {
-          "source": "Google News RSS (headline only)",
-          "title": "Nvidia Vaults Higher As Jensen Huang Returns As CEO; Is Nvidia Stock A Sell Now? - Investor's Business Daily",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVDN0OTZ2VUpyYWZPcDFwa2dsSWJtakNDQ0dqM2lrdEgwd0dKOXdzM3MwNTlVUDNZMmg0V0hOcVY5WDRaWEVteDNUdTdzSGEySmZmYWd5MWliZnVKOU8ySnh2TVp4MTJvWkpERTJNclF0OW1Ic0F6M2FVMjN5ajluV1BqVWg4OGtHWndWYQ?oc=5",
-          "published": "Mon, 23 Nov 2026 21:16:00 GMT",
-          "retrieved_at": "2026-11-28T04:09:22.747066+00:00",
-          "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
-          "is_primary_regulatory_evidence": false
-        },
-        {
-          "source": "Google News RSS (headline only)",
-          "title": "Nvidia Just Delivered Its Latest Earnings Report. Is the Stock a Buy Below $160? - The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMWFEZklIRmdFMUJ1dktUREJ4SnZSRlBkc2xJMDFkNWJRbjRHWFA0WWRxeEpaQkpTWkZYSDdoMEZFNkhoM3ZZZENMR184RmppdURjV2ZPLUxUUE5pckE3SXJ5V3FQYThiX2VfOTRscUFhdFd0V2FTYUxablpTZ3FlSDUtTC1RUlE3Mlk2X1ZvWE1ITzdLRDhBMlB0cEd5c0JQdWtQbndfZUhjSnVjZ3RYMVdLMGE3X3B5Znd5UlZNZEo?oc=5",
-          "published": "Wed, 25 Nov 2026 15:53:02 GMT",
-          "retrieved_at": "2026-11-28T04:09:22.747072+00:00",
+          "published": "Mon, 30 Nov 2026 14:13:01 GMT",
+          "retrieved_at": "2026-12-01T11:08:14.111612+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         },
@@ -1489,25 +1456,43 @@
           "title": "Nvidia Stock Gains. It\u2019s Still Finding Its Floor With Huang 2.0. - Barron's",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1qVUI0cGtEYUtyUERNQk1nMElsa0dsZzBGOUJoM0Z3SGFpZE1saHJ3QTVBM0N5M29ISzJhc3RhaUw4cmkwa2Q4UHBoV3V1TzA3LTlHU3dpMEF3d0dJd0YxVDIzWXM5eWhUY24xSVkxeEFkR25R?oc=5",
           "published": "Fri, 27 Nov 2026 15:26:00 GMT",
-          "retrieved_at": "2026-11-28T04:09:22.747078+00:00",
+          "retrieved_at": "2026-12-01T11:08:14.111632+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         },
         {
           "source": "Google News RSS (headline only)",
-          "title": "Nvidia Stock: Where\u2019s The Floor Now? - Trefis",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZHhyaWlKa2NYRzlwSzlCTEVTakpkVURZTC1hX2VaUV8zU1Nfa3gtRDBfdUNyT2lfanoxNFhWaGFRT2tra0FlWUpna3E0NFdGNDJVMWF3bWJTTFJsakcyTlR5cXJpakpSR0NrOW5keWl1clhNbmxFblBsTXRBT3lNLTZpcDdrRjRpSlgyRTZieDVHYmVwNENBby05d3pHOUk?oc=5",
-          "published": "Mon, 23 Nov 2026 06:45:26 GMT",
-          "retrieved_at": "2026-11-28T04:09:22.747082+00:00",
+          "title": "Nvidia Stock Is Still Down 38% From Its Peak Despite Jensen Huang's Return. History Suggests a $10,000 Investment Today Will Be Worth This Much by Year-End 2027. - The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNc3psZ3dCd3hiSU9ZOEU2MlF1N1YzYjdKcTZYdmNaUVJ4TFZWUVFzRnVMTEtibmwwQU1zSkE4bjE5dUFBWnB5ZzJJY1hsdlpuZjF6NFdLYWR5c2Vpd2s5OUF0bmJqbmxEdjJBZ0hFSEJmc2Z1cy02M2dJOERTbVUzMDhWeGhmY2pDY1o2Q2wxWGdZNXZmUjlZalVmZXBpTVlOamEzOTdYQjZxcFM5eHVaWFNfMWEzUkZaMWNCYkU2alJiWkJFY3VQdEs1Rjh1bV9ZQ0JFcGVhWGdIUU1LVVRjb2RKejlwU19rZTR1UzdsMUxnWXlwNVRvYlVsU0U5TkNNbHFKMllTNjVSekIzakRMZWZobWtWZ2ZrbUJyemNFTkp0dS1taTUwVmhBMA?oc=5",
+          "published": "Sat, 28 Nov 2026 00:51:00 GMT",
+          "retrieved_at": "2026-12-01T11:08:14.111637+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         },
         {
           "source": "Google News RSS (headline only)",
-          "title": "Nvidia Stock Has Crashed 48% and Now Trades at 15 Times Earnings, Its Cheapest in More Than a Decade and Cheaper Than Microsoft and Broadcom - 24/7 Wall St.",
-          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNdm1uMENOd0NEYlozb2NWdHBQeGFVOVFjYWpxb0hRS1FhRmZFZy16SlQxaWhuZnJtZC1wbXhiSERGNjE4Rjl2dXNqREI5cC1JdFlsOTFxb25uanJzalYyVWRtMnVLaHE1Mm9NQXJjUjhCS3BjVEdPaTBEcklKVVlDOEhNOTRUQkVCN3NYM0NWM0xhWVBlVm5PZVU5ekloQTR0clkzOUp0eUljck5wTm9mM1Q5ai01ZlZyV0VvUkJaTlR1S3FBdDZ2YWV2LUNudWpmazVsT2wwUFRHcHExQUFDT043UXJ3enVJSDAzbkFIbVhXTDFyTlllZXZodTdhRUpZUlczNUZ2dGU0YnRZb0kw?oc=5",
-          "published": "Sun, 22 Nov 2026 00:47:00 GMT",
-          "retrieved_at": "2026-11-28T04:09:22.747086+00:00",
+          "title": "Here\u2019s How Much Traders Expect Nvidia Stock to Move This Week - Investopedia",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZngxUXFvY0YwUTBYTFY1ME5IWlJPTkVYU2xJZVBQR3lSa19FRVFkNjJuZG1qX0FDTU9zS0Q2YXFldVNlMjdLQzREc2ZSMGp5MjNPTTdFRmFsT2wzckdqRl9aNFJnRnlrMHlBYW10RGJrSkhINWJxZktoUmxUS2VhbHdRUjlWaWFEYXZUZmhVVEI5MDhvODM0bFhaZ2tnU0VMemdCQlZzTQ?oc=5",
+          "published": "Mon, 30 Nov 2026 14:52:48 GMT",
+          "retrieved_at": "2026-12-01T11:08:14.111640+00:00",
+          "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
+          "is_primary_regulatory_evidence": false
+        },
+        {
+          "source": "Google News RSS (headline only)",
+          "title": "Unstoppable NVDA Stock? Jensen Huang is Back, and Nvidia Is Eyeing 75% Revenue Growth in FY 2028. - Barchart.com",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQS1oUmpYRnQzOTJyUjlBZWgzN3QtdTZWd1RzVV9qVEd0YjFiSE4zQkszVUdmOEJaZlE1c1NUOXg1dU9nZExlYjRJajBCZ0JuM0FjTnRPZFMxTzFMNkhNQnp6c2xwSUVyZHNBNEt0U0psb0FtMks4SnUyVlVkSTNqUlpPb3RYMmtkcWtrZk9WbUFKRUZ1YUg4MC1ZRGVoSkxPRUxMWXNXbkg1ejFUYUpyTFcybmxYR1JWUENneWR2WVhjdFJ4T0dENmlYOG14OS1BdFdr?oc=5",
+          "published": "Fri, 27 Nov 2026 20:30:03 GMT",
+          "retrieved_at": "2026-12-01T11:08:14.111643+00:00",
+          "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
+          "is_primary_regulatory_evidence": false
+        },
+        {
+          "source": "Google News RSS (headline only)",
+          "title": "NVDA Stock Quote Price and Forecast - CNN",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5oakpQaVAtWVg3Rjh6M2FFaExEa1JVeThKN1FIX1p2OG1lWmVaVnhlU3Zsek42ZlRyd055aXc2dGNHa0NxV2RfU1I1dUoweXNi?oc=5",
+          "published": "Sun, 29 Nov 2026 08:02:09 GMT",
+          "retrieved_at": "2026-12-01T11:08:14.111646+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         }
@@ -1521,7 +1506,7 @@
             "title": "8-K \u2014 NVIDIA CORP",
             "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
             "published": "2026-11-23",
-            "retrieved_at": "2026-11-28T04:09:22.820310+00:00",
+            "retrieved_at": "2026-12-01T11:08:14.273115+00:00",
             "summary": "Official SEC EDGAR 8-K filing metadata (Accn: 0001045810-26-000090 | Period End: 2026-11-22 | 8-K Items: 5.02,9.01); full narrative document not parsed",
             "form": "8-K",
             "accession_number": "0001045810-26-000090",
@@ -1536,7 +1521,7 @@
             "title": "8-K \u2014 NVIDIA CORP",
             "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/nvda-20261117.htm",
             "published": "2026-11-17",
-            "retrieved_at": "2026-11-28T04:09:22.820342+00:00",
+            "retrieved_at": "2026-12-01T11:08:14.273132+00:00",
             "summary": "Official SEC EDGAR 8-K filing metadata (Accn: 0001045810-26-000088 | Period End: 2026-11-17 | 8-K Items: 2.02,9.01); full narrative document not parsed",
             "form": "8-K",
             "accession_number": "0001045810-26-000088",
@@ -1551,7 +1536,7 @@
             "title": "8-K \u2014 NVIDIA CORP",
             "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm",
             "published": "2026-11-12",
-            "retrieved_at": "2026-11-28T04:09:22.820351+00:00",
+            "retrieved_at": "2026-12-01T11:08:14.273139+00:00",
             "summary": "Official SEC EDGAR 8-K filing metadata (Accn: 0001045810-26-000082 | Period End: 2026-11-11 | 8-K Items: 5.02,9.01); full narrative document not parsed",
             "form": "8-K",
             "accession_number": "0001045810-26-000082",
@@ -1566,7 +1551,7 @@
             "title": "8-K \u2014 NVIDIA CORP",
             "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm",
             "published": "2026-09-03",
-            "retrieved_at": "2026-11-28T04:09:22.820359+00:00",
+            "retrieved_at": "2026-12-01T11:08:14.273145+00:00",
             "summary": "Official SEC EDGAR 8-K filing metadata (Accn: 0001045810-26-000078 | Period End: 2026-09-02 | 8-K Items: 8.01); full narrative document not parsed",
             "form": "8-K",
             "accession_number": "0001045810-26-000078",
@@ -1581,7 +1566,7 @@
             "title": "10-Q \u2014 NVIDIA CORP",
             "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
             "published": "2026-08-26",
-            "retrieved_at": "2026-11-28T04:09:22.820366+00:00",
+            "retrieved_at": "2026-12-01T11:08:14.273149+00:00",
             "summary": "Official SEC EDGAR 10-Q filing metadata (Accn: 0001045810-26-000075 | Period End: 2026-07-26); full narrative document not parsed",
             "form": "10-Q",
             "accession_number": "0001045810-26-000075",
@@ -1596,7 +1581,7 @@
             "title": "8-K \u2014 NVIDIA CORP",
             "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000073/nvda-20260826.htm",
             "published": "2026-08-26",
-            "retrieved_at": "2026-11-28T04:09:22.820373+00:00",
+            "retrieved_at": "2026-12-01T11:08:14.273153+00:00",
             "summary": "Official SEC EDGAR 8-K filing metadata (Accn: 0001045810-26-000073 | Period End: 2026-08-26 | 8-K Items: 2.02,9.01); full narrative document not parsed",
             "form": "8-K",
             "accession_number": "0001045810-26-000073",
@@ -1715,21 +1700,21 @@
         "price_basis": "UNADJUSTED_DAILY_OHLCV (Alpha Vantage TIME_SERIES_DAILY)",
         "ohlcv_verified": true,
         "latest_ohlcv": {
-          "open": 151.895,
-          "high": 151.98,
-          "low": 145.39,
-          "close": 150.49,
-          "volume": 181248385
+          "open": 147.32,
+          "high": 153.467,
+          "low": 146.875,
+          "close": 152.55,
+          "volume": 282858205
         },
-        "as_of": "2026-11-27",
-        "close": 150.49,
-        "ma20": 169.319,
-        "ma50": 202.2774,
-        "return20_pct": -29.566,
-        "volatility_pct": 141.65,
+        "as_of": "2026-11-30",
+        "close": 152.55,
+        "ma20": 166.7145,
+        "ma50": 200.883,
+        "return20_pct": -25.454,
+        "volatility_pct": 141.97,
         "trend": "NEGATIVE",
         "source_url": "https://www.alphavantage.co/documentation/",
-        "retrieved_at": "2026-11-28T04:09:22.409216+00:00",
+        "retrieved_at": "2026-12-01T11:08:13.781482+00:00",
         "is_realtime": false
       },
       "quality": "PRIMARY_EVIDENCE_PRESENT",
@@ -1742,13 +1727,13 @@
         "reason": "Historical moving-average trend (USD) backed by verified primary filings and official financial metrics; not investment advice",
         "market": "US",
         "currency": "USD",
-        "as_of": "2026-11-27",
+        "as_of": "2026-11-30",
         "evidence_count": 8,
         "evidence_citations": [
           {
             "type": "market_data",
             "title": "Alpha Vantage Daily OHLCV Close (NVDA)",
-            "as_of": "2026-11-27",
+            "as_of": "2026-11-30",
             "url": "https://www.alphavantage.co/documentation/"
           },
           {
@@ -1778,20 +1763,20 @@
           {
             "type": "headline_discovery",
             "title": "NVIDIA Corporation (NVDA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "as_of": "Fri, 27 Nov 2026 19:21:29 GMT",
+            "as_of": "Mon, 30 Nov 2026 14:13:01 GMT",
             "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51M3YyYUhDNzU1Y2Rjb1RZakJNc2s1NWlnbHBYS1RWTTJyNnpzNUFiUEVJQmRoSElldkd0Z3Bva0s1UURoUFpJcDVxZnRJZXdDcGc?oc=5"
           },
           {
             "type": "headline_discovery",
-            "title": "Nvidia Vaults Higher As Jensen Huang Returns As CEO; Is Nvidia Stock A Sell Now? - Investor's Business Daily",
-            "as_of": "Mon, 23 Nov 2026 21:16:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVDN0OTZ2VUpyYWZPcDFwa2dsSWJtakNDQ0dqM2lrdEgwd0dKOXdzM3MwNTlVUDNZMmg0V0hOcVY5WDRaWEVteDNUdTdzSGEySmZmYWd5MWliZnVKOU8ySnh2TVp4MTJvWkpERTJNclF0OW1Ic0F6M2FVMjN5ajluV1BqVWg4OGtHWndWYQ?oc=5"
+            "title": "Nvidia Stock Gains. It\u2019s Still Finding Its Floor With Huang 2.0. - Barron's",
+            "as_of": "Fri, 27 Nov 2026 15:26:00 GMT",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1qVUI0cGtEYUtyUERNQk1nMElsa0dsZzBGOUJoM0Z3SGFpZE1saHJ3QTVBM0N5M29ISzJhc3RhaUw4cmkwa2Q4UHBoV3V1TzA3LTlHU3dpMEF3d0dJd0YxVDIzWXM5eWhUY24xSVkxeEFkR25R?oc=5"
           },
           {
             "type": "headline_discovery",
-            "title": "Nvidia Just Delivered Its Latest Earnings Report. Is the Stock a Buy Below $160? - The Motley Fool",
-            "as_of": "Wed, 25 Nov 2026 15:53:02 GMT",
-            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMWFEZklIRmdFMUJ1dktUREJ4SnZSRlBkc2xJMDFkNWJRbjRHWFA0WWRxeEpaQkpTWkZYSDdoMEZFNkhoM3ZZZENMR184RmppdURjV2ZPLUxUUE5pckE3SXJ5V3FQYThiX2VfOTRscUFhdFd0V2FTYUxablpTZ3FlSDUtTC1RUlE3Mlk2X1ZvWE1ITzdLRDhBMlB0cEd5c0JQdWtQbndfZUhjSnVjZ3RYMVdLMGE3X3B5Znd5UlZNZEo?oc=5"
+            "title": "Nvidia Stock Is Still Down 38% From Its Peak Despite Jensen Huang's Return. History Suggests a $10,000 Investment Today Will Be Worth This Much by Year-End 2027. - The Motley Fool",
+            "as_of": "Sat, 28 Nov 2026 00:51:00 GMT",
+            "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNc3psZ3dCd3hiSU9ZOEU2MlF1N1YzYjdKcTZYdmNaUVJ4TFZWUVFzRnVMTEtibmwwQU1zSkE4bjE5dUFBWnB5ZzJJY1hsdlpuZjF6NFdLYWR5c2Vpd2s5OUF0bmJqbmxEdjJBZ0hFSEJmc2Z1cy02M2dJOERTbVUzMDhWeGhmY2pDY1o2Q2wxWGdZNXZmUjlZalVmZXBpTVlOamEzOTdYQjZxcFM5eHVaWFNfMWEzUkZaMWNCYkU2alJiWkJFY3VQdEs1Rjh1bV9ZQ0JFcGVhWGdIUU1LVVRjb2RKejlwU19rZTR1UzdsMUxnWXlwNVRvYlVsU0U5TkNNbHFKMllTNjVSekIzakRMZWZobWtWZ2ZrbUJyemNFTkp0dS1taTUwVmhBMA?oc=5"
           }
         ],
         "uncertainty": "Historical end-of-day technicals (USD) and point-in-time reported accounting facts only; no forward earnings estimates or valuation multiples are fabricated."
@@ -1805,19 +1790,19 @@
       "pillars": {
         "technical": {
           "status": "VERIFIED_HISTORICAL_OHLCV",
-          "as_of": "2026-11-27",
+          "as_of": "2026-11-30",
           "currency": "USD",
-          "close_formatted": "USD $150.49",
-          "ma20_formatted": "USD $169.32",
-          "ma50_formatted": "USD $202.28",
-          "return20_pct": -29.566,
+          "close_formatted": "USD $152.55",
+          "ma20_formatted": "USD $166.71",
+          "ma50_formatted": "USD $200.88",
+          "return20_pct": -25.454,
           "trend": "NEGATIVE",
           "latest_ohlcv": {
-            "open": 151.895,
-            "high": 151.98,
-            "low": 145.39,
-            "close": 150.49,
-            "volume": 181248385
+            "open": 147.32,
+            "high": 153.467,
+            "low": 146.875,
+            "close": 152.55,
+            "volume": 282858205
           }
         },
         "fundamental": {
@@ -1928,11 +1913,11 @@
         "sentiment": {
           "status": "HEADLINE_DISCOVERY_ONLY",
           "headlines_count": 6,
-          "latest_published": "Fri, 27 Nov 2026 19:21:29 GMT",
+          "latest_published": "Mon, 30 Nov 2026 14:13:01 GMT",
           "note": "Company-filtered RSS headlines indicate topic activity only; article claims are unverified and never used alone to rank stocks."
         },
         "risk": {
-          "annualized_volatility_20d_pct": 141.65,
+          "annualized_volatility_20d_pct": 141.97,
           "data_quality_tier": "PRIMARY_EVIDENCE_PRESENT",
           "research_outcome": "COMPLETE",
           "uncertainties": []
@@ -1941,19 +1926,19 @@
       "five_pillar_summary": {
         "technical": {
           "status": "VERIFIED_HISTORICAL_OHLCV",
-          "as_of": "2026-11-27",
+          "as_of": "2026-11-30",
           "currency": "USD",
-          "close_formatted": "USD $150.49",
-          "ma20_formatted": "USD $169.32",
-          "ma50_formatted": "USD $202.28",
-          "return20_pct": -29.566,
+          "close_formatted": "USD $152.55",
+          "ma20_formatted": "USD $166.71",
+          "ma50_formatted": "USD $200.88",
+          "return20_pct": -25.454,
           "trend": "NEGATIVE",
           "latest_ohlcv": {
-            "open": 151.895,
-            "high": 151.98,
-            "low": 145.39,
-            "close": 150.49,
-            "volume": 181248385
+            "open": 147.32,
+            "high": 153.467,
+            "low": 146.875,
+            "close": 152.55,
+            "volume": 282858205
           }
         },
         "fundamental": {
@@ -2064,17 +2049,17 @@
         "sentiment": {
           "status": "HEADLINE_DISCOVERY_ONLY",
           "headlines_count": 6,
-          "latest_published": "Fri, 27 Nov 2026 19:21:29 GMT",
+          "latest_published": "Mon, 30 Nov 2026 14:13:01 GMT",
           "note": "Company-filtered RSS headlines indicate topic activity only; article claims are unverified and never used alone to rank stocks."
         },
         "risk": {
-          "annualized_volatility_20d_pct": 141.65,
+          "annualized_volatility_20d_pct": 141.97,
           "data_quality_tier": "PRIMARY_EVIDENCE_PRESENT",
           "research_outcome": "COMPLETE",
           "uncertainties": []
         }
       },
-      "finished_at": "2026-11-28T04:09:22.944779+00:00"
+      "finished_at": "2026-12-01T11:08:14.453977+00:00"
     },
     {
       "ticker": "AMZN",
@@ -2102,19 +2087,19 @@
         "isin": null,
         "nse_bse_interchangeable": false
       },
-      "started_at": "2026-11-28T04:09:24.717948+00:00",
+      "started_at": "2026-12-01T11:08:16.289596+00:00",
       "agents": {
         "news": {
           "status": "COMPLETE",
-          "at": "2026-11-28T04:09:24.976318+00:00"
+          "at": "2026-12-01T11:08:16.716610+00:00"
         },
         "filings": {
           "status": "COMPLETE",
-          "at": "2026-11-28T04:09:25.029044+00:00"
+          "at": "2026-12-01T11:08:16.902033+00:00"
         },
         "fundamentals": {
           "status": "COMPLETE",
-          "at": "2026-11-28T04:09:25.307746+00:00"
+          "at": "2026-12-01T11:08:17.204657+00:00"
         },
         "market_data": {
           "status": "COMPLETE",
@@ -2134,19 +2119,28 @@
       "news": [
         {
           "source": "Google News RSS (headline only)",
-          "title": "AMZN Stock Quote Price and Forecast - CNN",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0tdHJKMDN3STJwc2Y4eFFtWHI0VkFfWFhrWk56MGRaNXlLTDFXeDRqdmJBc2UyZno1MlRMZ1NFdFhsZUFoMWNSMEJpZHBHTlhz?oc=5",
-          "published": "Wed, 25 Nov 2026 16:39:45 GMT",
-          "retrieved_at": "2026-11-28T04:09:24.976247+00:00",
+          "title": "Amazon Stock Pops on Black Friday Earnings, AI Expansion - Schaeffer's Investment Research",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQTJ1RU5YNjYwN080N0RIamg4NUJ4Z1gyYmtCb0E1cmxQNmtRWjUzdjhwakpuYWZoT29nRWpCd2VEazViT3FhaW1HUWVnY1AzTERBYW12SExPQXIyWU5ZX3BRN2Q3MXhpdkVzTW5Sal9XWmFVVFJkSDRWck52N1FmQ1lPb2ZuMGtjYmRiZWsyQS1TaDhLOVFXaFdtNW9PSjBvRGhnLU00LXhaWTNKTVVJbUVZRUQ?oc=5",
+          "published": "Mon, 30 Nov 2026 15:41:01 GMT",
+          "retrieved_at": "2026-12-01T11:08:16.716556+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         },
         {
           "source": "Google News RSS (headline only)",
-          "title": "Amazon.com, Inc. (AMZN) Is a Trending Stock: Facts to Know Before Betting on It - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM0VNcDBGb19MaEl5VHNhUkJTUURJWlNDam9rZ0dFYi1TRHVrQ25ucm9YVEgybHZKQ2lFYjZxLTlwQm9FU21WNVkzeVl4ZXI1aDVZS1ZpX0VLYzlaaC14QzlWTVVjVXVBLW1QdHRsbTFmaUs2cnlLZWZrU19MSm10SEZBc3lqWHlFYjBZUjlMUnNUR0dyVUNmUA?oc=5",
-          "published": "Tue, 24 Nov 2026 13:00:05 GMT",
-          "retrieved_at": "2026-11-28T04:09:24.976278+00:00",
+          "title": "Own Amazon Stock? Watch Its Free Cash Flow - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZmdUSXlBSF90R2tYZUh2Mlc1QjVNNW9lWEVaZHRfTVlnRmM1YVVVX1Vlc0RqeTBEQzFuQXBnODRHRXlzVmlrT25xS2tVblZZd1hYYWhJY0JsQUNJMXN3MWp2QlNjSlhuajI5YTNYaTJybDVCeUFEMUpWcTk2dXNRcDRmMThXeWl1b08zeXBKN1VuaUU2d3l3?oc=5",
+          "published": "Mon, 30 Nov 2026 15:39:18 GMT",
+          "retrieved_at": "2026-12-01T11:08:16.716575+00:00",
+          "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
+          "is_primary_regulatory_evidence": false
+        },
+        {
+          "source": "Google News RSS (headline only)",
+          "title": "Amazon Stock Is Up 6% in November While the Nasdaq Is Down 5%. History Says What Followed the Other 7 Times. - The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNW1LNjFCMGpsMHRWZ3czM3hoZDlsdVUtVGtoRDVNSGV5LWo1RDRGZW1nQWotOGZROEZ2a1dyXzZVVFlGTVAyOXJLdGY5LXA2ODBYbGdsZ2YxQWI1WS1RS2taLWJsM29MZnphMTFtcTBDMjdtZXlEMzFJQW45Y2pYbmRJYTZsWlpQY0pGSERud2JCMW5ud1d3Z185a0p4SjZ4X0wwT2VYbFI3NnYtN1VRMUJITzVTUmxhT2I0VDliVS1lV3VfN0xaRGNWY20ySEU3SURrdUhIVjQwMDdRTnR5cw?oc=5",
+          "published": "Sun, 29 Nov 2026 09:37:02 GMT",
+          "retrieved_at": "2026-12-01T11:08:16.716579+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         },
@@ -2155,7 +2149,16 @@
           "title": "Amazon\u2019s CEO, CFO and AWS Chief All Just Sold Amazon Stock - 24/7 Wall St.",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZWJNbFNCT21wb3lOdTB0bFhOb0twTjR1ckFOeTZ4UHBiQl9raHZrNkIwbFFNOFlwY0xtcXBFQjNuRUJNM1RPZUJjQ0VNYW43S21zdUU5dEI3Unp3R2cwUzNRaXZPS2pmMXZHamFPdUtNN1FaTmhtYlRUV2FYYjVHb1dDRk95OWEtZGVOX2RoZG9mQkFfUWhqdlUwSmVSbTJpWFE?oc=5",
           "published": "Wed, 25 Nov 2026 14:13:00 GMT",
-          "retrieved_at": "2026-11-28T04:09:24.976285+00:00",
+          "retrieved_at": "2026-12-01T11:08:16.716583+00:00",
+          "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
+          "is_primary_regulatory_evidence": false
+        },
+        {
+          "source": "Google News RSS (headline only)",
+          "title": "Can Record Black Friday Spending Lift Amazon Stock? - Zacks Investment Research",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZWhHWjl2bW4xcTVxcTZxVXFGNS15RmVjdTFpWWlPSE1xUGJUemx5cjIxU2Eyb0g3azV0cEdTTll1UERJOVhhTnZ1MUxZTmt3dm1UcEF5SHk2YmprN0ZZUkNGcDNOVUp0bk1PYnNkUXR3RHVCUHMxVGVwdjlDT3NvZjhoVlg0UlU3S0g3dTRZdjJ5bC15dEE?oc=5",
+          "published": "Fri, 27 Nov 2026 20:46:19 GMT",
+          "retrieved_at": "2026-12-01T11:08:16.716586+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         },
@@ -2164,25 +2167,7 @@
           "title": "Amazon.com (NasdaqGS:AMZN) Stock Forecast & Analyst Predictions - Simply Wall St",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94QVNzWVFkbDdMODZDS0FtNnFJVGJtRUpDbTFtaS02S1J4ZlZ6Y09iOU9uel9QNUFlOWpQdXZhODBWa3B1Wmp6T1VlOHlkcHpqYVpFV2hNb3dHMEtPNnNLaVlWMnd1WFRlZG1YZUpzOEFFaDRuQ3c?oc=5",
           "published": "Wed, 25 Nov 2026 08:00:00 GMT",
-          "retrieved_at": "2026-11-28T04:09:24.976291+00:00",
-          "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
-          "is_primary_regulatory_evidence": false
-        },
-        {
-          "source": "Google News RSS (headline only)",
-          "title": "Amazon: The AI Boom Is Just Getting Started - Seeking Alpha",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYXdObzQzU3p0UjFqbGdjUmE0LUNBcU1iN2xpNTEzRVdKaWtfWEltdnp4RHl0RFY3a2NwWUZlMXF0TUJ2RFlpTFJGS29iV2RwYTluX0RwcDJ0dEJWaEZ1UFFkRTZnOGlrZXFSd2VpU0tPLUdISjBFZGlsZkFzWk9jZ2pSRzZuczhhR0hjUTRn?oc=5",
-          "published": "Wed, 25 Nov 2026 06:53:31 GMT",
-          "retrieved_at": "2026-11-28T04:09:24.976296+00:00",
-          "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
-          "is_primary_regulatory_evidence": false
-        },
-        {
-          "source": "Google News RSS (headline only)",
-          "title": "Is Amazon Stock Outperforming the S&P 500? - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRjB5eXVRYk5XMjhfVXdBT2x2RW5vaXYxYW41alR2NU1TNXBCV3NoVFFjenVHcUtnS05QZG5pM2Q4anlKWVpWNE1vWURLcURmMDRUbnVYS0dJb1h2RzAzU253SktVckN0c0lDak9SN2xjTFRWemc0b0x2SENmWm56ZVlVcHRRNFpzbmtUZVRXOUl0R2NVT2VkUFFsbXVXdw?oc=5",
-          "published": "Thu, 26 Nov 2026 14:36:36 GMT",
-          "retrieved_at": "2026-11-28T04:09:24.976300+00:00",
+          "retrieved_at": "2026-12-01T11:08:16.716590+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         }
@@ -2196,7 +2181,7 @@
             "title": "10-Q \u2014 AMAZON COM INC",
             "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
             "published": "2026-10-30",
-            "retrieved_at": "2026-11-28T04:09:25.028867+00:00",
+            "retrieved_at": "2026-12-01T11:08:16.901931+00:00",
             "summary": "Official SEC EDGAR 10-Q filing metadata (Accn: 0001018724-26-000040 | Period End: 2026-09-30); full narrative document not parsed",
             "form": "10-Q",
             "accession_number": "0001018724-26-000040",
@@ -2211,7 +2196,7 @@
             "title": "8-K \u2014 AMAZON COM INC",
             "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20261029.htm",
             "published": "2026-10-29",
-            "retrieved_at": "2026-11-28T04:09:25.028892+00:00",
+            "retrieved_at": "2026-12-01T11:08:16.901948+00:00",
             "summary": "Official SEC EDGAR 8-K filing metadata (Accn: 0001018724-26-000038 | Period End: 2026-10-29 | 8-K Items: 2.02,9.01); full narrative document not parsed",
             "form": "8-K",
             "accession_number": "0001018724-26-000038",
@@ -2226,7 +2211,7 @@
             "title": "8-K \u2014 AMAZON COM INC",
             "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926107526/tm2624614d5_8k.htm",
             "published": "2026-09-14",
-            "retrieved_at": "2026-11-28T04:09:25.028918+00:00",
+            "retrieved_at": "2026-12-01T11:08:16.901955+00:00",
             "summary": "Official SEC EDGAR 8-K filing metadata (Accn: 0001104659-26-107526 | Period End: 2026-09-14 | 8-K Items: 8.01,9.01); full narrative document not parsed",
             "form": "8-K",
             "accession_number": "0001104659-26-107526",
@@ -2241,7 +2226,7 @@
             "title": "8-K \u2014 AMAZON COM INC",
             "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000036/amzn-20260908.htm",
             "published": "2026-09-09",
-            "retrieved_at": "2026-11-28T04:09:25.028927+00:00",
+            "retrieved_at": "2026-12-01T11:08:16.901959+00:00",
             "summary": "Official SEC EDGAR 8-K filing metadata (Accn: 0001018724-26-000036 | Period End: 2026-09-08 | 8-K Items: 5.02); full narrative document not parsed",
             "form": "8-K",
             "accession_number": "0001018724-26-000036",
@@ -2256,7 +2241,7 @@
             "title": "10-Q \u2014 AMAZON COM INC",
             "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000026/amzn-20260630.htm",
             "published": "2026-07-31",
-            "retrieved_at": "2026-11-28T04:09:25.028936+00:00",
+            "retrieved_at": "2026-12-01T11:08:16.901965+00:00",
             "summary": "Official SEC EDGAR 10-Q filing metadata (Accn: 0001018724-26-000026 | Period End: 2026-06-30); full narrative document not parsed",
             "form": "10-Q",
             "accession_number": "0001018724-26-000026",
@@ -2271,7 +2256,7 @@
             "title": "8-K \u2014 AMAZON COM INC",
             "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000024/amzn-20260730.htm",
             "published": "2026-07-30",
-            "retrieved_at": "2026-11-28T04:09:25.028942+00:00",
+            "retrieved_at": "2026-12-01T11:08:16.901968+00:00",
             "summary": "Official SEC EDGAR 8-K filing metadata (Accn: 0001018724-26-000024 | Period End: 2026-07-30 | 8-K Items: 2.02,9.01); full narrative document not parsed",
             "form": "8-K",
             "accession_number": "0001018724-26-000024",
@@ -2390,21 +2375,21 @@
         "price_basis": "UNADJUSTED_DAILY_OHLCV (Alpha Vantage TIME_SERIES_DAILY)",
         "ohlcv_verified": true,
         "latest_ohlcv": {
-          "open": 250.45,
-          "high": 255.275,
-          "low": 248.45,
-          "close": 254.12,
-          "volume": 27263135
+          "open": 256.69,
+          "high": 261.19,
+          "low": 255.6306,
+          "close": 258.74,
+          "volume": 45768445
         },
-        "as_of": "2026-11-27",
-        "close": 254.12,
-        "ma20": 257.704,
-        "ma50": 255.1744,
-        "return20_pct": 4.237,
-        "volatility_pct": 47.32,
-        "trend": "MIXED",
+        "as_of": "2026-11-30",
+        "close": 258.74,
+        "ma20": 258.6235,
+        "ma50": 255.275,
+        "return20_pct": 7.651,
+        "volatility_pct": 47.13,
+        "trend": "POSITIVE",
         "source_url": "https://www.alphavantage.co/documentation/",
-        "retrieved_at": "2026-11-28T04:09:24.717217+00:00",
+        "retrieved_at": "2026-12-01T11:08:16.288913+00:00",
         "is_realtime": false
       },
       "quality": "PRIMARY_EVIDENCE_PRESENT",
@@ -2413,17 +2398,17 @@
         "status": "NOT_CONFIGURED"
       },
       "signal": {
-        "label": "WATCH",
+        "label": "INVESTIGATE",
         "reason": "Historical moving-average trend (USD) backed by verified primary filings and official financial metrics; not investment advice",
         "market": "US",
         "currency": "USD",
-        "as_of": "2026-11-27",
+        "as_of": "2026-11-30",
         "evidence_count": 8,
         "evidence_citations": [
           {
             "type": "market_data",
             "title": "Alpha Vantage Daily OHLCV Close (AMZN)",
-            "as_of": "2026-11-27",
+            "as_of": "2026-11-30",
             "url": "https://www.alphavantage.co/documentation/"
           },
           {
@@ -2452,21 +2437,21 @@
           },
           {
             "type": "headline_discovery",
-            "title": "AMZN Stock Quote Price and Forecast - CNN",
-            "as_of": "Wed, 25 Nov 2026 16:39:45 GMT",
-            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0tdHJKMDN3STJwc2Y4eFFtWHI0VkFfWFhrWk56MGRaNXlLTDFXeDRqdmJBc2UyZno1MlRMZ1NFdFhsZUFoMWNSMEJpZHBHTlhz?oc=5"
+            "title": "Amazon Stock Pops on Black Friday Earnings, AI Expansion - Schaeffer's Investment Research",
+            "as_of": "Mon, 30 Nov 2026 15:41:01 GMT",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQTJ1RU5YNjYwN080N0RIamg4NUJ4Z1gyYmtCb0E1cmxQNmtRWjUzdjhwakpuYWZoT29nRWpCd2VEazViT3FhaW1HUWVnY1AzTERBYW12SExPQXIyWU5ZX3BRN2Q3MXhpdkVzTW5Sal9XWmFVVFJkSDRWck52N1FmQ1lPb2ZuMGtjYmRiZWsyQS1TaDhLOVFXaFdtNW9PSjBvRGhnLU00LXhaWTNKTVVJbUVZRUQ?oc=5"
           },
           {
             "type": "headline_discovery",
-            "title": "Amazon.com, Inc. (AMZN) Is a Trending Stock: Facts to Know Before Betting on It - Yahoo Finance",
-            "as_of": "Tue, 24 Nov 2026 13:00:05 GMT",
-            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM0VNcDBGb19MaEl5VHNhUkJTUURJWlNDam9rZ0dFYi1TRHVrQ25ucm9YVEgybHZKQ2lFYjZxLTlwQm9FU21WNVkzeVl4ZXI1aDVZS1ZpX0VLYzlaaC14QzlWTVVjVXVBLW1QdHRsbTFmaUs2cnlLZWZrU19MSm10SEZBc3lqWHlFYjBZUjlMUnNUR0dyVUNmUA?oc=5"
+            "title": "Own Amazon Stock? Watch Its Free Cash Flow - Yahoo Finance",
+            "as_of": "Mon, 30 Nov 2026 15:39:18 GMT",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZmdUSXlBSF90R2tYZUh2Mlc1QjVNNW9lWEVaZHRfTVlnRmM1YVVVX1Vlc0RqeTBEQzFuQXBnODRHRXlzVmlrT25xS2tVblZZd1hYYWhJY0JsQUNJMXN3MWp2QlNjSlhuajI5YTNYaTJybDVCeUFEMUpWcTk2dXNRcDRmMThXeWl1b08zeXBKN1VuaUU2d3l3?oc=5"
           },
           {
             "type": "headline_discovery",
-            "title": "Amazon\u2019s CEO, CFO and AWS Chief All Just Sold Amazon Stock - 24/7 Wall St.",
-            "as_of": "Wed, 25 Nov 2026 14:13:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZWJNbFNCT21wb3lOdTB0bFhOb0twTjR1ckFOeTZ4UHBiQl9raHZrNkIwbFFNOFlwY0xtcXBFQjNuRUJNM1RPZUJjQ0VNYW43S21zdUU5dEI3Unp3R2cwUzNRaXZPS2pmMXZHamFPdUtNN1FaTmhtYlRUV2FYYjVHb1dDRk95OWEtZGVOX2RoZG9mQkFfUWhqdlUwSmVSbTJpWFE?oc=5"
+            "title": "Amazon Stock Is Up 6% in November While the Nasdaq Is Down 5%. History Says What Followed the Other 7 Times. - The Motley Fool",
+            "as_of": "Sun, 29 Nov 2026 09:37:02 GMT",
+            "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNW1LNjFCMGpsMHRWZ3czM3hoZDlsdVUtVGtoRDVNSGV5LWo1RDRGZW1nQWotOGZROEZ2a1dyXzZVVFlGTVAyOXJLdGY5LXA2ODBYbGdsZ2YxQWI1WS1RS2taLWJsM29MZnphMTFtcTBDMjdtZXlEMzFJQW45Y2pYbmRJYTZsWlpQY0pGSERud2JCMW5ud1d3Z185a0p4SjZ4X0wwT2VYbFI3NnYtN1VRMUJITzVTUmxhT2I0VDliVS1lV3VfN0xaRGNWY20ySEU3SURrdUhIVjQwMDdRTnR5cw?oc=5"
           }
         ],
         "uncertainty": "Historical end-of-day technicals (USD) and point-in-time reported accounting facts only; no forward earnings estimates or valuation multiples are fabricated."
@@ -2480,19 +2465,19 @@
       "pillars": {
         "technical": {
           "status": "VERIFIED_HISTORICAL_OHLCV",
-          "as_of": "2026-11-27",
+          "as_of": "2026-11-30",
           "currency": "USD",
-          "close_formatted": "USD $254.12",
-          "ma20_formatted": "USD $257.70",
-          "ma50_formatted": "USD $255.17",
-          "return20_pct": 4.237,
-          "trend": "MIXED",
+          "close_formatted": "USD $258.74",
+          "ma20_formatted": "USD $258.62",
+          "ma50_formatted": "USD $255.28",
+          "return20_pct": 7.651,
+          "trend": "POSITIVE",
           "latest_ohlcv": {
-            "open": 250.45,
-            "high": 255.275,
-            "low": 248.45,
-            "close": 254.12,
-            "volume": 27263135
+            "open": 256.69,
+            "high": 261.19,
+            "low": 255.6306,
+            "close": 258.74,
+            "volume": 45768445
           }
         },
         "fundamental": {
@@ -2603,11 +2588,11 @@
         "sentiment": {
           "status": "HEADLINE_DISCOVERY_ONLY",
           "headlines_count": 6,
-          "latest_published": "Wed, 25 Nov 2026 16:39:45 GMT",
+          "latest_published": "Mon, 30 Nov 2026 15:41:01 GMT",
           "note": "Company-filtered RSS headlines indicate topic activity only; article claims are unverified and never used alone to rank stocks."
         },
         "risk": {
-          "annualized_volatility_20d_pct": 47.32,
+          "annualized_volatility_20d_pct": 47.13,
           "data_quality_tier": "PRIMARY_EVIDENCE_PRESENT",
           "research_outcome": "COMPLETE",
           "uncertainties": []
@@ -2616,19 +2601,19 @@
       "five_pillar_summary": {
         "technical": {
           "status": "VERIFIED_HISTORICAL_OHLCV",
-          "as_of": "2026-11-27",
+          "as_of": "2026-11-30",
           "currency": "USD",
-          "close_formatted": "USD $254.12",
-          "ma20_formatted": "USD $257.70",
-          "ma50_formatted": "USD $255.17",
-          "return20_pct": 4.237,
-          "trend": "MIXED",
+          "close_formatted": "USD $258.74",
+          "ma20_formatted": "USD $258.62",
+          "ma50_formatted": "USD $255.28",
+          "return20_pct": 7.651,
+          "trend": "POSITIVE",
           "latest_ohlcv": {
-            "open": 250.45,
-            "high": 255.275,
-            "low": 248.45,
-            "close": 254.12,
-            "volume": 27263135
+            "open": 256.69,
+            "high": 261.19,
+            "low": 255.6306,
+            "close": 258.74,
+            "volume": 45768445
           }
         },
         "fundamental": {
@@ -2739,17 +2724,17 @@
         "sentiment": {
           "status": "HEADLINE_DISCOVERY_ONLY",
           "headlines_count": 6,
-          "latest_published": "Wed, 25 Nov 2026 16:39:45 GMT",
+          "latest_published": "Mon, 30 Nov 2026 15:41:01 GMT",
           "note": "Company-filtered RSS headlines indicate topic activity only; article claims are unverified and never used alone to rank stocks."
         },
         "risk": {
-          "annualized_volatility_20d_pct": 47.32,
+          "annualized_volatility_20d_pct": 47.13,
           "data_quality_tier": "PRIMARY_EVIDENCE_PRESENT",
           "research_outcome": "COMPLETE",
           "uncertainties": []
         }
       },
-      "finished_at": "2026-11-28T04:09:25.307934+00:00"
+      "finished_at": "2026-12-01T11:08:17.204796+00:00"
     },
     {
       "ticker": "GOOGL",
@@ -2778,19 +2763,19 @@
         "isin": null,
         "nse_bse_interchangeable": false
       },
-      "started_at": "2026-11-28T04:09:27.083271+00:00",
+      "started_at": "2026-12-01T11:08:19.031760+00:00",
       "agents": {
         "news": {
           "status": "COMPLETE",
-          "at": "2026-11-28T04:09:27.488977+00:00"
+          "at": "2026-12-01T11:08:19.397563+00:00"
         },
         "filings": {
           "status": "COMPLETE",
-          "at": "2026-11-28T04:09:27.540484+00:00"
+          "at": "2026-12-01T11:08:19.574619+00:00"
         },
         "fundamentals": {
           "status": "COMPLETE",
-          "at": "2026-11-28T04:09:27.704669+00:00"
+          "at": "2026-12-01T11:08:19.735287+00:00"
         },
         "market_data": {
           "status": "COMPLETE",
@@ -2810,10 +2795,10 @@
       "news": [
         {
           "source": "Google News RSS (headline only)",
-          "title": "Alphabet Inc. (GOOG) is Attracting Investor Attention: Here is What You Should Know - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQWhCYk52YlRQVkM1WmsxRUllNnE5cWxZR3diVUtFazFsVFZ3T0JmY3piaklTbjN1TWdiOUdRd2tEdjB5Si1EVkpKdHlIWHRfbHY3eWJFRUg2UXVnWmxTMGxHOFhYa0FKMUxlZ1dPbWN6ZkFpRks1T0lCYVZRZlh4QldoYmNCN3NBVFpBTmh0M1JaTjhhQWwwaEhteExvNzhKd05GeA?oc=5",
-          "published": "Tue, 24 Nov 2026 13:00:04 GMT",
-          "retrieved_at": "2026-11-28T04:09:27.488870+00:00",
+          "title": "Google stock jumps amid plan to make Search a 'personal knowledge agent' - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdW5xcUZvSTh6OXJjX0V5VEU0RWxRNUI0bG1JcXM0YlVJckpESy1JU0VEd1VzTm44TmtsUEp3ckM3UGJ3VXNuNjFQbE9aX01ZOElreWNOUDByUUVjRHFlN1UwQUlWOUhwZE9ZUzJCUDJONENiczdDLUNhbGU1aTlSVEFTNHNEMlJSSjk2eFdIbHJsNE95OHc3TmxSVlA1czNLOFZVWGRvSlJCd09BSUFnTnJGTG0tQW9Xdjl6ZDZrZzhPa3ljaVNGLXhB?oc=5",
+          "published": "Mon, 30 Nov 2026 17:16:46 GMT",
+          "retrieved_at": "2026-12-01T11:08:19.397518+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         },
@@ -2822,43 +2807,43 @@
           "title": "Is Google Services Still the Prime Earnings Engine for Alphabet Stock? - The Globe and Mail",
           "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNGhyZXZKamVLM3RIUjU0dXgyWU1MVzhEMXJzRUpxMXpwRFpCczNQRkMzM3RUSEFsa2J2YlE2cWRMS3lQQWs2blpVZkVnaF82Yml4RElFTFY3Q3g5QjNPVFZEWFlhWjlaSFViS2JtcTdpSTYxaFBfN2FQSHNIVUNHbFY4MUZkLWFGRmtfN1hqbkI5STFDRGgzLXNfME9uXzdyTm83bFY4NU9rY01pcXRmTXVROXRNUFo3YjYwN200dVR2ZFBuTVhWNmVDMm5uYU1pZ0stM2NyalRvMzdKTmU1SnVWZUNtRXZkUlE?oc=5",
           "published": "Wed, 25 Nov 2026 15:28:41 GMT",
-          "retrieved_at": "2026-11-28T04:09:27.488928+00:00",
+          "retrieved_at": "2026-12-01T11:08:19.397536+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         },
         {
           "source": "Google News RSS (headline only)",
-          "title": "Prediction: Here\u2019s Where Alphabet Stock Will Be in 5 Years - The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ2JFc1VLb2otYmtIc3Zmd2dDeEY5RTRoekVfdmxTcUN3YXB3dE1BRDh5Vlc0d0VxcXpWbXVWR1ZqSHpVUzhkR2hkWENmVUxYNGtDV3lRV0RrbkFCN2xOM25iaHU5cEZWVEZnbldhREFrN25zOTRSTUN4UnZpYzJVZ01sQlJQNmxFWmZ2ck5tbUVPR25ILXBvcEFjMTJWREM5?oc=5",
-          "published": "Sat, 21 Nov 2026 07:50:02 GMT",
-          "retrieved_at": "2026-11-28T04:09:27.488935+00:00",
+          "title": "Alphabet Stock Rallies 6%: What's Driving the Gains? - Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYTVYSUFuS0FyNHhVd3RtMUJoMEFLUl84dE5VT09WUXBWLWg2RU94bGdzS21qR2d0bFlRY3pwODVVM0tHVVJSRnhpSk9OdjFXa29ubEFMRE1yMTZJRlFmbzRxc1lNMjRRNEFKYmZ5MHhYOVdXbm5IVEx1c3ZOLXVGWXp0Ui1LQkZYTXgxOWpYZF9PcjZPM3NsRWJjcm1BeTlKLVVya2tPS1huaG56MHc?oc=5",
+          "published": "Mon, 30 Nov 2026 18:14:02 GMT",
+          "retrieved_at": "2026-12-01T11:08:19.397541+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         },
         {
           "source": "Google News RSS (headline only)",
-          "title": "Alphabet (NasdaqGS:GOOGL) Stock Forecast & Analyst Predictions - Simply Wall St",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5FS0ZSVWxFZjhoVnM1TkxPZVdXSXNRcEg2OEpsRVNwN0RNbzlSX2RTSndqSUlqVHNieWlaZWNMcExoVkN0ZFh4NGd4OFJtOGdVSTlRdEw0Qm9FZXdIMUJBS1VOQnZpQjFsaWdIc3ozd19oNFli?oc=5",
-          "published": "Tue, 24 Nov 2026 08:00:00 GMT",
-          "retrieved_at": "2026-11-28T04:09:27.488941+00:00",
+          "title": "Alphabet Inc - GOOGL 6 1/4 05/15/29 (NASDAQ:GOOGN) Fits a Growth-at-a-Reasonable-Price Screen - ChartMill",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMmc0ZkVTbUZxcThDV1FQSElwZ0R1Z0ZrSS1DZTBfdnRuTXFxSVlFLW5KaUFzdU5Xd2pRdDlfdHNNQkozbFlhSGtSazI2OC16Vm8zVUE3SmpqM0MzTGpqQjFjbk9ya3lEcktfdWk0NldsSGduS0JVRjJpSkw3MUxIRUlUVlctOWxPZ25RSU85RWduRjc3Z0RVTjN5ZXBYUDcxbFRsR0xUcE1PYWdFTl9hMm5jWDJtazNnU29qa3hYa21KRDdxbFpvVUhLNGh1N3FPSU5NTlc4VQ?oc=5",
+          "published": "Mon, 30 Nov 2026 09:51:24 GMT",
+          "retrieved_at": "2026-12-01T11:08:19.397544+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         },
         {
           "source": "Google News RSS (headline only)",
-          "title": "Google Stock Hits 52-Week Low at $262.73 as Search Growth Slows and AI Costs Surge - EBC Financial Group",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB0WWgzNVgzRkpzZEdzaklzdzdsd0xON1NQVmpVaTJRdXFvRjJ5N2xlMlV3SF9nbk5hU0prY21zRnIwY0Nub1pTdGQyMWlUS1hsYndmQ0lDUzlZaG9hUk9RTWMtR3JHSThvZHZuczRycFVpNWxoYVlPRXdEMDNfQQ?oc=5",
-          "published": "Thu, 26 Nov 2026 04:27:00 GMT",
-          "retrieved_at": "2026-11-28T04:09:27.488946+00:00",
+          "title": "Anthropic\u2019s Insider Unlock Puts Amazon\u2019s and Alphabet\u2019s Paper Gains on the Line - 24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPT2dmT3BGUzU2NVZicWEzdWdNUjlZLWYyeVlYRExweVBBSlQwQjh3NEJmdWUzUkc4cDJ2VHlHWWJaalhSWDdOdi1xdlRpcVowUGVkYml2UHpXU2Y1elJ3V19tYzBQaVNaY0swMVE4RnRRVWFTOXB4OVlFVl9idFNTbW04cENwNFphM0kyZ2Z0a04tckRJRjhva2t2bjdMaHZvTkZlZmlSVVBOeWhQTXJyZV96dlo5ZEQwcV8wMQ?oc=5",
+          "published": "Mon, 30 Nov 2026 13:05:00 GMT",
+          "retrieved_at": "2026-12-01T11:08:19.397547+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         },
         {
           "source": "Google News RSS (headline only)",
-          "title": "Jim Lebenthal Says This Is \"a Correction, Not Something Worse.\" Why He's Buying More Alphabet - 24/7 Wall St.",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeFBvTGdNOS1fcW9mZGRKcVhIZXVmeFZ4OGpIdDEyRzhaV0FlOXRtN2FUNFEtVXJvR0FNQlozZTVvZ0RDVDQ5TGMyc0hSa21HaXhTUUlJVjNKMzM1dDZsRDRsODE5ZGdqN0lwVzZPV3k5azZBQ1JFcHZOT2dSS2dBTEx2ZTQwLWVWb1FTMGtrRlV1bGZETndibTJwRWlId2o4OV9ja3dFc19lRWtlUWY5MVh4SzlLVU5PUkUxcmpyLWwxSWZRUHZnVmJKVzg?oc=5",
-          "published": "Thu, 26 Nov 2026 22:07:00 GMT",
-          "retrieved_at": "2026-11-28T04:09:27.488951+00:00",
+          "title": "Does Alphabet's $561B Cloud Backlog Give the Stock Revenue Visibility? - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN2g0Q0FNZEVQcTMtYVhMWTUtM3IxRWdqdkxCcEZOY2NQVExBcGd2dUhndS1JR0RySWpJMFNIbWhpT2tVTlBmZkZ6OHpQWTVoS3JHeUF4LVhYV19Gcy01Tmdpb21OZDQtaXBrVWZWRDRuSlF0TEdia2FKMmxiX2lTZTdxM21OZkJiZUxNY0RQRjRxSEpoeXdQOWw5UUtSRm8?oc=5",
+          "published": "Mon, 30 Nov 2026 13:51:00 GMT",
+          "retrieved_at": "2026-12-01T11:08:19.397550+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         }
@@ -2872,7 +2857,7 @@
             "title": "8-K \u2014 Alphabet Inc.",
             "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526475973/d91615d8k.htm",
             "published": "2026-11-24",
-            "retrieved_at": "2026-11-28T04:09:27.540327+00:00",
+            "retrieved_at": "2026-12-01T11:08:19.574514+00:00",
             "summary": "Official SEC EDGAR 8-K filing metadata (Accn: 0001193125-26-475973 | Period End: 2026-11-24 | 8-K Items: 8.01,9.01); full narrative document not parsed",
             "form": "8-K",
             "accession_number": "0001193125-26-475973",
@@ -2887,7 +2872,7 @@
             "title": "8-K \u2014 Alphabet Inc.",
             "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526449835/d174184d8k.htm",
             "published": "2026-11-05",
-            "retrieved_at": "2026-11-28T04:09:27.540354+00:00",
+            "retrieved_at": "2026-12-01T11:08:19.574531+00:00",
             "summary": "Official SEC EDGAR 8-K filing metadata (Accn: 0001193125-26-449835 | Period End: 2026-11-05 | 8-K Items: 8.01,9.01); full narrative document not parsed",
             "form": "8-K",
             "accession_number": "0001193125-26-449835",
@@ -2902,7 +2887,7 @@
             "title": "10-Q \u2014 Alphabet Inc.",
             "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
             "published": "2026-10-29",
-            "retrieved_at": "2026-11-28T04:09:27.540363+00:00",
+            "retrieved_at": "2026-12-01T11:08:19.574539+00:00",
             "summary": "Official SEC EDGAR 10-Q filing metadata (Accn: 0001652044-26-000084 | Period End: 2026-09-30); full narrative document not parsed",
             "form": "10-Q",
             "accession_number": "0001652044-26-000084",
@@ -2917,7 +2902,7 @@
             "title": "8-K \u2014 Alphabet Inc.",
             "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/goog-20261028.htm",
             "published": "2026-10-28",
-            "retrieved_at": "2026-11-28T04:09:27.540371+00:00",
+            "retrieved_at": "2026-12-01T11:08:19.574544+00:00",
             "summary": "Official SEC EDGAR 8-K filing metadata (Accn: 0001652044-26-000080 | Period End: 2026-10-28 | 8-K Items: 2.02,9.01); full narrative document not parsed",
             "form": "8-K",
             "accession_number": "0001652044-26-000080",
@@ -2932,7 +2917,7 @@
             "title": "8-K \u2014 Alphabet Inc.",
             "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526342390/d171253d8k.htm",
             "published": "2026-08-10",
-            "retrieved_at": "2026-11-28T04:09:27.540380+00:00",
+            "retrieved_at": "2026-12-01T11:08:19.574550+00:00",
             "summary": "Official SEC EDGAR 8-K filing metadata (Accn: 0001193125-26-342390 | Period End: 2026-08-10 | 8-K Items: 8.01,9.01); full narrative document not parsed",
             "form": "8-K",
             "accession_number": "0001193125-26-342390",
@@ -2947,7 +2932,7 @@
             "title": "10-Q \u2014 Alphabet Inc.",
             "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000071/goog-20260630.htm",
             "published": "2026-07-23",
-            "retrieved_at": "2026-11-28T04:09:27.540387+00:00",
+            "retrieved_at": "2026-12-01T11:08:19.574555+00:00",
             "summary": "Official SEC EDGAR 10-Q filing metadata (Accn: 0001652044-26-000071 | Period End: 2026-06-30); full narrative document not parsed",
             "form": "10-Q",
             "accession_number": "0001652044-26-000071",
@@ -3066,21 +3051,21 @@
         "price_basis": "UNADJUSTED_DAILY_OHLCV (Alpha Vantage TIME_SERIES_DAILY)",
         "ohlcv_verified": true,
         "latest_ohlcv": {
-          "open": 279.135,
-          "high": 279.58,
-          "low": 270.03,
-          "close": 274.96,
-          "volume": 22623041
+          "open": 278.46,
+          "high": 296.0,
+          "low": 278.3,
+          "close": 295.16,
+          "volume": 70487000
         },
-        "as_of": "2026-11-27",
-        "close": 274.96,
-        "ma20": 282.6055,
-        "ma50": 316.7933,
-        "return20_pct": -3.122,
-        "volatility_pct": 39.28,
-        "trend": "NEGATIVE",
+        "as_of": "2026-11-30",
+        "close": 295.16,
+        "ma20": 283.3715,
+        "ma50": 315.7057,
+        "return20_pct": 5.475,
+        "volatility_pct": 47.62,
+        "trend": "MIXED",
         "source_url": "https://www.alphavantage.co/documentation/",
-        "retrieved_at": "2026-11-28T04:09:27.082525+00:00",
+        "retrieved_at": "2026-12-01T11:08:19.031137+00:00",
         "is_realtime": false
       },
       "quality": "PRIMARY_EVIDENCE_PRESENT",
@@ -3089,17 +3074,17 @@
         "status": "NOT_CONFIGURED"
       },
       "signal": {
-        "label": "CAUTION",
+        "label": "WATCH",
         "reason": "Historical moving-average trend (USD) backed by verified primary filings and official financial metrics; not investment advice",
         "market": "US",
         "currency": "USD",
-        "as_of": "2026-11-27",
+        "as_of": "2026-11-30",
         "evidence_count": 8,
         "evidence_citations": [
           {
             "type": "market_data",
             "title": "Alpha Vantage Daily OHLCV Close (GOOGL)",
-            "as_of": "2026-11-27",
+            "as_of": "2026-11-30",
             "url": "https://www.alphavantage.co/documentation/"
           },
           {
@@ -3128,9 +3113,9 @@
           },
           {
             "type": "headline_discovery",
-            "title": "Alphabet Inc. (GOOG) is Attracting Investor Attention: Here is What You Should Know - Yahoo Finance",
-            "as_of": "Tue, 24 Nov 2026 13:00:04 GMT",
-            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQWhCYk52YlRQVkM1WmsxRUllNnE5cWxZR3diVUtFazFsVFZ3T0JmY3piaklTbjN1TWdiOUdRd2tEdjB5Si1EVkpKdHlIWHRfbHY3eWJFRUg2UXVnWmxTMGxHOFhYa0FKMUxlZ1dPbWN6ZkFpRks1T0lCYVZRZlh4QldoYmNCN3NBVFpBTmh0M1JaTjhhQWwwaEhteExvNzhKd05GeA?oc=5"
+            "title": "Google stock jumps amid plan to make Search a 'personal knowledge agent' - Yahoo Finance",
+            "as_of": "Mon, 30 Nov 2026 17:16:46 GMT",
+            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdW5xcUZvSTh6OXJjX0V5VEU0RWxRNUI0bG1JcXM0YlVJckpESy1JU0VEd1VzTm44TmtsUEp3ckM3UGJ3VXNuNjFQbE9aX01ZOElreWNOUDByUUVjRHFlN1UwQUlWOUhwZE9ZUzJCUDJONENiczdDLUNhbGU1aTlSVEFTNHNEMlJSSjk2eFdIbHJsNE95OHc3TmxSVlA1czNLOFZVWGRvSlJCd09BSUFnTnJGTG0tQW9Xdjl6ZDZrZzhPa3ljaVNGLXhB?oc=5"
           },
           {
             "type": "headline_discovery",
@@ -3140,9 +3125,9 @@
           },
           {
             "type": "headline_discovery",
-            "title": "Prediction: Here\u2019s Where Alphabet Stock Will Be in 5 Years - The Motley Fool",
-            "as_of": "Sat, 21 Nov 2026 07:50:02 GMT",
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ2JFc1VLb2otYmtIc3Zmd2dDeEY5RTRoekVfdmxTcUN3YXB3dE1BRDh5Vlc0d0VxcXpWbXVWR1ZqSHpVUzhkR2hkWENmVUxYNGtDV3lRV0RrbkFCN2xOM25iaHU5cEZWVEZnbldhREFrN25zOTRSTUN4UnZpYzJVZ01sQlJQNmxFWmZ2ck5tbUVPR25ILXBvcEFjMTJWREM5?oc=5"
+            "title": "Alphabet Stock Rallies 6%: What's Driving the Gains? - Benzinga",
+            "as_of": "Mon, 30 Nov 2026 18:14:02 GMT",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYTVYSUFuS0FyNHhVd3RtMUJoMEFLUl84dE5VT09WUXBWLWg2RU94bGdzS21qR2d0bFlRY3pwODVVM0tHVVJSRnhpSk9OdjFXa29ubEFMRE1yMTZJRlFmbzRxc1lNMjRRNEFKYmZ5MHhYOVdXbm5IVEx1c3ZOLXVGWXp0Ui1LQkZYTXgxOWpYZF9PcjZPM3NsRWJjcm1BeTlKLVVya2tPS1huaG56MHc?oc=5"
           }
         ],
         "uncertainty": "Historical end-of-day technicals (USD) and point-in-time reported accounting facts only; no forward earnings estimates or valuation multiples are fabricated."
@@ -3156,19 +3141,19 @@
       "pillars": {
         "technical": {
           "status": "VERIFIED_HISTORICAL_OHLCV",
-          "as_of": "2026-11-27",
+          "as_of": "2026-11-30",
           "currency": "USD",
-          "close_formatted": "USD $274.96",
-          "ma20_formatted": "USD $282.61",
-          "ma50_formatted": "USD $316.79",
-          "return20_pct": -3.122,
-          "trend": "NEGATIVE",
+          "close_formatted": "USD $295.16",
+          "ma20_formatted": "USD $283.37",
+          "ma50_formatted": "USD $315.71",
+          "return20_pct": 5.475,
+          "trend": "MIXED",
           "latest_ohlcv": {
-            "open": 279.135,
-            "high": 279.58,
-            "low": 270.03,
-            "close": 274.96,
-            "volume": 22623041
+            "open": 278.46,
+            "high": 296.0,
+            "low": 278.3,
+            "close": 295.16,
+            "volume": 70487000
           }
         },
         "fundamental": {
@@ -3279,11 +3264,11 @@
         "sentiment": {
           "status": "HEADLINE_DISCOVERY_ONLY",
           "headlines_count": 6,
-          "latest_published": "Tue, 24 Nov 2026 13:00:04 GMT",
+          "latest_published": "Mon, 30 Nov 2026 17:16:46 GMT",
           "note": "Company-filtered RSS headlines indicate topic activity only; article claims are unverified and never used alone to rank stocks."
         },
         "risk": {
-          "annualized_volatility_20d_pct": 39.28,
+          "annualized_volatility_20d_pct": 47.62,
           "data_quality_tier": "PRIMARY_EVIDENCE_PRESENT",
           "research_outcome": "COMPLETE",
           "uncertainties": []
@@ -3292,19 +3277,19 @@
       "five_pillar_summary": {
         "technical": {
           "status": "VERIFIED_HISTORICAL_OHLCV",
-          "as_of": "2026-11-27",
+          "as_of": "2026-11-30",
           "currency": "USD",
-          "close_formatted": "USD $274.96",
-          "ma20_formatted": "USD $282.61",
-          "ma50_formatted": "USD $316.79",
-          "return20_pct": -3.122,
-          "trend": "NEGATIVE",
+          "close_formatted": "USD $295.16",
+          "ma20_formatted": "USD $283.37",
+          "ma50_formatted": "USD $315.71",
+          "return20_pct": 5.475,
+          "trend": "MIXED",
           "latest_ohlcv": {
-            "open": 279.135,
-            "high": 279.58,
-            "low": 270.03,
-            "close": 274.96,
-            "volume": 22623041
+            "open": 278.46,
+            "high": 296.0,
+            "low": 278.3,
+            "close": 295.16,
+            "volume": 70487000
           }
         },
         "fundamental": {
@@ -3415,17 +3400,17 @@
         "sentiment": {
           "status": "HEADLINE_DISCOVERY_ONLY",
           "headlines_count": 6,
-          "latest_published": "Tue, 24 Nov 2026 13:00:04 GMT",
+          "latest_published": "Mon, 30 Nov 2026 17:16:46 GMT",
           "note": "Company-filtered RSS headlines indicate topic activity only; article claims are unverified and never used alone to rank stocks."
         },
         "risk": {
-          "annualized_volatility_20d_pct": 39.28,
+          "annualized_volatility_20d_pct": 47.62,
           "data_quality_tier": "PRIMARY_EVIDENCE_PRESENT",
           "research_outcome": "COMPLETE",
           "uncertainties": []
         }
       },
-      "finished_at": "2026-11-28T04:09:27.704812+00:00"
+      "finished_at": "2026-12-01T11:08:19.735408+00:00"
     },
     {
       "ticker": "SPY",
@@ -3453,15 +3438,15 @@
         "isin": null,
         "nse_bse_interchangeable": false
       },
-      "started_at": "2026-11-28T04:09:29.482459+00:00",
+      "started_at": "2026-12-01T11:08:21.561004+00:00",
       "agents": {
         "news": {
           "status": "COMPLETE",
-          "at": "2026-11-28T04:09:29.796137+00:00"
+          "at": "2026-12-01T11:08:21.916973+00:00"
         },
         "filings": {
           "status": "COMPLETE",
-          "at": "2026-11-28T04:09:29.872881+00:00"
+          "at": "2026-12-01T11:08:22.065391+00:00"
         },
         "fundamentals": {
           "status": "FAILED",
@@ -3488,52 +3473,52 @@
           "title": "SPY: Earnings Keep Rising, But Is The S&P 500 Actually Cheap? (NYSEARCA:SPY) - Seeking Alpha",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNanRoMHluNjJPS0ZhY29RYnFDdnpJcEdTd3dWMlplRU1tc3lxb2dlZHp5cF90OWpaZmhtXzU3XzdhTHllaG95azZrTVZXT0czYTRDbkVtV1NBbVJlZ1R3c2I5cDVJLXBsX0htaXB1ZFdUS09QQWRKbHlTbVplaElDR0JuMWpuOEc2cDZvUkZNOGw4c3Vsb1Vvag?oc=5",
           "published": "Wed, 25 Nov 2026 22:51:07 GMT",
-          "retrieved_at": "2026-11-28T04:09:29.796068+00:00",
+          "retrieved_at": "2026-12-01T11:08:21.916927+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         },
         {
           "source": "Google News RSS (headline only)",
-          "title": "JPMorgan Says the Biggest Risk to Stocks in 2027 Is the Fed - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSmpSZFNTUDFVaFZnR2s4TmxjdWFsS3dBVnBEQ254Y3pORVRublkyQ3hEaGFLaTFBQXRUV19FQ0lTQ3pudkUwbVhyUmVoSnc1S2NIRFRUUmN6RTVSaF85WFRhSHoxME00NHBjVURjTC1iUTNSUGVkeUtFNEttaFhXOEJDNDRrbExwVE82SEphVVVlY1R0RzRfaUtWVEt6QkE?oc=5",
-          "published": "Wed, 25 Nov 2026 16:27:50 GMT",
-          "retrieved_at": "2026-11-28T04:09:29.796101+00:00",
+          "title": "SPDR S&P 500 ETF (SPY) latest stock news and headlines - Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5vRzJwX1RibFB1TWJpNHNlVzFxODItZWRYd2J0cV9pVlRpOXBQMnNOVE1QUlF0bTNUV3FoZTd3Q1FDUFBHenZqNTZzMGNsbi1xRnZWbmpwMA?oc=5",
+          "published": "Tue, 01 Dec 2026 00:49:08 GMT",
+          "retrieved_at": "2026-12-01T11:08:21.916945+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         },
         {
           "source": "Google News RSS (headline only)",
-          "title": "CRWD Stock Earnings Prediction: Will CrowdStrike Beat Earnings? What to expect for the SPY this week - Moomoo",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPXzlOTTNobi1JTDNEN3JXbG9ESzYzVVVIUUwxeERSZFFqbHBRVjV0Y09ISGliQzhEVHdHOHFZTnBwMU52SzRsbnZGcHMyczNtWEdiZkFGdktBM09McW9yeVN5azV2ZDc4YkVqdkZEZGlRYmplUGdGbXRJd193U05kWm1RYzlucm12N2FHWHo3dFR4eTE3U3M5RlZJV2FaaVJxcXc0YlN2YVVQaFM3WTJ2ZVJCLURTcC1TbVZHZWFCR1Q?oc=5",
-          "published": "Sun, 22 Nov 2026 16:59:41 GMT",
-          "retrieved_at": "2026-11-28T04:09:29.796107+00:00",
+          "title": "This Feels Like 2018 All Over Again (NYSEARCA:SPY) - Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcE85V0JvdEpHbVBkemE5TDZyZkY1TFJGR2dJLWVFVW0zZy1DX3NpSEhlSG5YcTJQTG1scnR6X2xGTHkxaF93ZllDUG83QjNDaklVZWZGTWF0aHI2Q3hkWTJhdWp5bkIzRVktSEdNQjBmSmt6TW9pcjd3QTlCVXVicERn?oc=5",
+          "published": "Sun, 29 Nov 2026 12:30:33 GMT",
+          "retrieved_at": "2026-12-01T11:08:21.916950+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         },
         {
           "source": "Google News RSS (headline only)",
-          "title": "Down 26% This Year, Is It Time to Buy Salesforce Stock Before Earnings? - 24/7 Wall St.",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQajNLRzB1SllHODZ1OUwzY0tfc09PNHZoZW5XOUZ6RGRZSVJLZ2lkYVV0bkhsX0poWDlXc1ljdXpwUjNEN0EyX1A5cGtySG9uNHBfSjJ4d3pySE1JUGRsM1JfcmdpVElOVjhRaHh2dWUxc1E5NVpnS2ZjTWF2aHFqX05uUjk1b29Gejkyb3JZVFBSQ1RhZkUwMUc1ajZ1elFKZm84OFF6a0RUcVEzRDFVV2ZR?oc=5",
-          "published": "Fri, 27 Nov 2026 12:57:00 GMT",
-          "retrieved_at": "2026-11-28T04:09:29.796112+00:00",
+          "title": "SPDR S&P 500 ETF (SPY) stock price, news, quote and history - Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLYmJoUXdYVUJTUzNVUzZGMUJ1aVZ6M2JPanJBTXI5c3JiSW50YURwdkNmTF9NSjA1UFB4ZzlXTGsyZXlkcTBPNWpaZ2xmODFRakJ4VzJkQjFQal9fb1I4WA?oc=5",
+          "published": "Sat, 28 Nov 2026 06:11:21 GMT",
+          "retrieved_at": "2026-12-01T11:08:21.916953+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         },
         {
           "source": "Google News RSS (headline only)",
-          "title": "Stocks Rally as a Rebound in the AI Trade Gathers Pace - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTGxqY0RoX1RERWhlWmdYQ2lqU19IazNQTHpHT2NsYXZzNnVfWWZzakVER3Zra2pvaVotMFlHb055VjZOZFJNUmhJTWpoY1JxN005cTNhQmlBdUdGZ2FBbkpOWHBEa01icHdFVkFKUWx2akpNZE9ncFRaMGQ5aDdxT0xDektrZ2pSTnhwdm9aOHRvaHNYN29fcFZDbnV0dXZncHFKQ1JYbXlvQjZkX05PZlZpSQ?oc=5",
-          "published": "Fri, 27 Nov 2026 16:08:45 GMT",
-          "retrieved_at": "2026-11-28T04:09:29.796117+00:00",
+          "title": "SPY Dec 2026 761.000 call (SPY261202C00761000) interactive stock chart - Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lUVRzdEdQaENXOHczNFgteHZDRzVsbzV3bXJyaDhQck40Vk9yeUs1RjBmMlJkUEp5VUUwMlU3NUJMWmF3S0lFRnBDLVNKb080RFBGS2kwQWczb3NLWlJKVDdON2M5RndYSG5xTA?oc=5",
+          "published": "Mon, 30 Nov 2026 15:00:19 GMT",
+          "retrieved_at": "2026-12-01T11:08:21.916956+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         },
         {
           "source": "Google News RSS (headline only)",
-          "title": "Wall Street Closes Higher in a Short Black Friday Session - Stock Titan",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOTBoeE1tN0xqUHNhZUw4MnI2bjNLM0xvdzh0cjNJa1BqYkF6bW9qbktJdjR3YjdIcTFPaC1ULXh2Vk50cF9DYzVLcmdYV1h6UDkzSkU2ZE1QNWhYOGZSTWhGdmVWN2dISWJlcHE0SzNWY1M4VF96ZWt3eEVlemZtOHl3?oc=5",
-          "published": "Fri, 27 Nov 2026 12:01:53 GMT",
-          "retrieved_at": "2026-11-28T04:09:29.796121+00:00",
+          "title": "SPY Dec 2026 721.000 call (SPY261209C00721000) interactive stock chart - Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ob2sydjFLTTBnV0ZSbXBWdEFhdmJBNVFmdGI5dGlHTjlNT0NhaHZ3MjFNNFpfQ2RzYlRNdDJTR2QxajF5dVhubUstWkhTTjRkUFZCRGpxZF9oWGdBV1IzUnBDUUhudG5XUDdMZA?oc=5",
+          "published": "Sun, 29 Nov 2026 04:40:31 GMT",
+          "retrieved_at": "2026-12-01T11:08:21.916959+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         }
@@ -3553,21 +3538,21 @@
         "price_basis": "UNADJUSTED_DAILY_OHLCV (Alpha Vantage TIME_SERIES_DAILY)",
         "ohlcv_verified": true,
         "latest_ohlcv": {
-          "open": 725.86,
-          "high": 729.15,
-          "low": 719.61,
-          "close": 728.32,
-          "volume": 40442229
+          "open": 731.83,
+          "high": 735.74,
+          "low": 728.83,
+          "close": 732.92,
+          "volume": 59930670
         },
-        "as_of": "2026-11-27",
-        "close": 728.32,
-        "ma20": 738.277,
-        "ma50": 757.2032,
-        "return20_pct": -5.334,
-        "volatility_pct": 32.78,
+        "as_of": "2026-11-30",
+        "close": 732.92,
+        "ma20": 737.137,
+        "ma50": 756.6278,
+        "return20_pct": -3.017,
+        "volatility_pct": 32.88,
         "trend": "NEGATIVE",
         "source_url": "https://www.alphavantage.co/documentation/",
-        "retrieved_at": "2026-11-28T04:09:29.481719+00:00",
+        "retrieved_at": "2026-12-01T11:08:21.560360+00:00",
         "is_realtime": false
       },
       "quality": "PARTIAL_EVIDENCE",
@@ -3580,13 +3565,13 @@
         "reason": "Primary filings and comparable filed metrics not both present",
         "market": "US",
         "currency": "USD",
-        "as_of": "2026-11-27",
+        "as_of": "2026-11-30",
         "evidence_count": 4,
         "evidence_citations": [
           {
             "type": "market_data",
             "title": "Alpha Vantage Daily OHLCV Close (SPY)",
-            "as_of": "2026-11-27",
+            "as_of": "2026-11-30",
             "url": "https://www.alphavantage.co/documentation/"
           },
           {
@@ -3597,15 +3582,15 @@
           },
           {
             "type": "headline_discovery",
-            "title": "JPMorgan Says the Biggest Risk to Stocks in 2027 Is the Fed - Yahoo Finance",
-            "as_of": "Wed, 25 Nov 2026 16:27:50 GMT",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSmpSZFNTUDFVaFZnR2s4TmxjdWFsS3dBVnBEQ254Y3pORVRublkyQ3hEaGFLaTFBQXRUV19FQ0lTQ3pudkUwbVhyUmVoSnc1S2NIRFRUUmN6RTVSaF85WFRhSHoxME00NHBjVURjTC1iUTNSUGVkeUtFNEttaFhXOEJDNDRrbExwVE82SEphVVVlY1R0RzRfaUtWVEt6QkE?oc=5"
+            "title": "SPDR S&P 500 ETF (SPY) latest stock news and headlines - Yahoo Finance UK",
+            "as_of": "Tue, 01 Dec 2026 00:49:08 GMT",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5vRzJwX1RibFB1TWJpNHNlVzFxODItZWRYd2J0cV9pVlRpOXBQMnNOVE1QUlF0bTNUV3FoZTd3Q1FDUFBHenZqNTZzMGNsbi1xRnZWbmpwMA?oc=5"
           },
           {
             "type": "headline_discovery",
-            "title": "CRWD Stock Earnings Prediction: Will CrowdStrike Beat Earnings? What to expect for the SPY this week - Moomoo",
-            "as_of": "Sun, 22 Nov 2026 16:59:41 GMT",
-            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPXzlOTTNobi1JTDNEN3JXbG9ESzYzVVVIUUwxeERSZFFqbHBRVjV0Y09ISGliQzhEVHdHOHFZTnBwMU52SzRsbnZGcHMyczNtWEdiZkFGdktBM09McW9yeVN5azV2ZDc4YkVqdkZEZGlRYmplUGdGbXRJd193U05kWm1RYzlucm12N2FHWHo3dFR4eTE3U3M5RlZJV2FaaVJxcXc0YlN2YVVQaFM3WTJ2ZVJCLURTcC1TbVZHZWFCR1Q?oc=5"
+            "title": "This Feels Like 2018 All Over Again (NYSEARCA:SPY) - Seeking Alpha",
+            "as_of": "Sun, 29 Nov 2026 12:30:33 GMT",
+            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcE85V0JvdEpHbVBkemE5TDZyZkY1TFJGR2dJLWVFVW0zZy1DX3NpSEhlSG5YcTJQTG1scnR6X2xGTHkxaF93ZllDUG83QjNDaklVZWZGTWF0aHI2Q3hkWTJhdWp5bkIzRVktSEdNQjBmSmt6TW9pcjd3QTlCVXVicERn?oc=5"
           }
         ],
         "uncertainty": "Incomplete primary financial evidence: verified official filing documents and company-specific accounting metrics are required before issuing a research ranking."
@@ -3623,19 +3608,19 @@
       "pillars": {
         "technical": {
           "status": "VERIFIED_HISTORICAL_OHLCV",
-          "as_of": "2026-11-27",
+          "as_of": "2026-11-30",
           "currency": "USD",
-          "close_formatted": "USD $728.32",
-          "ma20_formatted": "USD $738.28",
-          "ma50_formatted": "USD $757.20",
-          "return20_pct": -5.334,
+          "close_formatted": "USD $732.92",
+          "ma20_formatted": "USD $737.14",
+          "ma50_formatted": "USD $756.63",
+          "return20_pct": -3.017,
           "trend": "NEGATIVE",
           "latest_ohlcv": {
-            "open": 725.86,
-            "high": 729.15,
-            "low": 719.61,
-            "close": 728.32,
-            "volume": 40442229
+            "open": 731.83,
+            "high": 735.74,
+            "low": 728.83,
+            "close": 732.92,
+            "volume": 59930670
           }
         },
         "fundamental": {
@@ -3658,7 +3643,7 @@
           "note": "Company-filtered RSS headlines indicate topic activity only; article claims are unverified and never used alone to rank stocks."
         },
         "risk": {
-          "annualized_volatility_20d_pct": 32.78,
+          "annualized_volatility_20d_pct": 32.88,
           "data_quality_tier": "PARTIAL_EVIDENCE",
           "research_outcome": "PARTIAL",
           "uncertainties": [
@@ -3669,19 +3654,19 @@
       "five_pillar_summary": {
         "technical": {
           "status": "VERIFIED_HISTORICAL_OHLCV",
-          "as_of": "2026-11-27",
+          "as_of": "2026-11-30",
           "currency": "USD",
-          "close_formatted": "USD $728.32",
-          "ma20_formatted": "USD $738.28",
-          "ma50_formatted": "USD $757.20",
-          "return20_pct": -5.334,
+          "close_formatted": "USD $732.92",
+          "ma20_formatted": "USD $737.14",
+          "ma50_formatted": "USD $756.63",
+          "return20_pct": -3.017,
           "trend": "NEGATIVE",
           "latest_ohlcv": {
-            "open": 725.86,
-            "high": 729.15,
-            "low": 719.61,
-            "close": 728.32,
-            "volume": 40442229
+            "open": 731.83,
+            "high": 735.74,
+            "low": 728.83,
+            "close": 732.92,
+            "volume": 59930670
           }
         },
         "fundamental": {
@@ -3704,7 +3689,7 @@
           "note": "Company-filtered RSS headlines indicate topic activity only; article claims are unverified and never used alone to rank stocks."
         },
         "risk": {
-          "annualized_volatility_20d_pct": 32.78,
+          "annualized_volatility_20d_pct": 32.88,
           "data_quality_tier": "PARTIAL_EVIDENCE",
           "research_outcome": "PARTIAL",
           "uncertainties": [
@@ -3712,11 +3697,11 @@
           ]
         }
       },
-      "finished_at": "2026-11-28T04:09:30.038315+00:00"
+      "finished_at": "2026-12-01T11:08:22.176655+00:00"
     }
   ],
   "status": "PARTIAL",
-  "finished_at": "2026-11-28T04:09:30.041996+00:00",
+  "finished_at": "2026-12-01T11:08:22.178933+00:00",
   "outcome_counts": {
     "COMPLETE": 5,
     "PARTIAL": 1,
