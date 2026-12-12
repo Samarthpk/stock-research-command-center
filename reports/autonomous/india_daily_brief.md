@@ -1,11 +1,11 @@
 # Autonomous Equity Research Report — Market: IN
 
-- **Mission ID:** `20261211T041402Z-IN`
+- **Mission ID:** `20261212T035945Z-IN`
 - **Overall Mission Status:** `PARTIAL`
-- **Market Session Date:** `2026-12-10`
+- **Market Session Date:** `2026-12-11`
 - **Native Currency:** `INR`
-- **Started (UTC):** `2026-12-11T04:14:02.930992+00:00`
-- **Completed (UTC):** `2026-12-11T04:14:14.933406+00:00`
+- **Started (UTC):** `2026-12-12T03:59:45.403039+00:00`
+- **Completed (UTC):** `2026-12-12T03:59:59.380439+00:00`
 - **Policy:** historical and public sources; native currencies preserved (USD/INR); no trading
 
 ## Research Outcome Breakdown (COMPLETE vs. PARTIAL vs. FAILED)
@@ -16,12 +16,11 @@
 > Screening categories (`INVESTIGATE`, `WATCH`, `CAUTION`, `INSUFFICIENT_EVIDENCE`) are research priorities, not buy/sell advice. No company is ever ranked without verified primary filings, company-specific official financial metrics, and historical price data. Automated trading is disabled.
 
 ## [IN] RELIANCE (Reliance Industries Limited) — Outcome: `PARTIAL` | Ranking: `INSUFFICIENT_EVIDENCE`
-- **Evidence Tier:** `PARTIAL_EVIDENCE` | **As-Of Date:** `2026-12-10` | **Currency:** `INR`
+- **Evidence Tier:** `PARTIAL_EVIDENCE` | **As-Of Date:** `2026-12-11` | **Currency:** `INR`
 - **Signal Rationale:** Primary official exchange filings and verified company-specific IND-AS financial metrics not both present; companies are never ranked on portal URLs or news headlines alone
 - **Uncertainty Disclosure:** Incomplete primary financial evidence: verified official filing documents and company-specific accounting metrics are required before issuing a research ranking.
-- **Technical Summary (INR — `UNADJUSTED_DAILY_OHLCV (Alpha Vantage TIME_SERIES_DAILY)`):** Close INR ₹1,277.75 | MA20 INR ₹1,351.79 | MA50 INR ₹1,270.83 | 20D Return -4.174% | 20D Ann. Vol 20.57% | Trend: `MIXED`
+- **Technical Summary (INR — `UNADJUSTED_DAILY_OHLCV (Alpha Vantage TIME_SERIES_DAILY)`):** Close INR ₹1,282.20 | MA20 INR ₹1,349.19 | MA50 INR ₹1,272.51 | 20D Return -3.89% | 20D Ann. Vol 20.55% | Trend: `MIXED`
 - **Missing / Unverified Data:**
-  - Company-specific official BSE/NSE PDF or XBRL regulatory filing documents (SEBI LODR Reg 30/33/34).
   - Verified company-specific IND-AS numerical accounting metrics in INR parsed from official exchange filings.
 - **Unsupported Conclusions (Explicitly Withheld):**
   - Valuation multiples (P/E, P/B, EV/EBITDA) and intrinsic value price targets (not computed without verified diluted share counts and period-aligned earnings).
@@ -29,27 +28,18 @@
   - Treating general news headlines or secondary media articles as primary regulatory evidence.
   - Directional research priority ranking (INVESTIGATE / WATCH / CAUTION) — withheld until primary filings, official financial metrics, and consistent market data are all verified.
 - **Verified Citations:**
-  - [Alpha Vantage Daily OHLCV Close (RELIANCE.BSE)](https://www.alphavantage.co/documentation/) (as of `2026-12-10`)
-  - [Reliance Industries Q2 Results Preview: 30 October Board Meeting To Review Earnings And Proposed Debt Fundraising Through NCDs - Kotak Neo](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRUhWMzA4NGRNUWxCUEhmZWRtTFp0SUo3dmY4V1lmcU9VaEJ4eVpnQWx0NExtSk9CSzJDNjZvOVFpbzdfVXBTMmNkRm9JX05NV1k2QkI0azBvUW4wR2FnV3pYa3daQXdSM010ZmFqOE04M3ZVQXdNQ2JNa1ctbVZNMHlqeDhTbWFwU1hNVFAwV1RMZ1p0ak9ZX2RR?oc=5) (as of `Tue, 27 Oct 2026 07:00:00 GMT`)
-  - [RIL's Q2 FY27 Performance: Delivering strong operational excellence across businesses.
-
-Highest ever Gross Revenue hits 3,62,268 Crore, up 27.8% Y-o-Y, with record quarterly EBITDA at ₹62,409 Crore (EBITDA Margin of 17.2%) and Net Profit (PAT) reaching a new high of ₹29,550 Crore, up 33.8% Y-o-Y.
-
-"During 2Q FY27, our businesses delivered a strong performance despite a complex operating environment. Commodity markets remained volatile while geopolitical tensions continued to weigh on global supply chains." - Mukesh D. Ambani, Chairman and Managing Director, Reliance Industries Limited
-
-"I feel honored to be a part of this business that contributes to India's energy stability and self-sufficiency in times of crisis. We will continue to build on our strengths, exercising operational discipline and deliver greater value." - Anant M. Ambani, Executive Director, Reliance Industries Limited
-
-#RelianceIndustries #RIL Results #Q2Results #EnergySecurity #Growth Engine #OilToChemicals - Facebook](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNMXJ4QllhR1RVWUJpTEtsZ0Zmb2NSMVI1UWpPY1cxRUphSkxRNHBvV0NfbkNpQk14YnZKWFl5QUlvaUl2VUNMSDFlb2toWm43akp2LVk5MzVsVnNQUEM3QzQ5WFFWVGllZEk2eHVjOHEydzB4TE96SHhzM0RwbHNSay1XV0pkN1poM1VYZy1Oc1p4THowcjR0SlFUY0hPSExoOVpjR2hocDZKeGVrTWU2TTFJMlc4ZkVlOXVPZjctVExVVGZXOWRDOUZFRGZicVpBRUJyTVk4SVd6QnlyZng1RnJ5c1FUWDFkR0JScw?oc=5) (as of `Fri, 30 Oct 2026 07:00:00 GMT`)
-  - [Reliance Industries stock rating: Goldman eyes 32% rally as O2C, Jio earnings growth offset retail... - Moneycontrol.com](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQLW93NmR3ODNnSUthVnA0Zm1jMm5qMWdqa2RnbFJTT3diYmUwejZIT3NkT1FWWXhSX2dnYktmR09MV19Lc09hMW5weTJXeDZyZmRubllTWGIzYi1WVnJIQ0JVSDNIanVJVTF6SDBMS0lZcFRSQV9HdThTZ2tjR0FlN1d5ZGwzQmFod0xHa0s1Z0RtM1loMVpzUEVCa0hjamY2bERGbXhFc0UySGMteFBVZXAxWHQycy1nakdlODg1b3IzallQVThVZlpLNzc2a2ZHQ0VXQWdQVEhFMnY3ZlluQU55cGJTOHNBVVVWYTIySDgtRGZZUVl0SGRITGgzZ9IBgwJBVV95cUxOTG11MWxGUUJwLWxIMG5DekFYaVpaakViamRwZG53MS1OTEQ2cTZ2Q2VwM1hoc20zWXNtT3l6dk1LWjQyRlFpcmJzVXdWY2RRblFDXy1NZlBxb3lJd2hEWEhObG1EbUl3eVRhQjRSN0QxM0NtbVNBQVlYOG1lLUx6Tlp6aWY5SEpsbU1BWkxtRE1PTEtqb0MtREc5bjcwR1JTOFdEdEVMLXdkNy1xUnpQeVpxcGkyRzBUaHhzSExvcUxZYVpDc0ptd3c1d3ZDR2ZhQkc5c1R3bXNXRXZTZ0J1LThaOHhjeXF4VnYyS3FzRzJsbm5VSHlQa1MtTUhSc3pWZ3NV?oc=5) (as of `Mon, 07 Dec 2026 06:26:53 GMT`)
-  - [Reliance Industries (NSEI:RELIANCE) Stock Forecast & Analyst Predictions - Simply Wall St](https://news.google.com/rss/articles/CBMijgFBVV95cUxQODVZTmlNNzAxUlJYYWNvVnlCSk5qNWdpVUM4bUhZNmxVSHhDbExNaDYzVTZzeU9PVUdUSW5ORlBOakRrRUEwSVYta25RaThpdWlZamhPajcyTS1GbjIwQmRiREdCUFpKWWZpbEVxbFFSbW5MZXZKa3BXSkh4YWpMSzd0bmJjTUtSZHE0V1Z3?oc=5) (as of `Tue, 08 Dec 2026 08:00:00 GMT`)
+  - [Alpha Vantage Daily OHLCV Close (RELIANCE.BSE)](https://www.alphavantage.co/documentation/) (as of `2026-12-11`)
+  - [Reliance Industries Ltd — Announcement under Regulation 30 (LODR)-Press Release / Media Release](https://www.bseindia.com/xml-data/corpfiling/AttachLive/78a4ca53-4d20-4132-a0dc-3bd2bcae664e.pdf) (as of `2026-12-11T12:09:40.223`)
+  - [Reliance Industries Ltd — Update To Disclosure Dated March 4, 2025 On The KG D6 - Gas Migration Claims Against Reliance Industries Limited (RIL) By Government Of India (Goi)](https://www.bseindia.com/xml-data/corpfiling/AttachLive/6484253b-0cdd-4b16-9a52-2ae19f537b6e.pdf) (as of `2026-12-11T11:53:39.48`)
+  - [Reliance Industries Ltd — Disclosure Under Regulation 30 Of The Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015](https://www.bseindia.com/xml-data/corpfiling/AttachLive/82bf33a6-11e7-4136-8c94-f66c46967e26.pdf) (as of `2026-12-01T16:23:50.07`)
+  - [Reliance Industries Ltd — Change In The Corporate Office Address Of Registrar And Transfer Agent (RTA) Of The Company.](https://www.bseindia.com/xml-data/corpfiling/AttachLive/51a3be29-d00d-49b8-bcef-79293eb0f702.pdf) (as of `2026-11-30T22:51:56.92`)
 
 ## [IN] TCS (Tata Consultancy Services Limited) — Outcome: `PARTIAL` | Ranking: `INSUFFICIENT_EVIDENCE`
-- **Evidence Tier:** `PARTIAL_EVIDENCE` | **As-Of Date:** `2026-12-10` | **Currency:** `INR`
+- **Evidence Tier:** `PARTIAL_EVIDENCE` | **As-Of Date:** `2026-12-11` | **Currency:** `INR`
 - **Signal Rationale:** Primary official exchange filings and verified company-specific IND-AS financial metrics not both present; companies are never ranked on portal URLs or news headlines alone
 - **Uncertainty Disclosure:** Incomplete primary financial evidence: verified official filing documents and company-specific accounting metrics are required before issuing a research ranking.
-- **Technical Summary (INR — `UNADJUSTED_DAILY_OHLCV (Alpha Vantage TIME_SERIES_DAILY)`):** Close INR ₹2,671.35 | MA20 INR ₹2,522.56 | MA50 INR ₹2,411.87 | 20D Return 8.191% | 20D Ann. Vol 36.6% | Trend: `POSITIVE`
+- **Technical Summary (INR — `UNADJUSTED_DAILY_OHLCV (Alpha Vantage TIME_SERIES_DAILY)`):** Close INR ₹2,645.00 | MA20 INR ₹2,533.38 | MA50 INR ₹2,424.05 | 20D Return 8.915% | 20D Ann. Vol 36.72% | Trend: `POSITIVE`
 - **Missing / Unverified Data:**
-  - Company-specific official BSE/NSE PDF or XBRL regulatory filing documents (SEBI LODR Reg 30/33/34).
   - Verified company-specific IND-AS numerical accounting metrics in INR parsed from official exchange filings.
 - **Unsupported Conclusions (Explicitly Withheld):**
   - Valuation multiples (P/E, P/B, EV/EBITDA) and intrinsic value price targets (not computed without verified diluted share counts and period-aligned earnings).
@@ -57,19 +47,18 @@ Highest ever Gross Revenue hits 3,62,268 Crore, up 27.8% Y-o-Y, with record quar
   - Treating general news headlines or secondary media articles as primary regulatory evidence.
   - Directional research priority ranking (INVESTIGATE / WATCH / CAUTION) — withheld until primary filings, official financial metrics, and consistent market data are all verified.
 - **Verified Citations:**
-  - [Alpha Vantage Daily OHLCV Close (TCS.BSE)](https://www.alphavantage.co/documentation/) (as of `2026-12-10`)
-  - [Tata Sons Board Meeting on November 30 Puts Tata Group Stocks in Focus; TCS, Tata Steel Gain Over 2% While Trent and Indian Hotels Decline - Kotak Neo](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTGRkSVdLZVFxb3dvcWlUM3Z3dEFrTXY4RlFTWVNvWmljbUFIMnB4Vm1sNjRLVDVtcGhWaHZGX2lUQnVqaTJSZk9NOXdSYTVMN3pBWE52ZTQ4b2xpUjhENDQwWHJHNDN6dHpfdjVaS01OazhjT0Y4U0ZzOWtnbTg2QWhneE1PUDVkcGlkTFYzVXBUeGx5T1VqQ2ZMMl9lLXZ3SFczTGhUSWZ6ajg1T2xpUFkyaVhhcDlYSXQybWxuaGtLdkd6Mk5kSGxkQW5DVkJCQy1lNGl4LXNTVHNCT19yTw?oc=5) (as of `Thu, 26 Nov 2026 08:00:00 GMT`)
-  - [Tech Mahindra, Wipro, Infosys, TCS jump up to 7%: Why are IT stocks rising today? - India Today](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOR1c5ak9lamZFWWV6N2h5Zkp1RDlRVGxTN05lbWZ1aVNnTjMzVTlIYklXdTBiRUl5UmV1Tm9zaFN3UzlqN2Y1Y2c4eEVxWmJJQktxOUd4VGVvRU5XaTN0VWtHN2ctVDZkTl9HcFI0TkF3cVMxSHJtby1PLWFuRUJTMHBDaXllRWlDeTN5RHJreWJROXh3RE5kbmFpQXpYWXJTaVE1NzJtajVWOVQwejVYWTNfZWoyUVR6LTJsd0YzQU1FU3pON1h0OXlFcGFvRWM5TGtWSG5GcGV2NVhuQ25QVjBuc0pLSmtpck1qbEs4YWFYX1Z1eDF1cHpDY9IBgAJBVV95cUxNb0NmSU5PdUhmclVFUDRaZWlQN2Z0RVo4Q3JmZE9JY1R2YTNFSUdnel9VVGVSSldPcUs2dmZkelg2Wl9UU0x0WGdTeHNYN19scDN5MUNleTZTQWpDZnZQcTl4SEV3V0dGRzRJWEFRLTE4UE15WVZRNjFwTzAwNER2YkZNQ3RRVWY0X1c0RGRzVkp2XzVUblctNXpib0k4OW04NlBFaTU0elM3d2JQTnZGOXNkX0RZZWlvLV9iYzd5Y3RCMGVKZDFZQXFneXN4LUtuSTlGX0lkTjc1XzhhMEhTSTEzUkY5RUhGSE0xSmxmN1ZldkRtZ0Q0ZnY5a0FmZjEz?oc=5) (as of `Fri, 16 Oct 2026 07:00:00 GMT`)
-  - [TCS Share Price Jumps Over 4% as Nifty IT Hits Nearly 10-Month High Amid Strong Recovery in IT Stocks - Kotak Neo](https://news.google.com/rss/articles/CBMipwFBVV95cUxQZHM4bGFIcFFCby13eGd0R2YyZW9GRmdrWm9uUDM0V2Fac1VPeDVCWHdQblMtc1lJSGRsRUtnazdnenA5Y0hZM1VJZlhOZjNQbDY0eUpmRnR4el9kbjlPLUQzekFmcU4wZ09qX2VvZWplMm9PN21XQ2NEX1pmTzBOVXZqYWY4NXpGeG1sbFdHYUE3UHUxOWNMM29xSjFwODVoaU1XbGVTVQ?oc=5) (as of `Mon, 07 Dec 2026 10:11:20 GMT`)
-  - [Stock to buy today: TCS (₹2,575) - BusinessLine](https://news.google.com/rss/articles/CBMisgFBVV95cUxPdXRHTExZNjdxTklJYUFBMmx4eGRaQWw5aWNiTkk3VVpjQ0FQZnFlZDgtSnBheWNyMkVOUWNBdjhPblZDaUZHaTNIYTZONkhTMEFBYnVXX1NON3ZxaU1hcnh0RXQ1UmQxb3FTQ3V0ZDRwcGc1M3lvNHJJUFdaWlZNRXJhd3lVdDBpZGZLVUs3RFNTR3FHdkE5MkdKeVZkWlQtUDJEY0hTM3RvQ2pzeG1Edkd30gG4AUFVX3lxTE1NSzFNV0MwYmJPb0NRSExQaTNNd2p4NjBDaThtYm96cDFyY1I4Uno1V1BmMnc1TmE3MDRvb3pCcm5LU1V4TERyazVlYjhmT3hfYjJEQXh3d3o4eWhkU1hrY2k1QmMzSF9CNmEyM1RsYThLTVdLSmQ3alJrTzQ5cTZCYk9zVTBYTmYyRElWWGRHVmR4YXpOOHpfMFNTYmFta05SNDhjY3ZTY1RHdUxNSXBwcDMzS1dLZ0U?oc=5) (as of `Mon, 30 Nov 2026 08:00:00 GMT`)
+  - [Alpha Vantage Daily OHLCV Close (TCS.BSE)](https://www.alphavantage.co/documentation/) (as of `2026-12-11`)
+  - [Tata Consultancy Services Ltd — Press Release - TCS Selected By Agfa To Support The AI-Led Transformation Of Its Global IT Operations](https://www.bseindia.com/xml-data/corpfiling/AttachLive/4ec238ae-8d5a-4c80-927e-2b1eb0e26717.pdf) (as of `2026-12-10T12:01:56.287`)
+  - [Tata Consultancy Services Ltd — Press Release - TCS To Reimagine Bureau Of Indian Standards' Manakonline As An AI-Powered Digital Platform](https://www.bseindia.com/xml-data/corpfiling/AttachLive/09b51343-c9b2-4535-aa4e-054bf6fcc855.pdf) (as of `2026-12-09T11:31:48.87`)
+  - [Tata Consultancy Services Ltd — Press Release - TCS Selected As The First Systems Integrator To Bring Mistral'S Crash Dynamics Model To Global Auto-Makers](https://www.bseindia.com/xml-data/corpfiling/AttachLive/6ab214f0-94d4-4eed-a1b4-4b5fa3e42579.pdf) (as of `2026-12-08T11:30:39.663`)
+  - [Tata Consultancy Services Ltd — Press Release - TCS-SAP Future-Ready Skies Study: 51% Of Aerospace And Defense Companies See Manufacturing As A Leading Source Of AI Value](https://www.bseindia.com/xml-data/corpfiling/AttachLive/97780c89-7987-4987-9b46-9f0df17cf8af.pdf) (as of `2026-12-04T11:35:55.367`)
 
 ## [IN] HDFCBANK (HDFC Bank Limited) — Outcome: `PARTIAL` | Ranking: `INSUFFICIENT_EVIDENCE`
-- **Evidence Tier:** `PARTIAL_EVIDENCE` | **As-Of Date:** `2026-12-10` | **Currency:** `INR`
+- **Evidence Tier:** `PARTIAL_EVIDENCE` | **As-Of Date:** `2026-12-11` | **Currency:** `INR`
 - **Signal Rationale:** Primary official exchange filings and verified company-specific IND-AS financial metrics not both present; companies are never ranked on portal URLs or news headlines alone
 - **Uncertainty Disclosure:** Incomplete primary financial evidence: verified official filing documents and company-specific accounting metrics are required before issuing a research ranking.
-- **Technical Summary (INR — `UNADJUSTED_DAILY_OHLCV (Alpha Vantage TIME_SERIES_DAILY)`):** Close INR ₹854.90 | MA20 INR ₹844.29 | MA50 INR ₹769.41 | 20D Return 5.713% | 20D Ann. Vol 26.84% | Trend: `POSITIVE`
+- **Technical Summary (INR — `UNADJUSTED_DAILY_OHLCV (Alpha Vantage TIME_SERIES_DAILY)`):** Close INR ₹868.60 | MA20 INR ₹847.12 | MA50 INR ₹772.38 | 20D Return 6.99% | 20D Ann. Vol 26.7% | Trend: `POSITIVE`
 - **Missing / Unverified Data:**
-  - Company-specific official BSE/NSE PDF or XBRL regulatory filing documents (SEBI LODR Reg 30/33/34).
   - Verified company-specific IND-AS numerical accounting metrics in INR parsed from official exchange filings.
 - **Unsupported Conclusions (Explicitly Withheld):**
   - Valuation multiples (P/E, P/B, EV/EBITDA) and intrinsic value price targets (not computed without verified diluted share counts and period-aligned earnings).
@@ -77,19 +66,18 @@ Highest ever Gross Revenue hits 3,62,268 Crore, up 27.8% Y-o-Y, with record quar
   - Treating general news headlines or secondary media articles as primary regulatory evidence.
   - Directional research priority ranking (INVESTIGATE / WATCH / CAUTION) — withheld until primary filings, official financial metrics, and consistent market data are all verified.
 - **Verified Citations:**
-  - [Alpha Vantage Daily OHLCV Close (HDFCBANK.BSE)](https://www.alphavantage.co/documentation/) (as of `2026-12-10`)
-  - [HDFC Bank Private Banking Head Rakesh Singh to Step Down - Hubbis](https://news.google.com/rss/articles/CBMijAFBVV95cUxPZEwzYWczRTFLVHlWRC1ob0tBTjF2bVlpYUpFYUZldXBXZjYzelp2V2dreV9QZ3NfUDFlX1o2ZU9DYXU4T1p2UjJNZ3NMVUxFRkJ2S1hNMjU2OEhKN0lmU1U2RS1iQS1zb2pnMVVHeUhScGMyUFRnUWxtTWRNSDVmaHNFRXNrTjRXbWRCSg?oc=5) (as of `Wed, 09 Dec 2026 22:01:47 GMT`)
-  - [HDFC Bank Q2 net profit rises 4.7% to ₹19,510 crore as NII grows - Business Standard](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMWhQRUJwV3c3QWNDWk9rVGdVb2M1RWZkdWJNaDhfek05aFpuR19GbVBzMExmcEZBdEszWUU2RWF5TGx3WElWUnN5Ty1LbFVKNmhIWHlRVFN5Z25lVndPT1FoOWZHUGVJMGhxd2JNeEh4ZjZNbHRRWVRXdXpaSmNtWWFmdkI5WlhoYkxhTkw5bUYtTWpCUFoxbzBYYnpBWXhRTXVmSXpEMzBOYTlZbHBZRHU0TkRqT0FaYzdxaDVwMER6ZDB5SXFucm85YjJBZHNXcGpSdUZLYWpFN0ZqX3ZsZ3g3ZDPSAeoBQVVfeXFMTUlSVFphdmpSeWhfMkhOUnZybUVMSWxjcmRNd0d5ZTZsZUxhXzAySEtuVzg0eHgtcUo1ZzZLNlVvOXNiYTh0ejJOVVFEd0V5YVhXRFIyMXJKM01hcXlpcGN4NExsVmVTaXcwenVLR2YyUG51cTVfQ3hXRnkwSnJFM19pOEl3QkVBRXpOeVdFNVFiR2FiZ1k1VnU3RDFJbXJYaXotMXphMUpsVG9HLTRhU25TanlUcnA3M1JJejJqcjRlUURFNTkxSzUzQUsyTVI4YzRqUjJTVEh4SHpzNUdzV010enNiNWhmcU5n?oc=5) (as of `Sat, 17 Oct 2026 07:00:00 GMT`)
-  - [HDFC Bank Limited (HDFCBANK.NS) stock price, news, quote and history - Yahoo Finance Singapore](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WdkJlRjNJZE9HNjlMcXd2U25qbnUtMFhSRXRscVA3UW9nRElrZ0oxTWdEaENMS1J1YWNsU2xUTG9uMV9GZkhaeU0zcmtoV1B1RjA1bExTNE1sNDA?oc=5) (as of `Tue, 08 Dec 2026 14:12:52 GMT`)
-  - [HDFC Bank Share Price Rallies Nearly 25% in November, Reclaims India's Second-Largest Market Cap Spot - Kotak Neo](https://news.google.com/rss/articles/CBMizAFBVV95cUxOOVU2UHZZUXdOVjRVSlZEc2psdzhQX1RtZzd0QmtHSHJJMnZKUWRDU0ctYl82aDZZUVczdlVmSmlKNC05S21qTVlGa2tmd0UxRzRBSWpQaC1UakZMSUhjR2FEWFA1ZUtVc1ZUczcyS1o3Y0ZYV0pRbXhUSGJUZkx6bnpTSUxLWnktT0lTdWFQRVRwZ2c1alNfOW1VSUlNV0RJUWlVdDQxb0daRl9vX3RlMkZQN2c0Ym4zTHQ3cm1OVE9CbTJYZmNwaTBnODc?oc=5) (as of `Fri, 27 Nov 2026 08:00:00 GMT`)
+  - [Alpha Vantage Daily OHLCV Close (HDFCBANK.BSE)](https://www.alphavantage.co/documentation/) (as of `2026-12-11`)
+  - [HDFC Bank Ltd — Announcement under Regulation 30 (LODR)-Newspaper Publication](https://www.bseindia.com/xml-data/corpfiling/AttachLive/118f949f-6550-42df-9214-a44214df2ba3.pdf) (as of `2026-12-10T12:05:27.333`)
+  - [HDFC Bank Ltd — Shareholder Meeting / Postal Ballot-Notice of Postal Ballot](https://www.bseindia.com/xml-data/corpfiling/AttachLive/7b2b0061-b678-45bc-a01f-95223854b3cb.pdf) (as of `2026-12-09T16:00:16.13`)
+  - [HDFC Bank Ltd — Announcement under Regulation 30 (LODR)-Change in Management](https://www.bseindia.com/xml-data/corpfiling/AttachLive/23ca8487-b83b-415e-8d65-2d89771b9ba7.pdf) (as of `2026-12-07T23:23:06.12`)
+  - [HDFC Bank Ltd — Announcement under Regulation 30 (LODR)-Change in Management](https://www.bseindia.com/xml-data/corpfiling/AttachLive/8e7b8326-b1a4-4195-bc42-788b891b4f00.pdf) (as of `2026-11-30T20:31:49.78`)
 
 ## [IN] INFY (Infosys Limited) — Outcome: `PARTIAL` | Ranking: `INSUFFICIENT_EVIDENCE`
-- **Evidence Tier:** `PARTIAL_EVIDENCE` | **As-Of Date:** `2026-12-10` | **Currency:** `INR`
+- **Evidence Tier:** `PARTIAL_EVIDENCE` | **As-Of Date:** `2026-12-11` | **Currency:** `INR`
 - **Signal Rationale:** Primary official exchange filings and verified company-specific IND-AS financial metrics not both present; companies are never ranked on portal URLs or news headlines alone
 - **Uncertainty Disclosure:** Incomplete primary financial evidence: verified official filing documents and company-specific accounting metrics are required before issuing a research ranking.
-- **Technical Summary (INR — `UNADJUSTED_DAILY_OHLCV (Alpha Vantage TIME_SERIES_DAILY)`):** Close INR ₹1,225.00 | MA20 INR ₹1,159.50 | MA50 INR ₹1,123.60 | 20D Return 6.245% | 20D Ann. Vol 33.75% | Trend: `POSITIVE`
+- **Technical Summary (INR — `UNADJUSTED_DAILY_OHLCV (Alpha Vantage TIME_SERIES_DAILY)`):** Close INR ₹1,205.00 | MA20 INR ₹1,162.36 | MA50 INR ₹1,127.64 | 20D Return 4.974% | 20D Ann. Vol 34.34% | Trend: `POSITIVE`
 - **Missing / Unverified Data:**
-  - Company-specific official BSE/NSE PDF or XBRL regulatory filing documents (SEBI LODR Reg 30/33/34).
   - Verified company-specific IND-AS numerical accounting metrics in INR parsed from official exchange filings.
 - **Unsupported Conclusions (Explicitly Withheld):**
   - Valuation multiples (P/E, P/B, EV/EBITDA) and intrinsic value price targets (not computed without verified diluted share counts and period-aligned earnings).
@@ -97,19 +85,18 @@ Highest ever Gross Revenue hits 3,62,268 Crore, up 27.8% Y-o-Y, with record quar
   - Treating general news headlines or secondary media articles as primary regulatory evidence.
   - Directional research priority ranking (INVESTIGATE / WATCH / CAUTION) — withheld until primary filings, official financial metrics, and consistent market data are all verified.
 - **Verified Citations:**
-  - [Alpha Vantage Daily OHLCV Close (INFY.BSE)](https://www.alphavantage.co/documentation/) (as of `2026-12-10`)
-  - [India's Infosys falls after revenue growth view cut flags AI, competitive pressures - Reuters](https://news.google.com/rss/articles/CBMiugFBVV95cUxQWkVSX0U4bzJ0NS15dGRlUG96cGItNW5zNXZ0bF84bmRiNmJQOEdubGdlVkZUVnUzNDl1UFNvZHhZRVJZMXpzanBGRGtCQnRueTZKR3gweTdWYXlCWE4zOUZ1Q3RoUjBZaHpobVlNZHo5SXhzbTF1ZmpOODlnUWFJUER1TVp6Z1Jnc0QyemxOdEhOdzlyYndvVFNjelI2Rnpicm14U2pjSU1zM1ZFVWJOYU51NWctdnlJRnc?oc=5) (as of `Sun, 25 Oct 2026 07:00:00 GMT`)
-  - [Infosys cuts FY27 guidance; Q2 net profit rises 6.2% to ₹7,828 crore - Business Standard](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQaTlkcXBCRmt1SmIzMjhUVXZhbjl2ajZzWm1ZV3NvMnFTN0VvWjVkX0dEOWpYUU9xTXR1LUllQko0THJITFJ2Vmx4LWZ6OXFWZmVuTFlfcHNEOS05QUhhckJqQkFwOU1lT251Y2JxTnVScHAydDBNdm9EZzVlLTBVNUF6dWlBS0ZSdnMzcVg1WldncGNmV1lndkhtclVmVGNZV1ZsaUxuN1EzMGZrV3ZpQ0JkdG53cUpNT3NVWkQ2SnRBdHB3YjNNYmZlNWIzWWt4OUYwaTZIOVlQYl9RMElDSUMwSdIB6AFBVV95cUxNaTNvV2gtSk4tYmEya01vaU0xY1FMY0Q1d3VZM3dZYjJXSXBmVXc4SjliVzh3S1FmdjFLeTNIdUJmRm93VzFYQlB0QXVwZ2JfdTRtXzRHZXhkbm02Ml9WTWdYZV94SjFxNFYwYWhHSURUOHpEM2RValc5bndNMmlxSXBCOU1nZWpYeVVsaXd1cEw3WERuS1V1LUViZGcwLXhVbi1WVW9XZk02QTlrT3Z0LV9ZckVoUU9RbVhkMDVmSEI0ZFJVNnFkT3F6Y25FakkyZnNURzFiTjc1Z1A1Y0FPeWwtMmdCcm5B?oc=5) (as of `Fri, 23 Oct 2026 07:00:00 GMT`)
-  - [Infosys Limited (INFY.NS) stock price, news, quote and history - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GOEV1amlGdG5lR3Y1YVgydHJWMTlvWGZqSWlWMlIxLV9JbE5XNV85VXo4bHUxaHZwc2FGUVpvNjV5TGNXQjZ5aTdmSlJkNHhMZVNCZDZn?oc=5) (as of `Wed, 09 Dec 2026 03:52:26 GMT`)
-  - [Infosys Share Price - Live NSE: INFY Stock Price & Chart - Upstox](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BbEJTdmZNbE5BN0ZRWWZpd2tZZnRCZWV0MFdhYW5nQ2NSSTgzUlI4TjVPaU5BV1FxQkpYUnFWa05Fb09uMkxlNDhUWVpvV2JLWGIxUmh3SUFKSzEwUHZpX1IyTVM?oc=5) (as of `Thu, 10 Dec 2026 13:30:38 GMT`)
+  - [Alpha Vantage Daily OHLCV Close (INFY.BSE)](https://www.alphavantage.co/documentation/) (as of `2026-12-11`)
+  - [Infosys Ltd — Announcement under Regulation 30 (LODR)-Newspaper Publication](https://www.bseindia.com/xml-data/corpfiling/AttachLive/4376ea70-9937-48b9-b646-49ae42383906.pdf) (as of `2026-12-11T20:32:50.223`)
+  - [Infosys Ltd — Infosys And TITAN Group Enter Strategic Collaboration To Drive AI-Led Digital Transformation](https://www.bseindia.com/xml-data/corpfiling/AttachLive/996e313e-8028-4939-8529-63d1aa38851f.pdf) (as of `2026-12-08T15:30:31.443`)
+  - [Infosys Ltd — Investor Conference](https://www.bseindia.com/xml-data/corpfiling/AttachLive/e3dbae2b-9f68-4299-8ff2-89926332ebc3.pdf) (as of `2026-12-01T20:38:13.603`)
+  - [Infosys Ltd — Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS](https://www.bseindia.com/xml-data/corpfiling/AttachLive/26cb672f-1efe-4641-bda0-b71525d6ef1e.pdf) (as of `2026-12-01T07:59:45.947`)
 
 ## [IN] ICICIBANK (ICICI Bank Limited) — Outcome: `PARTIAL` | Ranking: `INSUFFICIENT_EVIDENCE`
-- **Evidence Tier:** `PARTIAL_EVIDENCE` | **As-Of Date:** `2026-12-10` | **Currency:** `INR`
+- **Evidence Tier:** `PARTIAL_EVIDENCE` | **As-Of Date:** `2026-12-11` | **Currency:** `INR`
 - **Signal Rationale:** Primary official exchange filings and verified company-specific IND-AS financial metrics not both present; companies are never ranked on portal URLs or news headlines alone
 - **Uncertainty Disclosure:** Incomplete primary financial evidence: verified official filing documents and company-specific accounting metrics are required before issuing a research ranking.
-- **Technical Summary (INR — `UNADJUSTED_DAILY_OHLCV (Alpha Vantage TIME_SERIES_DAILY)`):** Close INR ₹1,658.30 | MA20 INR ₹1,626.66 | MA50 INR ₹1,485.78 | 20D Return 5.624% | 20D Ann. Vol 27.83% | Trend: `POSITIVE`
+- **Technical Summary (INR — `UNADJUSTED_DAILY_OHLCV (Alpha Vantage TIME_SERIES_DAILY)`):** Close INR ₹1,676.05 | MA20 INR ₹1,631.05 | MA50 INR ₹1,493.27 | 20D Return 5.525% | 20D Ann. Vol 27.91% | Trend: `POSITIVE`
 - **Missing / Unverified Data:**
-  - Company-specific official BSE/NSE PDF or XBRL regulatory filing documents (SEBI LODR Reg 30/33/34).
   - Verified company-specific IND-AS numerical accounting metrics in INR parsed from official exchange filings.
 - **Unsupported Conclusions (Explicitly Withheld):**
   - Valuation multiples (P/E, P/B, EV/EBITDA) and intrinsic value price targets (not computed without verified diluted share counts and period-aligned earnings).
@@ -117,8 +104,8 @@ Highest ever Gross Revenue hits 3,62,268 Crore, up 27.8% Y-o-Y, with record quar
   - Treating general news headlines or secondary media articles as primary regulatory evidence.
   - Directional research priority ranking (INVESTIGATE / WATCH / CAUTION) — withheld until primary filings, official financial metrics, and consistent market data are all verified.
 - **Verified Citations:**
-  - [Alpha Vantage Daily OHLCV Close (ICICIBANK.BSE)](https://www.alphavantage.co/documentation/) (as of `2026-12-10`)
-  - [SC asks HDFC, ICICI bank to grant prosecution sanction in subvention fraud - Business Standard](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPaUJhczJKa1FZbkY0a1NlVzlPd1lGVDFSTVJBeEM3TmpZbDNZSnJ4clJmNjN0WFRyTXVMdUtEZjEzUmtSR0g5b3hFQmRkSnBPUjgyMVhXcUctNVFQWHJ5SG50eGtQOWVCMDBBTVpibjMtaWhkQVYzZ2VrN0UzdUlCYTMwekpkOUlaLUxUakZXU0pOZlZVX04tdG1LWEM4a3dKRGJTUnRmSWdSNUQyVUpKeU5CV0dEa3hxdGJqWWlydmhERVpYQTRDc0xsdnM5emhyT2dKZm53YzFOYlV6RHo1dVNncEd4b1k2d1Rv0gHwAUFVX3lxTFBGTUQ1aFBSMXJSNWt0R3hhbXRJa3pHRlhEY3JqX1kwSHpSM21yNHZjVnBPeTdlVTlTaVB4QTFZTUh1ZVdZR1ZqZk9QZWNkMi01TTVBeVVpYngwWkpISFJFWmxJVFcxMlVVZkpfa3hQUlEwVmo2VnlxRXV3NEhzalRTMllYaHBGaUo5TE5qUXFEN1pLMG4yWHFMYXhQcWlxNVVGOWdnLUNoelk4ei1IZGJKRmljc21aTXpQbUZOWTd1dGdlQVdyS0xMUVhRSktVc1pBQUNoelJEb0pRMTROOVBBZERwRGRrSU1qVlU5RUkwMQ?oc=5) (as of `Thu, 26 Nov 2026 08:00:00 GMT`)
-  - [Top banking share to buy after Q2 results 2026? HDFC Bank vs Axis Bank vs ICICI Bank vs Yes Bank vs IDBI Bank - Details - TradingView](https://news.google.com/rss/articles/CBMigwJBVV95cUxQSnJDYmV0UmoxZDZKVzVCYXdtUzltY0hDSVNpWjVHUldKV0w0S09fa0Y1SjU4U3JKdlNqS21BTURWRHM5ektDbW5PUkh0Q1l1b25JVVdjRFJrdTN1UVdGM0hzTWRPX1V4WFhoWFNGMFZYTjY4Uk5iOW9rLUtFNWlabERXcE5xNGpzMlMwV01tU0IyYlNBWUVNdGJqX2FzTEhsakx4ZkNVajlrR0VWWlRBOXNYSWZiUkE0R2pTYl9mYnZ6dThwek9FSzdBUHFQV09kNmhPeXJSQlBUOG9KSHNwc3pIcFoxSlVnVmpBMWFtekFSVWx3ZDFqQ1lJUGZFelBocmNn?oc=5) (as of `Mon, 19 Oct 2026 07:00:00 GMT`)
-  - [ICICI Bank Limited (ICICIBANK.NS) stock price, news, quote and history - Yahoo Finance Singapore](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9EVVRSQlplSWZyOFo3czdOblYtX2JISDdXVDk0S3F6OVh4TnlTTEtHX3VmV0l3djlZb2JrZ0tMSXdmOWpBSWZPVzlSbGd6OGRRUllzeTJJZTNHTnNz?oc=5) (as of `Sat, 05 Dec 2026 17:39:06 GMT`)
-  - [ICICI Bank Stock Splits: Check Stock Splits History, Ratio, Face Value & Split Date - Kotak Neo](https://news.google.com/rss/articles/CBMid0FVX3lxTE5tdDlkdzAxWlNUWjJ3N3ZCTFBJMEpoUHd2X2c4d3I4QXZUYXhoZkFMX3ZXT0RBVkdKYlBENmdXUXJReHFJZWZXNFFqWnY1M1I5S3Fqck5NSzQ2MXlnSWhxX09abXYwSk81Y0RlcWFRdkVFLTRRVlpV?oc=5) (as of `Fri, 04 Dec 2026 08:00:00 GMT`)
+  - [Alpha Vantage Daily OHLCV Close (ICICIBANK.BSE)](https://www.alphavantage.co/documentation/) (as of `2026-12-11`)
+  - [ICICI Bank Ltd — Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS](https://www.bseindia.com/xml-data/corpfiling/AttachLive/f97b5bec-4bf0-44fe-a941-722f16156e56.pdf) (as of `2026-12-11T10:48:10.073`)
+  - [ICICI Bank Ltd — Disclosure Under Regulation 30 Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015](https://www.bseindia.com/xml-data/corpfiling/AttachLive/32af1bf4-c288-4a73-993e-afc0febb1d25.pdf) (as of `2026-12-10T18:46:16.23`)
+  - [ICICI Bank Ltd — Disclosure Under Regulation 30 Read With Para A Of Schedule III And Regulation 46(2) Of The Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015](https://www.bseindia.com/xml-data/corpfiling/AttachLive/56518bdb-da2c-4b4c-829d-20172368a8f2.pdf) (as of `2026-12-09T15:29:46.667`)
+  - [ICICI Bank Ltd — Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS](https://www.bseindia.com/xml-data/corpfiling/AttachLive/1519add6-6abd-4506-b851-eb1cc6eeaaee.pdf) (as of `2026-12-08T10:53:40.847`)
