@@ -1,11 +1,11 @@
 # Autonomous Equity Research Report — Market: IN
 
-- **Mission ID:** `20261216T045808Z-IN`
+- **Mission ID:** `20261216T201205Z-IN`
 - **Overall Mission Status:** `PARTIAL`
-- **Market Session Date:** `2026-12-15`
+- **Market Session Date:** `2026-12-16`
 - **Native Currency:** `INR`
-- **Started (UTC):** `2026-12-16T04:58:08.368533+00:00`
-- **Completed (UTC):** `2026-12-16T04:58:23.430705+00:00`
+- **Started (UTC):** `2026-12-16T20:12:05.904426+00:00`
+- **Completed (UTC):** `2026-12-16T20:12:20.612288+00:00`
 - **Policy:** historical and public sources; native currencies preserved (USD/INR); no trading
 
 ## Research Outcome Breakdown (COMPLETE vs. PARTIAL vs. FAILED)
@@ -22,7 +22,6 @@
 - **Technical Summary (INR — `UNADJUSTED_DAILY_OHLCV (Alpha Vantage TIME_SERIES_DAILY)`):** Close INR ₹1,271.00 | MA20 INR ₹1,342.86 | MA50 INR ₹1,276.18 | 20D Return -5.291% | 20D Ann. Vol 18.81% | Trend: `MIXED`
 - **Missing / Unverified Data:**
   - Verified company-specific IND-AS numerical accounting metrics in INR parsed from official exchange filings.
-  - Recent company-specific news headlines.
 - **Unsupported Conclusions (Explicitly Withheld):**
   - Valuation multiples (P/E, P/B, EV/EBITDA) and intrinsic value price targets (not computed without verified diluted share counts and period-aligned earnings).
   - Forward earnings/revenue guidance or management commentary (full narrative filing bodies are not automatically parsed).
@@ -49,10 +48,10 @@
   - Directional research priority ranking (INVESTIGATE / WATCH / CAUTION) — withheld until primary filings, official financial metrics, and consistent market data are all verified.
 - **Verified Citations:**
   - [Alpha Vantage Daily OHLCV Close (TCS.BSE)](https://www.alphavantage.co/documentation/) (as of `2026-12-15`)
+  - [Tata Consultancy Services Ltd — Press Release - TCS Study Finds 86% Of Manufacturers Using AI In Production See Margin Gains](https://www.bseindia.com/xml-data/corpfiling/AttachLive/1634d66f-abd3-4558-9218-cbca52171e3b.pdf) (as of `2026-12-16T11:31:52.72`)
   - [Tata Consultancy Services Ltd — Enterprise Cyber Resilience - TCS Pov](https://www.bseindia.com/xml-data/corpfiling/AttachLive/db933338-2d0d-4686-9de3-8933d5a65070.pdf) (as of `2026-12-14T18:14:41.137`)
   - [Tata Consultancy Services Ltd — Press Release - TCS Launches 10Th Gemini Experience Center Globally And First In UK&I And Europe To Help Accelerate Agentic AI Transformation](https://www.bseindia.com/xml-data/corpfiling/AttachLive/063b0181-a6ea-4891-ada1-20e0d812921b.pdf) (as of `2026-12-14T11:31:44.543`)
   - [Tata Consultancy Services Ltd — Press Release - TCS Selected By Agfa To Support The AI-Led Transformation Of Its Global IT Operations](https://www.bseindia.com/xml-data/corpfiling/AttachLive/4ec238ae-8d5a-4c80-927e-2b1eb0e26717.pdf) (as of `2026-12-10T12:01:56.287`)
-  - [Tata Consultancy Services Ltd — Press Release - TCS To Reimagine Bureau Of Indian Standards' Manakonline As An AI-Powered Digital Platform](https://www.bseindia.com/xml-data/corpfiling/AttachLive/09b51343-c9b2-4535-aa4e-054bf6fcc855.pdf) (as of `2026-12-09T11:31:48.87`)
 
 ## [IN] HDFCBANK (HDFC Bank Limited) — Outcome: `PARTIAL` | Ranking: `INSUFFICIENT_EVIDENCE`
 - **Evidence Tier:** `PARTIAL_EVIDENCE` | **As-Of Date:** `2026-12-15` | **Currency:** `INR`
@@ -68,10 +67,10 @@
   - Directional research priority ranking (INVESTIGATE / WATCH / CAUTION) — withheld until primary filings, official financial metrics, and consistent market data are all verified.
 - **Verified Citations:**
   - [Alpha Vantage Daily OHLCV Close (HDFCBANK.BSE)](https://www.alphavantage.co/documentation/) (as of `2026-12-15`)
+  - [HDFC Bank Ltd — Intimation Of ESG Ratings Pursuant To Regulation 30 Of SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015](https://www.bseindia.com/xml-data/corpfiling/AttachLive/0874c7e4-431d-4726-a008-28f72cb6184f.pdf) (as of `2026-12-16T16:43:54.983`)
   - [HDFC Bank Ltd — Announcement under Regulation 30 (LODR)-Change in Directorate](https://www.bseindia.com/xml-data/corpfiling/AttachLive/cd719304-3f1f-455b-9976-63202256a92b.pdf) (as of `2026-12-15T17:43:35.223`)
   - [HDFC Bank Ltd — Announcement under Regulation 30 (LODR)-Change in Management](https://www.bseindia.com/xml-data/corpfiling/AttachLive/84272419-aaf1-4ace-9e10-73bcf80d806d.pdf) (as of `2026-12-14T20:02:53.463`)
   - [HDFC Bank Ltd — Grant Of Stock Options And Restricted Stock Units Under ESOP/RSU Scheme](https://www.bseindia.com/xml-data/corpfiling/AttachLive/15d45ee8-6e62-4da2-a3c8-b04f6634b670.pdf) (as of `2026-12-14T19:47:19.2`)
-  - [HDFC Bank Ltd — Announcement under Regulation 30 (LODR)-Newspaper Publication](https://www.bseindia.com/xml-data/corpfiling/AttachLive/118f949f-6550-42df-9214-a44214df2ba3.pdf) (as of `2026-12-10T12:05:27.333`)
 
 ## [IN] INFY (Infosys Limited) — Outcome: `PARTIAL` | Ranking: `INSUFFICIENT_EVIDENCE`
 - **Evidence Tier:** `PARTIAL_EVIDENCE` | **As-Of Date:** `2026-12-15` | **Currency:** `INR`
@@ -87,10 +86,10 @@
   - Directional research priority ranking (INVESTIGATE / WATCH / CAUTION) — withheld until primary filings, official financial metrics, and consistent market data are all verified.
 - **Verified Citations:**
   - [Alpha Vantage Daily OHLCV Close (INFY.BSE)](https://www.alphavantage.co/documentation/) (as of `2026-12-15`)
+  - [Infosys Ltd — Announcement under Regulation 30 (LODR)-Newspaper Publication](https://www.bseindia.com/xml-data/corpfiling/AttachLive/8ec1663e-d4b3-4053-b915-44b891cd30b0.pdf) (as of `2026-12-16T21:01:29.63`)
   - [Infosys Ltd — Board Meeting Intimation for Notice Of Board Meeting](https://www.bseindia.com/xml-data/corpfiling/AttachLive/e96e64cc-0af3-4598-9fef-ebc9670ac93c.pdf) (as of `2026-12-15T15:14:59.223`)
   - [Infosys Ltd — Infosys Recognized As A Leader In Infrastructure Outsourcing Services By Independent Research Firm](https://www.bseindia.com/xml-data/corpfiling/AttachLive/3dc81fdb-2ea6-4219-b001-cce710132936.pdf) (as of `2026-12-15T15:02:01.263`)
   - [Infosys Ltd — Announcement under Regulation 30 (LODR)-Newspaper Publication](https://www.bseindia.com/xml-data/corpfiling/AttachLive/4376ea70-9937-48b9-b646-49ae42383906.pdf) (as of `2026-12-11T20:32:50.223`)
-  - [Infosys Ltd — Infosys And TITAN Group Enter Strategic Collaboration To Drive AI-Led Digital Transformation](https://www.bseindia.com/xml-data/corpfiling/AttachLive/996e313e-8028-4939-8529-63d1aa38851f.pdf) (as of `2026-12-08T15:30:31.443`)
 
 ## [IN] ICICIBANK (ICICI Bank Limited) — Outcome: `PARTIAL` | Ranking: `INSUFFICIENT_EVIDENCE`
 - **Evidence Tier:** `PARTIAL_EVIDENCE` | **As-Of Date:** `2026-12-15` | **Currency:** `INR`
