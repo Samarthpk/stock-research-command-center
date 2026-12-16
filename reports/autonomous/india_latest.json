@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "mission_id": "20261215T082206Z-IN",
+  "mission_id": "20261216T045808Z-IN",
   "market": "IN",
   "currency": "INR",
-  "market_session_date": "2026-12-14",
+  "market_session_date": "2026-12-15",
   "market_schedule": {
     "market": "IN",
     "market_name": "India (NSE / BSE)",
@@ -12,9 +12,9 @@
     "timezone": "Asia/Kolkata",
     "tz_abbrev": "IST",
     "is_dst": false,
-    "local_time": "2026-12-15 13:52 IST",
-    "local_time_iso": "2026-12-15T13:52:06.782378+05:30",
-    "local_date": "2026-12-15",
+    "local_time": "2026-12-16 10:28 IST",
+    "local_time_iso": "2026-12-16T10:28:08.367827+05:30",
+    "local_date": "2026-12-16",
     "is_weekend": false,
     "is_holiday": false,
     "holiday_name": null,
@@ -23,9 +23,9 @@
     "is_open_now": true,
     "market_phase": "MARKET_OPEN",
     "ready_for_post_close_run": false,
-    "latest_completed_session": "2026-12-14"
+    "latest_completed_session": "2026-12-15"
   },
-  "started_at": "2026-12-15T08:22:06.783568+00:00",
+  "started_at": "2026-12-16T04:58:08.368533+00:00",
   "data_policy": "historical and public sources; native currencies preserved (USD/INR); no trading",
   "symbols": [
     "RELIANCE",
@@ -77,21 +77,21 @@
         "provider_symbol": "RELIANCE.BSE",
         "exchange": "BSE (Alpha Vantage .BSE) / NSE (RELIANCE)"
       },
-      "started_at": "2026-12-15T08:22:07.146084+00:00",
+      "started_at": "2026-12-16T04:58:08.565783+00:00",
       "agents": {
         "news": {
-          "status": "COMPLETE",
-          "at": "2026-12-15T08:22:07.612223+00:00",
-          "market": "IN"
-        },
-        "filings": {
           "status": "FAILED",
           "reason": "HTTP 429",
           "market": "IN"
         },
+        "filings": {
+          "status": "COMPLETE",
+          "at": "2026-12-16T04:58:10.167259+00:00",
+          "market": "IN"
+        },
         "fundamentals": {
           "status": "COMPLETE",
-          "at": "2026-12-15T08:22:15.128465+00:00",
+          "at": "2026-12-16T04:58:10.167302+00:00",
           "market": "IN"
         },
         "market_data": {
@@ -109,63 +109,135 @@
           "research_outcome": "PARTIAL"
         }
       },
-      "news": [
-        {
-          "source": "Google News RSS India (company-filtered headline)",
-          "title": "Reliance Industries Share Price - Live NSE: RELIANCE Stock Price & Chart - Upstox",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6bHBYSldaWTEwM0pneWlBUVNlVjM0Njl2NFVCNGR3NTlneGlzM3VRa3Zha1RQWXJDRkxjUjR6V0hPTGsyN2FKTmFtak50X0pjUjNtQmhvMmRCTHJnNXdhYzI4c0lKU3hlVnB4cWRNbw?oc=5",
-          "published": "Mon, 14 Dec 2026 09:22:55 GMT",
-          "retrieved_at": "2026-12-15T08:22:07.610133+00:00",
-          "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
-          "is_primary_regulatory_evidence": false
+      "news": [],
+      "filings": {
+        "company": "Reliance Industries Limited",
+        "symbol": "RELIANCE",
+        "market": "IN",
+        "currency": "INR",
+        "nse_symbol": "RELIANCE",
+        "bse_scrip_code": "500325",
+        "isin": "INE002A01018",
+        "reporting_standard": "IND-AS (SEBI LODR Regulations 30, 33 & 34)",
+        "company_specific_verified": true,
+        "official_exchange_portals": {
+          "bse_corporate_ann_url": "https://www.bseindia.com/corporates/ann.html?scrip=500325",
+          "nse_corporate_filings_url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements?symbol=RELIANCE"
         },
-        {
-          "source": "Google News RSS India (company-filtered headline)",
-          "title": "Reliance Industries Share Price Gains as RIL Agrees to Pay \u20b916,371 Crore to Settle KG Basin Gas Dispute - Kotak Neo",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaGlKV05EQWc1NFlsay1KNzhhc3htOEgtMnFSQXJPYjRyNjh1ZWRLcFREaEMxMHE4dWxvLVg1andsV0lERXI2ZnN2Qy14WkFOVDBVNHl3N2JGNGZadFZjMFd3NXRFam5iUE1DT2hBZndhV3Y5bmZ6cjBhWFhiN3FoUEJWU1ZJN2FvQVpZX3JsNmtGU0pkUkQ0WUh1b1JpRm83UTBCNjBDRVFnM202emwtckJwYmZseEstZlBpd3liMVREcXB1TzkxMXpvSHNlU2JneUJNTnRn?oc=5",
-          "published": "Fri, 11 Dec 2026 07:35:12 GMT",
-          "retrieved_at": "2026-12-15T08:22:07.611790+00:00",
-          "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
-          "is_primary_regulatory_evidence": false
-        },
-        {
-          "source": "Google News RSS India (company-filtered headline)",
-          "title": "Reliance Industries Stock And 2 Oil Producers Facing China Demand Peak - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM3dTYUFOdTMtc0RTUzhxYUJXcG9kU2ZVbi1kZEZBTDE3cGRrRmo4NzhEQ25vQUZ2VDJ3aWpIbnhGYUNuX0lhQWxVUnN3bVowZ1paYnYwdXVHYjNXNXVrVWk1QlBJTWctaFViQ05idHRWczVKaVk0SV95NWlVYTFUUjVNalBKbkFnUWdIRV9xbjV5UQ?oc=5",
-          "published": "Tue, 15 Dec 2026 05:11:00 GMT",
-          "retrieved_at": "2026-12-15T08:22:07.611852+00:00",
-          "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
-          "is_primary_regulatory_evidence": false
-        },
-        {
-          "source": "Google News RSS India (company-filtered headline)",
-          "title": "Reliance Industries stock rating: Goldman eyes 32% rally as O2C, Jio earnings growth offset retail... - Moneycontrol.com",
-          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQLW93NmR3ODNnSUthVnA0Zm1jMm5qMWdqa2RnbFJTT3diYmUwejZIT3NkT1FWWXhSX2dnYktmR09MV19Lc09hMW5weTJXeDZyZmRubllTWGIzYi1WVnJIQ0JVSDNIanVJVTF6SDBMS0lZcFRSQV9HdThTZ2tjR0FlN1d5ZGwzQmFod0xHa0s1Z0RtM1loMVpzUEVCa0hjamY2bERGbXhFc0UySGMteFBVZXAxWHQycy1nakdlODg1b3IzallQVThVZlpLNzc2a2ZHQ0VXQWdQVEhFMnY3ZlluQU55cGJTOHNBVVVWYTIySDgtRGZZUVl0SGRITGgzZ9IBgwJBVV95cUxOTG11MWxGUUJwLWxIMG5DekFYaVpaakViamRwZG53MS1OTEQ2cTZ2Q2VwM1hoc20zWXNtT3l6dk1LWjQyRlFpcmJzVXdWY2RRblFDXy1NZlBxb3lJd2hEWEhObG1EbUl3eVRhQjRSN0QxM0NtbVNBQVlYOG1lLUx6Tlp6aWY5SEpsbU1BWkxtRE1PTEtqb0MtREc5bjcwR1JTOFdEdEVMLXdkNy1xUnpQeVpxcGkyRzBUaHhzSExvcUxZYVpDc0ptd3c1d3ZDR2ZhQkc5c1R3bXNXRXZTZ0J1LThaOHhjeXF4VnYyS3FzRzJsbm5VSHlQa1MtTUhSc3pWZ3NV?oc=5",
-          "published": "Mon, 07 Dec 2026 06:26:53 GMT",
-          "retrieved_at": "2026-12-15T08:22:07.611907+00:00",
-          "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
-          "is_primary_regulatory_evidence": false
-        },
-        {
-          "source": "Google News RSS India (company-filtered headline)",
-          "title": "Reliance Industries Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd2tRQmJSVDl3aTJXc3ZUUHJXSnZwMlhKWVUxamV0RnY4dk83YkpmZEplbHYwZk9BYzR1Uk1QVmJPNjRIaUs2bWxmR0dlRkV1SUdpeFowNTJvT1pnVFdiZEV0dlFQVWdGemxuZlRGRUVaM2pLUmtJckFtRnhJSjljZW5VLWE?oc=5",
-          "published": "Wed, 09 Dec 2026 08:00:00 GMT",
-          "retrieved_at": "2026-12-15T08:22:07.611955+00:00",
-          "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
-          "is_primary_regulatory_evidence": false
-        },
-        {
-          "source": "Google News RSS India (company-filtered headline)",
-          "title": "Reliance Industries (NSEI:RELIANCE) Stock Looks Above Fair Value On Cash Flow - Simply Wall St",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcVpWZGpzTW92UzM2OXBlbk1hblJCbWxSTlVyUFNMc0VvbzhJbmlpeFRWeUxuWnY1c0pDQmpJb2RYWUpiRnF2dm9fdmdGWDh4T01OVjlDLV9pRFFmTVg1VjlyTHFGTUk3d05SOEozWEJuZ0E2MVM5NkhFQVVMNnJRRml3MEpiTW9YczVINnNWNHZ5MXoxWVBOeUVObEIxLXNXSWNaeUg4YV9iUm5IZ01DQVRoQ2NzZE1oLWc5SFBJV2d4bndOM2xCUU4tQmRRWExDX2FtZWxuMUVYUWVz?oc=5",
-          "published": "Mon, 07 Dec 2026 09:10:02 GMT",
-          "retrieved_at": "2026-12-15T08:22:07.612150+00:00",
-          "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
-          "is_primary_regulatory_evidence": false
-        }
-      ],
-      "filings": {},
+        "filings": [
+          {
+            "source": "Official BSE Corporate Filing (Corporate Announcement / Filing (SEBI LODR Reg 30))",
+            "title": "Reliance Industries Ltd \u2014 Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/78a4ca53-4d20-4132-a0dc-3bd2bcae664e.pdf",
+            "published": "2026-12-11T12:09:40.223",
+            "retrieved_at": "2026-12-16T04:58:09.637239+00:00",
+            "summary": "Verified company-specific official BSE PDF filing | NSE: RELIANCE | BSE Scrip: 500325 | ISIN: INE002A01018",
+            "is_primary_regulatory_evidence": true
+          },
+          {
+            "source": "Official BSE Corporate Filing (Corporate Announcement / Filing (SEBI LODR Reg 30))",
+            "title": "Reliance Industries Ltd \u2014 Update To Disclosure Dated March 4, 2025 On The KG D6 - Gas Migration Claims Against Reliance Industries Limited (RIL) By Government Of India (Goi)",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6484253b-0cdd-4b16-9a52-2ae19f537b6e.pdf",
+            "published": "2026-12-11T11:53:39.48",
+            "retrieved_at": "2026-12-16T04:58:09.637327+00:00",
+            "summary": "Verified company-specific official BSE PDF filing | NSE: RELIANCE | BSE Scrip: 500325 | ISIN: INE002A01018",
+            "is_primary_regulatory_evidence": true
+          },
+          {
+            "source": "Official BSE Corporate Filing (Corporate Announcement / Filing (SEBI LODR Reg 30))",
+            "title": "Reliance Industries Ltd \u2014 Disclosure Under Regulation 30 Of The Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/82bf33a6-11e7-4136-8c94-f66c46967e26.pdf",
+            "published": "2026-12-01T16:23:50.07",
+            "retrieved_at": "2026-12-16T04:58:09.637380+00:00",
+            "summary": "Verified company-specific official BSE PDF filing | NSE: RELIANCE | BSE Scrip: 500325 | ISIN: INE002A01018",
+            "is_primary_regulatory_evidence": true
+          },
+          {
+            "source": "Official BSE Corporate Filing (Corporate Announcement / Filing (SEBI LODR Reg 30))",
+            "title": "Reliance Industries Ltd \u2014 Change In The Corporate Office Address Of Registrar And Transfer Agent (RTA) Of The Company.",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/51a3be29-d00d-49b8-bcef-79293eb0f702.pdf",
+            "published": "2026-11-30T22:51:56.92",
+            "retrieved_at": "2026-12-16T04:58:09.637425+00:00",
+            "summary": "Verified company-specific official BSE PDF filing | NSE: RELIANCE | BSE Scrip: 500325 | ISIN: INE002A01018",
+            "is_primary_regulatory_evidence": true
+          },
+          {
+            "source": "Official BSE Corporate Filing (Corporate Announcement / Filing (SEBI LODR Reg 30))",
+            "title": "Reliance Industries Ltd \u2014 Update On Institutional Investors'' Meeting - Morgan Stanley 25Th Annual Asia-Pacific Summit",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3c911ae3-537d-4dad-b536-c6c8337562ee.pdf",
+            "published": "2026-11-19T18:37:38.6",
+            "retrieved_at": "2026-12-16T04:58:09.637466+00:00",
+            "summary": "Verified company-specific official BSE PDF filing | NSE: RELIANCE | BSE Scrip: 500325 | ISIN: INE002A01018",
+            "is_primary_regulatory_evidence": true
+          },
+          {
+            "source": "Official BSE Corporate Filing (Corporate Announcement / Filing (SEBI LODR Reg 30))",
+            "title": "Reliance Industries Ltd \u2014 Update On Institutional Investors'' Meeting - JM Financial India Conference",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/eadec632-3d3c-49bd-8f85-6d26d79a4332.pdf",
+            "published": "2026-11-17T18:51:02.61",
+            "retrieved_at": "2026-12-16T04:58:09.637506+00:00",
+            "summary": "Verified company-specific official BSE PDF filing | NSE: RELIANCE | BSE Scrip: 500325 | ISIN: INE002A01018",
+            "is_primary_regulatory_evidence": true
+          }
+        ],
+        "secondary_disclosure_mentions": [
+          {
+            "source": "Secondary Disclosure Mention (Quarterly Financial Results (SEBI LODR Reg 33) \u2014 unverified news source)",
+            "title": "Reliance Industries Q2 Results Preview: 30 October Board Meeting To Review Earnings And Proposed Debt Fundraising Through NCDs - Kotak Neo",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRUhWMzA4NGRNUWxCUEhmZWRtTFp0SUo3dmY4V1lmcU9VaEJ4eVpnQWx0NExtSk9CSzJDNjZvOVFpbzdfVXBTMmNkRm9JX05NV1k2QkI0azBvUW4wR2FnV3pYa3daQXdSM010ZmFqOE04M3ZVQXdNQ2JNa1ctbVZNMHlqeDhTbWFwU1hNVFAwV1RMZ1p0ak9ZX2RR?oc=5",
+            "published": "Tue, 27 Oct 2026 07:00:00 GMT",
+            "retrieved_at": "2026-12-16T04:58:10.163794+00:00",
+            "summary": "Company-specific secondary mention (Reliance Industries Limited); not an official BSE/NSE filing document.",
+            "is_primary_regulatory_evidence": false
+          },
+          {
+            "source": "Secondary Disclosure Mention (Quarterly Financial Results (SEBI LODR Reg 33) \u2014 unverified news source)",
+            "title": "RIL's Q2 FY27 Performance: Delivering strong operational excellence across businesses.\n\nHighest ever Gross Revenue hits 3,62,268 Crore, up 27.8% Y-o-Y, with record quarterly EBITDA at \u20b962,409 Crore (EBITDA Margin of 17.2%) and Net Profit (PAT) reaching a new high of \u20b929,550 Crore, up 33.8% Y-o-Y.\n\n\"During 2Q FY27, our businesses delivered a strong performance despite a complex operating environment. Commodity markets remained volatile while geopolitical tensions continued to weigh on global supply chains.\" - Mukesh D. Ambani, Chairman and Managing Director, Reliance Industries Limited\n\n\"I feel honored to be a part of this business that contributes to India's energy stability and self-sufficiency in times of crisis. We will continue to build on our strengths, exercising operational discipline and deliver greater value.\" - Anant M. Ambani, Executive Director, Reliance Industries Limited\n\n#RelianceIndustries #RIL Results #Q2Results #EnergySecurity #Growth Engine #OilToChemicals - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNMXJ4QllhR1RVWUJpTEtsZ0Zmb2NSMVI1UWpPY1cxRUphSkxRNHBvV0NfbkNpQk14YnZKWFl5QUlvaUl2VUNMSDFlb2toWm43akp2LVk5MzVsVnNQUEM3QzQ5WFFWVGllZEk2eHVjOHEydzB4TE96SHhzM0RwbHNSay1XV0pkN1poM1VYZy1Oc1p4THowcjR0SlFUY0hPSExoOVpjR2hocDZKeGVrTWU2TTFJMlc4ZkVlOXVPZjctVExVVGZXOWRDOUZFRGZicVpBRUJyTVk4SVd6QnlyZng1RnJ5c1FUWDFkR0JScw?oc=5",
+            "published": "Fri, 30 Oct 2026 07:00:00 GMT",
+            "retrieved_at": "2026-12-16T04:58:10.163902+00:00",
+            "summary": "Company-specific secondary mention (Reliance Industries Limited); not an official BSE/NSE filing document.",
+            "is_primary_regulatory_evidence": false
+          },
+          {
+            "source": "Secondary Disclosure Mention (Quarterly Financial Results (SEBI LODR Reg 33) \u2014 unverified news source)",
+            "title": "Reliance Industries Shares Fall 2% After Jio Platforms Listing; Q2 Results on October 30 - India Infoline",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcDBtOWtWN3NEMjBFRVhoSloyU3JKNG5DNnlHTE5ndFRnZzQ5VmNMQjVULVJOVDRseEU4dnpCb0dSOEdRX1JsZUVCWHVtRjhMRkZvU3lfa2oxemIzZG1CZE80REdRSFpJTU9QWGNMckNZdTJDdE9jRV9XU3YxVVFyS3BacHRkdzFqWU1DRzR5Q0FLTDUtYUY3ZlJIY1BvbzJTR0p1dlI3LVRobnB0b0JYNWF2TmhGZDNLaXRrRENsU3RNaG5uR0MtQW5MQQ?oc=5",
+            "published": "Wed, 28 Oct 2026 07:00:00 GMT",
+            "retrieved_at": "2026-12-16T04:58:10.164892+00:00",
+            "summary": "Company-specific secondary mention (Reliance Industries Limited); not an official BSE/NSE filing document.",
+            "is_primary_regulatory_evidence": false
+          },
+          {
+            "source": "Secondary Disclosure Mention (Quarterly Financial Results (SEBI LODR Reg 33) \u2014 unverified news source)",
+            "title": "Reliance Industries quarterly results show 32 per cent profit growth as O2C and Jio lead - Dalal Street Investment Journal",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeTZrVElUb3FWdVZiOV9WUXowc2w4eldPVzVfYmZLYm5fV2xqbDFyQ09HMWpaNm9MMExqU2szME9PTEJNeC1ZbmlQMy1Gdzhzc0k3ckJUU0tVdm1OeXZPbUdPR0gyTkdvNE83MHNLTVJHUkZHd0FHWGVaeFdmOGhQLWk5X1cxZEFKNVBBd1lCQXBqUkZQeUNNdHFTd0FBTlBSZDNweTd4OG9FaVFXZlRYNnhkWHFCM3E4eHZvQVYzQ3FDMHVrc0MyNERzQQ?oc=5",
+            "published": "Fri, 11 Dec 2026 12:39:24 GMT",
+            "retrieved_at": "2026-12-16T04:58:10.164940+00:00",
+            "summary": "Company-specific secondary mention (Reliance Industries Limited); not an official BSE/NSE filing document.",
+            "is_primary_regulatory_evidence": false
+          },
+          {
+            "source": "Secondary Disclosure Mention (Quarterly Financial Results (SEBI LODR Reg 33) \u2014 unverified news source)",
+            "title": "Reliance Industries Q2 Results: Date, Time, Dividend News, Earnings Call Schedule And More - NDTV Profit",
+            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdXpaWS1KOUNidkJOdHpmaVd6MTBaLV9VeUtvcm5jSTE1U0tFdWNrS1hMazBhRlhSZHF0S1FKTzQwZ2JjMlJ2cFZVaWlMZGRWcFl1NVhhUVJ0ZDB5S0JFUXN4M21qWVNrbnExLTJ3YVA3emc0cDlHeVkzajE1dU54VWVSUVJRUGRJSWNWZnFSeWFHclNkM2kwWE9QeGFUUnM0MElEUHVOVmtyVm1sR1kwNjZqXzZOUG9qWG5ORWl1RTJSUVNJYll1bjlR0gHSAUFVX3lxTE90amVjTmR1NE9mLW9WeC1XT010UDBhM1RRTTFKSzlVM1ptWmgwd09nSWwyYm1MRm0wakVxRXkzZTVybHZ3MmIxVlF2ZTBmYUlmTVU5cGs0T2ViTV8xTGQ0Rkp4TzlNUGc0eXJPUW1CNHREbHh2OEhsaEVRR01PSnpMWk5uU1pueHNPNDZFQzBBUGVUUm1USFZsY2M5U0FZSk84T2xyVnNZd2VwMDJYdHBjbEptZDFIZTVOMjRFSFE5UFFuUDZpdkJET01PUW8xbDFMdw?oc=5",
+            "published": "Tue, 27 Oct 2026 07:00:00 GMT",
+            "retrieved_at": "2026-12-16T04:58:10.165076+00:00",
+            "summary": "Company-specific secondary mention (Reliance Industries Limited); not an official BSE/NSE filing document.",
+            "is_primary_regulatory_evidence": false
+          },
+          {
+            "source": "Secondary Disclosure Mention (Quarterly Financial Results (SEBI LODR Reg 33) \u2014 unverified news source)",
+            "title": "Reliance Industries to announce Q2 results on October 30, consider fundraise through debentures - ANI News",
+            "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPc0RFY0JFa2Z3ZmVtRnN2WG82eXhudlEzZ0Y2YkxjMXdmd0lqaXBSSEFmaHhVRjQyRnZiV2RyZEpCOFB2SlY4YVFmSi1uSUZ1R2F6X1FLcW1iYktSb2w4c0Y0MkFUR2pRcjZjQmtPVWI0RksyazNPalA1S2o2ZnJpWjA5VkdaUDFyeEFWS1lJYjg5YVN2ZVNpd3lqSmpWcVhFRjc1TXlHSExfVldmM0RBRUlSWkZiRTAzQU5ldVM1RmhWSXlxOUdvY0RNbDE2M3BaTVVXbWgxYUwyd0ttaXRV?oc=5",
+            "published": "Tue, 27 Oct 2026 07:00:00 GMT",
+            "retrieved_at": "2026-12-16T04:58:10.165116+00:00",
+            "summary": "Company-specific secondary mention (Reliance Industries Limited); not an official BSE/NSE filing document.",
+            "is_primary_regulatory_evidence": false
+          }
+        ],
+        "warning": null
+      },
       "fundamentals": {
         "company": "Reliance Industries Limited",
         "symbol": "RELIANCE",
@@ -184,12 +256,12 @@
             "title": "Reliance Industries Ltd \u2014 Update On Institutional Investors'' Meeting - Morgan Stanley 25Th Annual Asia-Pacific Summit",
             "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3c911ae3-537d-4dad-b536-c6c8337562ee.pdf",
             "published": "2026-11-19T18:37:38.6",
-            "retrieved_at": "2026-12-15T08:22:14.684674+00:00",
+            "retrieved_at": "2026-12-16T04:58:09.637466+00:00",
             "summary": "Verified company-specific official BSE PDF filing | NSE: RELIANCE | BSE Scrip: 500325 | ISIN: INE002A01018",
             "is_primary_regulatory_evidence": true
           }
         ],
-        "secondary_disclosure_mentions_count": 8,
+        "secondary_disclosure_mentions_count": 6,
         "official_exchange_portals": {
           "bse_corporate_ann_url": "https://www.bseindia.com/corporates/ann.html?scrip=500325",
           "nse_corporate_filings_url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements?symbol=RELIANCE"
@@ -204,21 +276,21 @@
         "price_basis": "UNADJUSTED_DAILY_OHLCV (Alpha Vantage TIME_SERIES_DAILY)",
         "ohlcv_verified": true,
         "latest_ohlcv": {
-          "open": 1304.95,
-          "high": 1304.95,
-          "low": 1276.9,
-          "close": 1284.0,
-          "volume": 282709
+          "open": 1285.15,
+          "high": 1289.8,
+          "low": 1271.0,
+          "close": 1271.0,
+          "volume": 468455
         },
-        "as_of": "2026-12-14",
-        "close": 1284.0,
-        "ma20": 1346.4125,
-        "ma50": 1274.507,
-        "return20_pct": -4.15,
-        "volatility_pct": 20.54,
+        "as_of": "2026-12-15",
+        "close": 1271.0,
+        "ma20": 1342.8625,
+        "ma50": 1276.177,
+        "return20_pct": -5.291,
+        "volatility_pct": 18.81,
         "trend": "MIXED",
         "source_url": "https://www.alphavantage.co/documentation/",
-        "retrieved_at": "2026-12-15T08:22:07.123154+00:00",
+        "retrieved_at": "2026-12-16T04:58:08.554948+00:00",
         "is_realtime": false
       },
       "quality": "PARTIAL_EVIDENCE",
@@ -231,39 +303,57 @@
         "reason": "Primary official exchange filings and verified company-specific IND-AS financial metrics not both present; companies are never ranked on portal URLs or news headlines alone",
         "market": "IN",
         "currency": "INR",
-        "as_of": "2026-12-14",
-        "evidence_count": 4,
+        "as_of": "2026-12-15",
+        "evidence_count": 7,
         "evidence_citations": [
           {
             "type": "market_data",
             "title": "Alpha Vantage Daily OHLCV Close (RELIANCE.BSE)",
-            "as_of": "2026-12-14",
+            "as_of": "2026-12-15",
             "url": "https://www.alphavantage.co/documentation/"
           },
           {
-            "type": "headline_discovery",
-            "title": "Reliance Industries Share Price - Live NSE: RELIANCE Stock Price & Chart - Upstox",
-            "as_of": "Mon, 14 Dec 2026 09:22:55 GMT",
-            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6bHBYSldaWTEwM0pneWlBUVNlVjM0Njl2NFVCNGR3NTlneGlzM3VRa3Zha1RQWXJDRkxjUjR6V0hPTGsyN2FKTmFtak50X0pjUjNtQmhvMmRCTHJnNXdhYzI4c0lKU3hlVnB4cWRNbw?oc=5"
+            "type": "regulatory_filing",
+            "title": "Reliance Industries Ltd \u2014 Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+            "as_of": "2026-12-11T12:09:40.223",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/78a4ca53-4d20-4132-a0dc-3bd2bcae664e.pdf"
           },
           {
-            "type": "headline_discovery",
-            "title": "Reliance Industries Share Price Gains as RIL Agrees to Pay \u20b916,371 Crore to Settle KG Basin Gas Dispute - Kotak Neo",
-            "as_of": "Fri, 11 Dec 2026 07:35:12 GMT",
-            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaGlKV05EQWc1NFlsay1KNzhhc3htOEgtMnFSQXJPYjRyNjh1ZWRLcFREaEMxMHE4dWxvLVg1andsV0lERXI2ZnN2Qy14WkFOVDBVNHl3N2JGNGZadFZjMFd3NXRFam5iUE1DT2hBZndhV3Y5bmZ6cjBhWFhiN3FoUEJWU1ZJN2FvQVpZX3JsNmtGU0pkUkQ0WUh1b1JpRm83UTBCNjBDRVFnM202emwtckJwYmZseEstZlBpd3liMVREcXB1TzkxMXpvSHNlU2JneUJNTnRn?oc=5"
+            "type": "regulatory_filing",
+            "title": "Reliance Industries Ltd \u2014 Update To Disclosure Dated March 4, 2025 On The KG D6 - Gas Migration Claims Against Reliance Industries Limited (RIL) By Government Of India (Goi)",
+            "as_of": "2026-12-11T11:53:39.48",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6484253b-0cdd-4b16-9a52-2ae19f537b6e.pdf"
           },
           {
-            "type": "headline_discovery",
-            "title": "Reliance Industries Stock And 2 Oil Producers Facing China Demand Peak - Yahoo Finance",
-            "as_of": "Tue, 15 Dec 2026 05:11:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM3dTYUFOdTMtc0RTUzhxYUJXcG9kU2ZVbi1kZEZBTDE3cGRrRmo4NzhEQ25vQUZ2VDJ3aWpIbnhGYUNuX0lhQWxVUnN3bVowZ1paYnYwdXVHYjNXNXVrVWk1QlBJTWctaFViQ05idHRWczVKaVk0SV95NWlVYTFUUjVNalBKbkFnUWdIRV9xbjV5UQ?oc=5"
+            "type": "regulatory_filing",
+            "title": "Reliance Industries Ltd \u2014 Disclosure Under Regulation 30 Of The Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015",
+            "as_of": "2026-12-01T16:23:50.07",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/82bf33a6-11e7-4136-8c94-f66c46967e26.pdf"
+          },
+          {
+            "type": "regulatory_filing",
+            "title": "Reliance Industries Ltd \u2014 Change In The Corporate Office Address Of Registrar And Transfer Agent (RTA) Of The Company.",
+            "as_of": "2026-11-30T22:51:56.92",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/51a3be29-d00d-49b8-bcef-79293eb0f702.pdf"
+          },
+          {
+            "type": "secondary_disclosure_mention",
+            "title": "Reliance Industries Q2 Results Preview: 30 October Board Meeting To Review Earnings And Proposed Debt Fundraising Through NCDs - Kotak Neo",
+            "as_of": "Tue, 27 Oct 2026 07:00:00 GMT",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRUhWMzA4NGRNUWxCUEhmZWRtTFp0SUo3dmY4V1lmcU9VaEJ4eVpnQWx0NExtSk9CSzJDNjZvOVFpbzdfVXBTMmNkRm9JX05NV1k2QkI0azBvUW4wR2FnV3pYa3daQXdSM010ZmFqOE04M3ZVQXdNQ2JNa1ctbVZNMHlqeDhTbWFwU1hNVFAwV1RMZ1p0ak9ZX2RR?oc=5"
+          },
+          {
+            "type": "secondary_disclosure_mention",
+            "title": "RIL's Q2 FY27 Performance: Delivering strong operational excellence across businesses.\n\nHighest ever Gross Revenue hits 3,62,268 Crore, up 27.8% Y-o-Y, with record quarterly EBITDA at \u20b962,409 Crore (EBITDA Margin of 17.2%) and Net Profit (PAT) reaching a new high of \u20b929,550 Crore, up 33.8% Y-o-Y.\n\n\"During 2Q FY27, our businesses delivered a strong performance despite a complex operating environment. Commodity markets remained volatile while geopolitical tensions continued to weigh on global supply chains.\" - Mukesh D. Ambani, Chairman and Managing Director, Reliance Industries Limited\n\n\"I feel honored to be a part of this business that contributes to India's energy stability and self-sufficiency in times of crisis. We will continue to build on our strengths, exercising operational discipline and deliver greater value.\" - Anant M. Ambani, Executive Director, Reliance Industries Limited\n\n#RelianceIndustries #RIL Results #Q2Results #EnergySecurity #Growth Engine #OilToChemicals - Facebook",
+            "as_of": "Fri, 30 Oct 2026 07:00:00 GMT",
+            "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNMXJ4QllhR1RVWUJpTEtsZ0Zmb2NSMVI1UWpPY1cxRUphSkxRNHBvV0NfbkNpQk14YnZKWFl5QUlvaUl2VUNMSDFlb2toWm43akp2LVk5MzVsVnNQUEM3QzQ5WFFWVGllZEk2eHVjOHEydzB4TE96SHhzM0RwbHNSay1XV0pkN1poM1VYZy1Oc1p4THowcjR0SlFUY0hPSExoOVpjR2hocDZKeGVrTWU2TTFJMlc4ZkVlOXVPZjctVExVVGZXOWRDOUZFRGZicVpBRUJyTVk4SVd6QnlyZng1RnJ5c1FUWDFkR0JScw?oc=5"
           }
         ],
         "uncertainty": "Incomplete primary financial evidence: verified official filing documents and company-specific accounting metrics are required before issuing a research ranking."
       },
       "missing_data": [
-        "Company-specific official BSE/NSE PDF or XBRL regulatory filing documents (SEBI LODR Reg 30/33/34).",
-        "Verified company-specific IND-AS numerical accounting metrics in INR parsed from official exchange filings."
+        "Verified company-specific IND-AS numerical accounting metrics in INR parsed from official exchange filings.",
+        "Recent company-specific news headlines."
       ],
       "unsupported_conclusions": [
         "Valuation multiples (P/E, P/B, EV/EBITDA) and intrinsic value price targets (not computed without verified diluted share counts and period-aligned earnings).",
@@ -274,33 +364,33 @@
       "pillars": {
         "technical": {
           "status": "VERIFIED_HISTORICAL_OHLCV",
-          "as_of": "2026-12-14",
+          "as_of": "2026-12-15",
           "currency": "INR",
-          "close_formatted": "INR \u20b91,284.00",
-          "ma20_formatted": "INR \u20b91,346.41",
-          "ma50_formatted": "INR \u20b91,274.51",
-          "return20_pct": -4.15,
+          "close_formatted": "INR \u20b91,271.00",
+          "ma20_formatted": "INR \u20b91,342.86",
+          "ma50_formatted": "INR \u20b91,276.18",
+          "return20_pct": -5.291,
           "trend": "MIXED",
           "latest_ohlcv": {
-            "open": 1304.95,
-            "high": 1304.95,
-            "low": 1276.9,
-            "close": 1284.0,
-            "volume": 282709
+            "open": 1285.15,
+            "high": 1289.8,
+            "low": 1271.0,
+            "close": 1271.0,
+            "volume": 468455
           }
         },
         "fundamental": {
           "accounting_standard": "IND-AS (SEBI LODR Reg 30/33/34)",
           "currency": "INR",
-          "verified_official_filings_count": 0,
+          "verified_official_filings_count": 6,
           "verified_official_metrics_count": 0,
-          "secondary_disclosure_mentions_count": 0,
+          "secondary_disclosure_mentions_count": 6,
           "metrics": {},
           "official_exchange_portals": {
             "bse_corporate_ann_url": "https://www.bseindia.com/corporates/ann.html?scrip=500325",
             "nse_corporate_filings_url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements?symbol=RELIANCE"
           },
-          "status": "UNAVAILABLE",
+          "status": "OFFICIAL_FILINGS_ONLY",
           "note": "Indian equities report under IND-AS in INR via BSE/NSE SEBI LODR Reg 33/34 filings. No company-specific official IND-AS XBRL/PDF filing document was parsed in this run; numerical metrics are left empty rather than inferred from news headlines or generic portal URLs."
         },
         "valuation": {
@@ -309,50 +399,51 @@
           "note": "Valuation multiples (P/E, P/B, EV/EBITDA) and target prices are never invented; computing verified multiples requires diluted share count and period-aligned earnings."
         },
         "sentiment": {
-          "status": "HEADLINE_DISCOVERY_ONLY",
-          "headlines_count": 6,
-          "latest_published": "Mon, 14 Dec 2026 09:22:55 GMT",
+          "status": "NO_HEADLINES_FETCHED",
+          "headlines_count": 0,
+          "latest_published": null,
           "note": "Company-filtered RSS headlines indicate topic activity only; article claims are unverified and never used alone to rank stocks."
         },
         "risk": {
-          "annualized_volatility_20d_pct": 20.54,
+          "annualized_volatility_20d_pct": 18.81,
           "data_quality_tier": "PARTIAL_EVIDENCE",
           "research_outcome": "PARTIAL",
           "uncertainties": [
-            "No verified company-specific official IND-AS financial document metrics parsed; stock ranking withheld (INSUFFICIENT_EVIDENCE)."
+            "No verified company-specific official IND-AS financial document metrics parsed; stock ranking withheld (INSUFFICIENT_EVIDENCE).",
+            "No recent company-specific news headlines retrieved."
           ]
         }
       },
       "five_pillar_summary": {
         "technical": {
           "status": "VERIFIED_HISTORICAL_OHLCV",
-          "as_of": "2026-12-14",
+          "as_of": "2026-12-15",
           "currency": "INR",
-          "close_formatted": "INR \u20b91,284.00",
-          "ma20_formatted": "INR \u20b91,346.41",
-          "ma50_formatted": "INR \u20b91,274.51",
-          "return20_pct": -4.15,
+          "close_formatted": "INR \u20b91,271.00",
+          "ma20_formatted": "INR \u20b91,342.86",
+          "ma50_formatted": "INR \u20b91,276.18",
+          "return20_pct": -5.291,
           "trend": "MIXED",
           "latest_ohlcv": {
-            "open": 1304.95,
-            "high": 1304.95,
-            "low": 1276.9,
-            "close": 1284.0,
-            "volume": 282709
+            "open": 1285.15,
+            "high": 1289.8,
+            "low": 1271.0,
+            "close": 1271.0,
+            "volume": 468455
           }
         },
         "fundamental": {
           "accounting_standard": "IND-AS (SEBI LODR Reg 30/33/34)",
           "currency": "INR",
-          "verified_official_filings_count": 0,
+          "verified_official_filings_count": 6,
           "verified_official_metrics_count": 0,
-          "secondary_disclosure_mentions_count": 0,
+          "secondary_disclosure_mentions_count": 6,
           "metrics": {},
           "official_exchange_portals": {
             "bse_corporate_ann_url": "https://www.bseindia.com/corporates/ann.html?scrip=500325",
             "nse_corporate_filings_url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements?symbol=RELIANCE"
           },
-          "status": "UNAVAILABLE",
+          "status": "OFFICIAL_FILINGS_ONLY",
           "note": "Indian equities report under IND-AS in INR via BSE/NSE SEBI LODR Reg 33/34 filings. No company-specific official IND-AS XBRL/PDF filing document was parsed in this run; numerical metrics are left empty rather than inferred from news headlines or generic portal URLs."
         },
         "valuation": {
@@ -361,21 +452,22 @@
           "note": "Valuation multiples (P/E, P/B, EV/EBITDA) and target prices are never invented; computing verified multiples requires diluted share count and period-aligned earnings."
         },
         "sentiment": {
-          "status": "HEADLINE_DISCOVERY_ONLY",
-          "headlines_count": 6,
-          "latest_published": "Mon, 14 Dec 2026 09:22:55 GMT",
+          "status": "NO_HEADLINES_FETCHED",
+          "headlines_count": 0,
+          "latest_published": null,
           "note": "Company-filtered RSS headlines indicate topic activity only; article claims are unverified and never used alone to rank stocks."
         },
         "risk": {
-          "annualized_volatility_20d_pct": 20.54,
+          "annualized_volatility_20d_pct": 18.81,
           "data_quality_tier": "PARTIAL_EVIDENCE",
           "research_outcome": "PARTIAL",
           "uncertainties": [
-            "No verified company-specific official IND-AS financial document metrics parsed; stock ranking withheld (INSUFFICIENT_EVIDENCE)."
+            "No verified company-specific official IND-AS financial document metrics parsed; stock ranking withheld (INSUFFICIENT_EVIDENCE).",
+            "No recent company-specific news headlines retrieved."
           ]
         }
       },
-      "finished_at": "2026-12-15T08:22:15.128529+00:00"
+      "finished_at": "2026-12-16T04:58:10.167380+00:00"
     },
     {
       "ticker": "TCS",
@@ -407,21 +499,21 @@
         "provider_symbol": "TCS.BSE",
         "exchange": "BSE (Alpha Vantage .BSE) / NSE (TCS)"
       },
-      "started_at": "2026-12-15T08:22:16.903970+00:00",
+      "started_at": "2026-12-16T04:58:12.019456+00:00",
       "agents": {
         "news": {
           "status": "COMPLETE",
-          "at": "2026-12-15T08:22:17.308155+00:00",
+          "at": "2026-12-16T04:58:12.519844+00:00",
           "market": "IN"
         },
         "filings": {
           "status": "COMPLETE",
-          "at": "2026-12-15T08:22:18.756736+00:00",
+          "at": "2026-12-16T04:58:13.543966+00:00",
           "market": "IN"
         },
         "fundamentals": {
           "status": "COMPLETE",
-          "at": "2026-12-15T08:22:18.756808+00:00",
+          "at": "2026-12-16T04:58:13.544008+00:00",
           "market": "IN"
         },
         "market_data": {
@@ -442,37 +534,19 @@
       "news": [
         {
           "source": "Google News RSS India (company-filtered headline)",
-          "title": "TCS Share Price - Upstox",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xa3lkaFFielNzaEh0c3oxTzdzMzV1MDk5TzFMYnoweVkwWG02cVBRTHZSUmM2Q1JpYVpsN2l2VmZwMFpwUzI5cm5WOUFHSGE1c2ZsRjRTWWl3MmlNOGdQUmdkSlZLUUxqRUctcGVsdDA?oc=5",
-          "published": "Sat, 12 Dec 2026 16:06:10 GMT",
-          "retrieved_at": "2026-12-15T08:22:17.307884+00:00",
+          "title": "Tata Consultancy Services Limited (TCS.NS) stock price, news, quote and history - Yahoo Finance Singapore",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yZG1MMUJWTjQzeUxZdV9QMF90azdyZlhNOTctMFZTMTYyRVhVWlZKbDFRenlSZXN2aEpLWTRkVHlROVpBNmpZYWZ5V3EwZ2FQU2loLQ?oc=5",
+          "published": "Mon, 14 Dec 2026 16:27:26 GMT",
+          "retrieved_at": "2026-12-16T04:58:12.519413+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         },
         {
           "source": "Google News RSS India (company-filtered headline)",
-          "title": "Tata Consultancy Services Limited (TCS.NS) stock price, news, quote and history - Yahoo Finance Australia",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWdmdOZjZMMXdyaFpFaVUwSzlid08zSng2ZzZZNnA3eG1LS2xpQnF6anhfbDhiaUFjZ2VMZ3dldnRGSUlONGN2SUtENk9nQ2E5TDhseA?oc=5",
-          "published": "Mon, 14 Dec 2026 14:45:35 GMT",
-          "retrieved_at": "2026-12-15T08:22:17.307945+00:00",
-          "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
-          "is_primary_regulatory_evidence": false
-        },
-        {
-          "source": "Google News RSS India (company-filtered headline)",
-          "title": "TCS Outlook for the Week - Equitypandit",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9SNFp3SFI0WTNJcElOelBiT2I0Tzd2SDIzZWMzNzZTM21qeHpEWGVfTVkwaU4tTWJsakdKRHVVdGpzb21HS3JWcXlsMWZiYk1qSXUxcVZSX2k2Y1J6M3RFZ3lGYjk?oc=5",
-          "published": "Fri, 04 Dec 2026 08:00:00 GMT",
-          "retrieved_at": "2026-12-15T08:22:17.307975+00:00",
-          "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
-          "is_primary_regulatory_evidence": false
-        },
-        {
-          "source": "Google News RSS India (company-filtered headline)",
-          "title": "TCS Share Price Jumps Over 4% as Nifty IT Hits Nearly 10-Month High Amid Strong Recovery in IT Stocks - Kotak Neo",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZHM4bGFIcFFCby13eGd0R2YyZW9GRmdrWm9uUDM0V2Fac1VPeDVCWHdQblMtc1lJSGRsRUtnazdnenA5Y0hZM1VJZlhOZjNQbDY0eUpmRnR4el9kbjlPLUQzekFmcU4wZ09qX2VvZWplMm9PN21XQ2NEX1pmTzBOVXZqYWY4NXpGeG1sbFdHYUE3UHUxOWNMM29xSjFwODVoaU1XbGVTVQ?oc=5",
-          "published": "Mon, 07 Dec 2026 10:11:20 GMT",
-          "retrieved_at": "2026-12-15T08:22:17.308003+00:00",
+          "title": "TCS Share Price Falls Again as IT Stocks Face Selling Pressure - Kotak Neo",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONi1OeldvWkxtWmxWRHpQM2QxSnVGMnJGdDZISWdTSkEyY3A4SFNVbkVaWTNTNy1ZVFRCa1d2OGxIeDlZTVhoa0xpdUt2NWZnTDlkMFo4TG5NR1NhSzVpM3h1ZGtmeUx4cEc1VXprUnVES09UVG9mNGx3cVJpWWpmM25URnJWWHNNekpnbmkyRFg4VFZLTVlvZmhhTTc0Zw?oc=5",
+          "published": "Thu, 03 Dec 2026 06:18:19 GMT",
+          "retrieved_at": "2026-12-16T04:58:12.519720+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         },
@@ -481,7 +555,16 @@
           "title": "Stock Market Highlights: Sensex Closes Over 800 Points Lower, Nifty Settles Above 25,600; TCS, IndiGo Top Laggards - NDTV Profit",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeUs5QktBNENPSUJoa012OFI2VEt4TEt2ejlQN0ctWUtIb0hmS3pIWlJMbk5xdFhrRHctWUNVNDAyQ05JaDVUMVVxZm10RU52em5LaUg4MllWX0RJbUpDZnl6WU1fRTZObTRsWl9ZZVh5MzlKUzFuenZqTnFnd2MxVFRLQklhUEVpSUczWVVyaHpTVGwwTWpodmVqXzhyOUoy0gGoAUFVX3lxTE1oY1FDWDN6cWtDZ0JCLTJVSW01TjhDX21tM2FXaXE4SDBUZTFPM05UeUh6UEdpQmJHbzAzUlVLSmdIanlWcXQxM19taThhUW1SaFFIUjVVN3E0S0F2bWtKdWFEVmNGN1pKajhrdUViSWFFalltOUVSQmZZS193cmVnMGxpRl9pb0c3cHp3cFZjcDdvUmszY2JNSjY2Z1U1LS1icmwta3Uzag?oc=5",
           "published": "Wed, 02 Dec 2026 08:00:00 GMT",
-          "retrieved_at": "2026-12-15T08:22:17.308044+00:00",
+          "retrieved_at": "2026-12-16T04:58:12.519745+00:00",
+          "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
+          "is_primary_regulatory_evidence": false
+        },
+        {
+          "source": "Google News RSS India (company-filtered headline)",
+          "title": "Top gainers and losers, Dec 2: TCS drops 4%, IndiGo, BSE fall 3%, Trent surges 4%; check list - Upstox",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOajFtZkNfU3NGQXJ1LXpBU01yOHotZVVObnJWM0JnWUVhRjZmbDk3d0l3ZC1pX1ZVTVNnTjYzNVlBVzdfR2FvQkJ0T01aWmtkUnhKbFRRcjFwZ2M3a2FGN0lTUmdyWFFQd1h4d3lLSkh6RzQ5UHBRWFNTWWZwSjJPTW9LQzF2LWZVVlRHYlNNSmlfeWVzM3p1bWtRRkVkckU1ckkwd3I5Zms4b0RvRVFIZU5RQnZFN2VfWTlpOWtISXN2dUx6N2tpdjRjRVJZQlZUWkpobU1heWlfU2NX?oc=5",
+          "published": "Wed, 02 Dec 2026 08:00:00 GMT",
+          "retrieved_at": "2026-12-16T04:58:12.519776+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         },
@@ -490,7 +573,16 @@
           "title": "Why are Sensex, Nifty 50 falling today? 3 key triggers behind D-Street sell-off |Titan, TCS among top laggards - Livemint",
           "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNb0xza0pIRGl2XzdfcXdVaFp4bm1KU3MwRzFlckx6aDJNX3ZPbjJzMEdvRGZrZHphZFdzM2p3UjNIRVhqczhFdWJUekhFWlByb0xiWmthX0pNLWNsY1dPZEtMd2lfQ0ZCaE5kYWhyRWtKRWdGUTNsYU5YVC1hczgtWWlNTmNWcGZITVd6MVdIb3VrX3ZvdWNmVC03MExkRWN0MlBNb3ZtTk93T1F3TjlVdWxrM1lKdXo3bnFLNmZwdThhUjczTHlHLVlqMjZCM29tdG9TV1NRV3V3V0ZWVG1mdGJmT0JQT0ktX0hFVFZUaXB3Yk42RldoSWlnVGtxVUsxSXplaUdLTdIBjAJBVV95cUxNRi1sQkI3ZjVCV3ZtRzlTdllyVXQ5dlFidFpSYkMwQk14VVJJdlZEcTFXOWNzRHQ0NU5qVGFVSnk0ejRLeVd6N0dYUXdzb3I0RFg5cHdQYUhSZG1Fb1Z2dmtZWUtoWkcwVXY4Q19pUFFzX0YxR0xGaXF5VldYcTd6N19OQlZKbEJyS2tTTXJBbzdHb29rWHdCcXhBWVA2ckF5OGtseVBjOVpGV3RsRE9YYWZGU2drTmcyY1Z3YjJQVlBYUnZHVDY2OEliQXN6UzdDOG9mUEF4SGsybU00bE1WNDZmTEE3NmIya19SdksxdGdTcTRTajMxelpHa0xEcUlrRm96S05GVmgzeWd6?oc=5",
           "published": "Wed, 02 Dec 2026 08:00:00 GMT",
-          "retrieved_at": "2026-12-15T08:22:17.308078+00:00",
+          "retrieved_at": "2026-12-16T04:58:12.519795+00:00",
+          "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
+          "is_primary_regulatory_evidence": false
+        },
+        {
+          "source": "Google News RSS India (company-filtered headline)",
+          "title": "TCS selected as the first systems integrator to bring Mistral\u2019s Crash Dynamics model to global auto-makers - Tata Consultancy Services",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVUZWZzhMSE52M1R4VWVOYlR0MHc4TFJsbVloS19MVTZicDlQNTlhbjNmQkpDS3J6enVwUGJKRFBOS3kyeGQ1QW8yR2xNTEswZHZCRGtjWHdEbzUxaVJVNjg0RXd4MkNmOG85SVZtYXNPNU9JZTBmdDRvR3BoSDNMUTFRalNvMW5lM2pzTDR3ZlpMX0hLYmE4OEtNUnM1UnVkc3d1UTdNTE5QUkdSUmxLcTZwTEJsc2pUV0JrT2Yxd0pWV2JudzZIX1JXdGhKS2xuTGtYNmYwZV9RbDdvdzY4?oc=5",
+          "published": "Tue, 08 Dec 2026 07:33:23 GMT",
+          "retrieved_at": "2026-12-16T04:58:12.519813+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         }
@@ -515,7 +607,7 @@
             "title": "Tata Consultancy Services Ltd \u2014 Enterprise Cyber Resilience - TCS Pov",
             "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/db933338-2d0d-4686-9de3-8933d5a65070.pdf",
             "published": "2026-12-14T18:14:41.137",
-            "retrieved_at": "2026-12-15T08:22:18.360200+00:00",
+            "retrieved_at": "2026-12-16T04:58:13.071961+00:00",
             "summary": "Verified company-specific official BSE PDF filing | NSE: TCS | BSE Scrip: 532540 | ISIN: INE467B01029",
             "is_primary_regulatory_evidence": true
           },
@@ -524,7 +616,7 @@
             "title": "Tata Consultancy Services Ltd \u2014 Press Release - TCS Launches 10Th Gemini Experience Center Globally And First In UK&I And Europe To Help Accelerate Agentic AI Transformation",
             "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/063b0181-a6ea-4891-ada1-20e0d812921b.pdf",
             "published": "2026-12-14T11:31:44.543",
-            "retrieved_at": "2026-12-15T08:22:18.360275+00:00",
+            "retrieved_at": "2026-12-16T04:58:13.072010+00:00",
             "summary": "Verified company-specific official BSE PDF filing | NSE: TCS | BSE Scrip: 532540 | ISIN: INE467B01029",
             "is_primary_regulatory_evidence": true
           },
@@ -533,7 +625,7 @@
             "title": "Tata Consultancy Services Ltd \u2014 Press Release - TCS Selected By Agfa To Support The AI-Led Transformation Of Its Global IT Operations",
             "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4ec238ae-8d5a-4c80-927e-2b1eb0e26717.pdf",
             "published": "2026-12-10T12:01:56.287",
-            "retrieved_at": "2026-12-15T08:22:18.360316+00:00",
+            "retrieved_at": "2026-12-16T04:58:13.072035+00:00",
             "summary": "Verified company-specific official BSE PDF filing | NSE: TCS | BSE Scrip: 532540 | ISIN: INE467B01029",
             "is_primary_regulatory_evidence": true
           },
@@ -542,7 +634,7 @@
             "title": "Tata Consultancy Services Ltd \u2014 Press Release - TCS To Reimagine Bureau Of Indian Standards' Manakonline As An AI-Powered Digital Platform",
             "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/09b51343-c9b2-4535-aa4e-054bf6fcc855.pdf",
             "published": "2026-12-09T11:31:48.87",
-            "retrieved_at": "2026-12-15T08:22:18.360352+00:00",
+            "retrieved_at": "2026-12-16T04:58:13.072056+00:00",
             "summary": "Verified company-specific official BSE PDF filing | NSE: TCS | BSE Scrip: 532540 | ISIN: INE467B01029",
             "is_primary_regulatory_evidence": true
           },
@@ -551,7 +643,7 @@
             "title": "Tata Consultancy Services Ltd \u2014 Press Release - TCS Selected As The First Systems Integrator To Bring Mistral'S Crash Dynamics Model To Global Auto-Makers",
             "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6ab214f0-94d4-4eed-a1b4-4b5fa3e42579.pdf",
             "published": "2026-12-08T11:30:39.663",
-            "retrieved_at": "2026-12-15T08:22:18.360416+00:00",
+            "retrieved_at": "2026-12-16T04:58:13.072077+00:00",
             "summary": "Verified company-specific official BSE PDF filing | NSE: TCS | BSE Scrip: 532540 | ISIN: INE467B01029",
             "is_primary_regulatory_evidence": true
           },
@@ -560,7 +652,7 @@
             "title": "Tata Consultancy Services Ltd \u2014 Press Release - TCS-SAP Future-Ready Skies Study: 51% Of Aerospace And Defense Companies See Manufacturing As A Leading Source Of AI Value",
             "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/97780c89-7987-4987-9b46-9f0df17cf8af.pdf",
             "published": "2026-12-04T11:35:55.367",
-            "retrieved_at": "2026-12-15T08:22:18.360453+00:00",
+            "retrieved_at": "2026-12-16T04:58:13.072098+00:00",
             "summary": "Verified company-specific official BSE PDF filing | NSE: TCS | BSE Scrip: 532540 | ISIN: INE467B01029",
             "is_primary_regulatory_evidence": true
           }
@@ -571,25 +663,7 @@
             "title": "Tata Sons Board Meeting on November 30 Puts Tata Group Stocks in Focus; TCS, Tata Steel Gain Over 2% While Trent and Indian Hotels Decline - Kotak Neo",
             "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTGRkSVdLZVFxb3dvcWlUM3Z3dEFrTXY4RlFTWVNvWmljbUFIMnB4Vm1sNjRLVDVtcGhWaHZGX2lUQnVqaTJSZk9NOXdSYTVMN3pBWE52ZTQ4b2xpUjhENDQwWHJHNDN6dHpfdjVaS01OazhjT0Y4U0ZzOWtnbTg2QWhneE1PUDVkcGlkTFYzVXBUeGx5T1VqQ2ZMMl9lLXZ3SFczTGhUSWZ6ajg1T2xpUFkyaVhhcDlYSXQybWxuaGtLdkd6Mk5kSGxkQW5DVkJCQy1lNGl4LXNTVHNCT19yTw?oc=5",
             "published": "Thu, 26 Nov 2026 08:00:00 GMT",
-            "retrieved_at": "2026-12-15T08:22:18.754158+00:00",
-            "summary": "Company-specific secondary mention (Tata Consultancy Services Limited); not an official BSE/NSE filing document.",
-            "is_primary_regulatory_evidence": false
-          },
-          {
-            "source": "Secondary Disclosure Mention (Corporate Announcement / Filing (SEBI LODR Reg 30) \u2014 unverified news source)",
-            "title": "TCS, Tata Steel, Tata Motors shares in top focus on Mon, Nov 30 amid important Tata Sons board meeting - Agenda details - Livemint",
-            "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPSnhUVTIzMEY2aWx5MDlMNVhjREc0NHd0UXNGZWJVNFJaVHA4dnRYbW5oTlJsVDUzOENEUm1SU0tXYXo4SGhZTUhjckNiY291bFNDUlExaS1TeENXQ2JkOTRFM1NtTHd6aDJkeWxnc0EwLTdNS0drV2NtMm9jRHFiU0dLOU1yVlA4TE5oWmp0V3hBbUNFMTNyZVFEWUVMMm54enlSblZ4SjEzLXJKbjNQT1dpcWl1TnVmaFNqVThFWDNOeGo3ZVB5bkZvdW9yN3B5ekVScHRuV2lzeXppV2k4MkZJaUNoSXFNcnExYmZlVndYYkN4TzZRUXR6Rlo4dWNmUE5TajV0Si1nV2ZOaU1FYnR30gGXAkFVX3lxTFBCSVV6Z0JWb214cDVtV1JoUTVvTDVFLWtfc3VFZmYwRkdOSkV6RUpoWWFESEpkcGdsNnUycE94UDRHSm53NURIakxHeUF1eEFkNFRTcEtZT19YTHhsWkxZN29kdmFveDZSTTlGVHd1Y2lXemRpbThUTHVURWE3Tm1uc29Hejd2NmRIQk9JTmZpU0tHdmN4ZGFPODZoZXlBTzkyWmZjWE5CU1VlMXp2MkllVFNMVjhKaGFTR2dxQUxaMmNBeHJPd2EweVNDTWlYRWI5cDFOVVdlRGwwZTdJTE84eFpNRnlsaEt4QjFHdE1jeFg4WFEwR05sZlFtUmlvT1JzdHdLT1lhclR6MFBTLTZiaHFDNEVNbw?oc=5",
-            "published": "Sun, 29 Nov 2026 08:00:00 GMT",
-            "retrieved_at": "2026-12-15T08:22:18.754241+00:00",
-            "summary": "Company-specific secondary mention (Tata Consultancy Services Limited); not an official BSE/NSE filing document.",
-            "is_primary_regulatory_evidence": false
-          },
-          {
-            "source": "Secondary Disclosure Mention (Corporate Announcement / Filing (SEBI LODR Reg 30) \u2014 unverified news source)",
-            "title": "TCS Outlook for the Week - Equitypandit",
-            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9SNFp3SFI0WTNJcElOelBiT2I0Tzd2SDIzZWMzNzZTM21qeHpEWGVfTVkwaU4tTWJsakdKRHVVdGpzb21HS3JWcXlsMWZiYk1qSXUxcVZSX2k2Y1J6M3RFZ3lGYjk?oc=5",
-            "published": "Fri, 04 Dec 2026 08:00:00 GMT",
-            "retrieved_at": "2026-12-15T08:22:18.754285+00:00",
+            "retrieved_at": "2026-12-16T04:58:13.542513+00:00",
             "summary": "Company-specific secondary mention (Tata Consultancy Services Limited); not an official BSE/NSE filing document.",
             "is_primary_regulatory_evidence": false
           },
@@ -598,16 +672,16 @@
             "title": "TCS Asia IP Elite interview; NXP on battle-ready patent portfolio; US midterms and IP subcommittees; Amazon hit with Wilus Wi-Fi suit; Samsung-ZTE UPC withdrawal; plus much more - IAM Patent",
             "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNNnhJOVlvSWRmN1BtLXZHZlc1UzFZRDR0eFlweVB6SWxncnFnUFV2VTVBeWxnbEhKY1N1aHJfRG1VUVAwN1RDcFVRZWxPNjIxV1ZTbm1Sd3ctUXJ0T3Y4VVpLZnRnVDBUSnd4bnRCQTl3VEZNN0w4b0tNejJWMmpYdzQzcG8tVmVNbHhZUU9rRGxiaFNEaDJQT0NDb0RuTVh3clphYzFaWWpVWU85WWZSeF9EejVXUFNNeHJPTWo1a1JrUl9lWW1yc1BQWUsyR05yZUVvb3ZMMWk0cXJBMERhcGZYVkhmUEJnbkFLa0FhZTYyMmZXeDNfbFpVQ3FadFdUSlVOWUI2VDZuQ0dSTnA3dUQwOTVKWFp2UXJvNnhYeWJzTkQ0?oc=5",
             "published": "Sun, 08 Nov 2026 08:00:00 GMT",
-            "retrieved_at": "2026-12-15T08:22:18.754333+00:00",
+            "retrieved_at": "2026-12-16T04:58:13.542561+00:00",
             "summary": "Company-specific secondary mention (Tata Consultancy Services Limited); not an official BSE/NSE filing document.",
             "is_primary_regulatory_evidence": false
           },
           {
-            "source": "Secondary Disclosure Mention (Corporate Announcement / Filing (SEBI LODR Reg 30) \u2014 unverified news source)",
-            "title": "TCS Launches 10th Gemini Experience Center With Google Cloud; Shares Fall 1.14% - HDFC Sky",
-            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4zWWw0Y09MRTZnMEZwaGNaRFBFdHdCOTFvWjg3dmlUREJRY3ZoZ2dOUEdKMzlETHQ4RTVPT29aaUxyTVdPWFVNZDFZUllGeTFLbjZIVEV6M1dIUDNfZ1RqSTVrRTQxRm1jeVB0SjRaNEhlQkFsckFWdjVOOXphQQ?oc=5",
-            "published": "Mon, 14 Dec 2026 07:25:04 GMT",
-            "retrieved_at": "2026-12-15T08:22:18.754375+00:00",
+            "source": "Secondary Disclosure Mention (Quarterly Financial Results (SEBI LODR Reg 33) \u2014 unverified news source)",
+            "title": "SaaSpocalypse may be over, TCS and Infosys prove it with AI revenue - India Today",
+            "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQ254S2RQZ0tqelR6ZzBfNzl3TFhRSnZrc0hpUTBjQ3FkbGNyYWpmUUk5MnJhSkIwaFJHdFNfaUEwS2cyUXp1TG91ZTZfNWVaTTR6akZYYk93VHJXT0pnZEIzVzRsVk11RmYwM0pNdzUwanhqMm9ZSk5iMThIc1FjOW1ieFd5SS1pd3Uxd3hzNWR2eGc5dnVkOVo0Nk9nS3ZLN2xqX1RCa0tUOWZnbXEzUEthX29qNmtIZ0lkZ1hNQ3lrVC1lSmFzUElaUldwc1RNODUw0gHYAUFVX3lxTE92UjFodFlBSmtmdGpYcTFMU25kWmlCVkpuVUtGTmZteE9qa3F4ZHVYeVhZTDNhYUFwN1RmQjVsa2VVVE5XeGNHYW85U2ctYzZraUxrZS1hQkROallJUkxFWjEyWC1nbFF1TjhwbExZRkt3R0xjaURmUWx3bE0wVGVFd21MRV9MZUxyQVRHdFoxMzBtSmdVV2pTdHZnM1JqT0JpMjRZakdWdzMyQS12ckJ1WHhoR25feHF1ZUhfQTl1ck1PUi05TnJYeEVsdzEtMGhsWm10S2JyYQ?oc=5",
+            "published": "Tue, 27 Oct 2026 07:00:00 GMT",
+            "retrieved_at": "2026-12-16T04:58:13.543117+00:00",
             "summary": "Company-specific secondary mention (Tata Consultancy Services Limited); not an official BSE/NSE filing document.",
             "is_primary_regulatory_evidence": false
           },
@@ -616,7 +690,25 @@
             "title": "Titan, Trent, TCS, Indian Hotels: Tata Group stocks in focus ahead of November 30 board meet; latest updates - Upstox",
             "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdnVyd0JKS3hTZUtCYVhXenhHT1A1N2x5WFJUbXVQUHFJMjctWF80a0VRdWxocnFtV1dVUHQ1aU12bFd1WHd0T1RHUkQwMExMRWpsQ05jcE9YRXBJQkFOUFQwcDVXdFlGOEVOenF3WjdsVzBrOEpaNDZaaWdXMURvVUtxbXFsbUFSdjBHWlQweV9zeVpZakZRZDRXcjgwUFh2ZDZ6dkNqRmxKcURvSUd1bTA0eGZTdFpyMmYtN2NReVdjTWlISGVlSGpCUUhmSjF4MHM2azBlSFJwLWczc1dYcEZ2RnZzd2RGMjkzemVpa2c?oc=5",
             "published": "Thu, 26 Nov 2026 08:00:00 GMT",
-            "retrieved_at": "2026-12-15T08:22:18.754418+00:00",
+            "retrieved_at": "2026-12-16T04:58:13.543150+00:00",
+            "summary": "Company-specific secondary mention (Tata Consultancy Services Limited); not an official BSE/NSE filing document.",
+            "is_primary_regulatory_evidence": false
+          },
+          {
+            "source": "Secondary Disclosure Mention (Corporate Announcement / Filing (SEBI LODR Reg 30) \u2014 unverified news source)",
+            "title": "TCS\u2019s AI opportunity: Is the company positioned for its next growth phase? - The Indian Express",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOS2FoejNDa1NZUWZPTHpRTkxrb3FGdk4xdWk4WXo2YS1wWlp3YjBUSEl5NVNxWVNSUnFTS1d6V3d2dWl4VzB1VTVQcFpzdE1pSTdJbTlHVklvT19iZEctR2dZemdkamVXVGhaenlWcnY0VTBVWDJFUVpaX2VOaDdWSUlFQ0hrTmVuYmlEY05sM2hzYzdJZFNBVjNtWUhobmk1M2RXMGVJNElxUEFxNWo1SXp2RFFKUTNQTlHSAcABQVVfeXFMUDJqTTdzZEYxQkZ0RW1VMzBHWmQ3aFJLZS05OWtRajZ1ZzdWVUZkZzJmZWgwaTJuX0ZyYkE5SGNiTmVNekFtNFNRUThNalJWdkY5STRWQ0RVLVFNWlNQRjlLY19peGVVcVczNnU4U2lFakJoTWNtWDhvQW9Ra0VHX1p5YVIwRHRwQ010blhuVE0xOXpibVRYaFVFZE16MXBFU3VockpaMzJFWnhjVzhuQU9rcFEwdmExMFJvZkt1WEJ6?oc=5",
+            "published": "Tue, 08 Dec 2026 01:30:10 GMT",
+            "retrieved_at": "2026-12-16T04:58:13.543181+00:00",
+            "summary": "Company-specific secondary mention (Tata Consultancy Services Limited); not an official BSE/NSE filing document.",
+            "is_primary_regulatory_evidence": false
+          },
+          {
+            "source": "Secondary Disclosure Mention (Corporate Announcement / Filing (SEBI LODR Reg 30) \u2014 unverified news source)",
+            "title": "Why TCS Share Price is Rising - Equitymaster",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLWgtc29PZjFyc1h2b2pxZnpSUElhQXNOWlRQOXREMjA0M0pFNHhSdGdxMV9kZm93NjJabE9pSUUxS0ZmOWtJZzd6UmYtUWxzd1BBWHNUeEhKQ1Y2bGs4emhnTThNdDQwWU82QnloWmYxSG5nR0MxZUJkZUpZRkxPT3MzeF9ZNE9fUU03aHNkdHNGWHpDNzF0NExWdVhsemRo?oc=5",
+            "published": "Mon, 23 Nov 2026 08:00:00 GMT",
+            "retrieved_at": "2026-12-16T04:58:13.543231+00:00",
             "summary": "Company-specific secondary mention (Tata Consultancy Services Limited); not an official BSE/NSE filing document.",
             "is_primary_regulatory_evidence": false
           }
@@ -651,21 +743,21 @@
         "price_basis": "UNADJUSTED_DAILY_OHLCV (Alpha Vantage TIME_SERIES_DAILY)",
         "ohlcv_verified": true,
         "latest_ohlcv": {
-          "open": 2639.8999,
-          "high": 2645.1001,
-          "low": 2602.55,
-          "close": 2614.6499,
-          "volume": 65788
+          "open": 2635.0,
+          "high": 2671.7,
+          "low": 2597.0,
+          "close": 2631.95,
+          "volume": 154802
         },
-        "as_of": "2026-12-14",
-        "close": 2614.6499,
-        "ma20": 2543.615,
-        "ma50": 2435.34,
-        "return20_pct": 8.492,
-        "volatility_pct": 37.09,
+        "as_of": "2026-12-15",
+        "close": 2631.95,
+        "ma20": 2555.1625,
+        "ma50": 2446.393,
+        "return20_pct": 9.619,
+        "volatility_pct": 36.82,
         "trend": "POSITIVE",
         "source_url": "https://www.alphavantage.co/documentation/",
-        "retrieved_at": "2026-12-15T08:22:16.903231+00:00",
+        "retrieved_at": "2026-12-16T04:58:12.018815+00:00",
         "is_realtime": false
       },
       "quality": "PARTIAL_EVIDENCE",
@@ -678,13 +770,13 @@
         "reason": "Primary official exchange filings and verified company-specific IND-AS financial metrics not both present; companies are never ranked on portal URLs or news headlines alone",
         "market": "IN",
         "currency": "INR",
-        "as_of": "2026-12-14",
+        "as_of": "2026-12-15",
         "evidence_count": 10,
         "evidence_citations": [
           {
             "type": "market_data",
             "title": "Alpha Vantage Daily OHLCV Close (TCS.BSE)",
-            "as_of": "2026-12-14",
+            "as_of": "2026-12-15",
             "url": "https://www.alphavantage.co/documentation/"
           },
           {
@@ -719,27 +811,27 @@
           },
           {
             "type": "secondary_disclosure_mention",
-            "title": "TCS, Tata Steel, Tata Motors shares in top focus on Mon, Nov 30 amid important Tata Sons board meeting - Agenda details - Livemint",
-            "as_of": "Sun, 29 Nov 2026 08:00:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPSnhUVTIzMEY2aWx5MDlMNVhjREc0NHd0UXNGZWJVNFJaVHA4dnRYbW5oTlJsVDUzOENEUm1SU0tXYXo4SGhZTUhjckNiY291bFNDUlExaS1TeENXQ2JkOTRFM1NtTHd6aDJkeWxnc0EwLTdNS0drV2NtMm9jRHFiU0dLOU1yVlA4TE5oWmp0V3hBbUNFMTNyZVFEWUVMMm54enlSblZ4SjEzLXJKbjNQT1dpcWl1TnVmaFNqVThFWDNOeGo3ZVB5bkZvdW9yN3B5ekVScHRuV2lzeXppV2k4MkZJaUNoSXFNcnExYmZlVndYYkN4TzZRUXR6Rlo4dWNmUE5TajV0Si1nV2ZOaU1FYnR30gGXAkFVX3lxTFBCSVV6Z0JWb214cDVtV1JoUTVvTDVFLWtfc3VFZmYwRkdOSkV6RUpoWWFESEpkcGdsNnUycE94UDRHSm53NURIakxHeUF1eEFkNFRTcEtZT19YTHhsWkxZN29kdmFveDZSTTlGVHd1Y2lXemRpbThUTHVURWE3Tm1uc29Hejd2NmRIQk9JTmZpU0tHdmN4ZGFPODZoZXlBTzkyWmZjWE5CU1VlMXp2MkllVFNMVjhKaGFTR2dxQUxaMmNBeHJPd2EweVNDTWlYRWI5cDFOVVdlRGwwZTdJTE84eFpNRnlsaEt4QjFHdE1jeFg4WFEwR05sZlFtUmlvT1JzdHdLT1lhclR6MFBTLTZiaHFDNEVNbw?oc=5"
+            "title": "TCS Asia IP Elite interview; NXP on battle-ready patent portfolio; US midterms and IP subcommittees; Amazon hit with Wilus Wi-Fi suit; Samsung-ZTE UPC withdrawal; plus much more - IAM Patent",
+            "as_of": "Sun, 08 Nov 2026 08:00:00 GMT",
+            "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNNnhJOVlvSWRmN1BtLXZHZlc1UzFZRDR0eFlweVB6SWxncnFnUFV2VTVBeWxnbEhKY1N1aHJfRG1VUVAwN1RDcFVRZWxPNjIxV1ZTbm1Sd3ctUXJ0T3Y4VVpLZnRnVDBUSnd4bnRCQTl3VEZNN0w4b0tNejJWMmpYdzQzcG8tVmVNbHhZUU9rRGxiaFNEaDJQT0NDb0RuTVh3clphYzFaWWpVWU85WWZSeF9EejVXUFNNeHJPTWo1a1JrUl9lWW1yc1BQWUsyR05yZUVvb3ZMMWk0cXJBMERhcGZYVkhmUEJnbkFLa0FhZTYyMmZXeDNfbFpVQ3FadFdUSlVOWUI2VDZuQ0dSTnA3dUQwOTVKWFp2UXJvNnhYeWJzTkQ0?oc=5"
           },
           {
             "type": "headline_discovery",
-            "title": "TCS Share Price - Upstox",
-            "as_of": "Sat, 12 Dec 2026 16:06:10 GMT",
-            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xa3lkaFFielNzaEh0c3oxTzdzMzV1MDk5TzFMYnoweVkwWG02cVBRTHZSUmM2Q1JpYVpsN2l2VmZwMFpwUzI5cm5WOUFHSGE1c2ZsRjRTWWl3MmlNOGdQUmdkSlZLUUxqRUctcGVsdDA?oc=5"
+            "title": "Tata Consultancy Services Limited (TCS.NS) stock price, news, quote and history - Yahoo Finance Singapore",
+            "as_of": "Mon, 14 Dec 2026 16:27:26 GMT",
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yZG1MMUJWTjQzeUxZdV9QMF90azdyZlhNOTctMFZTMTYyRVhVWlZKbDFRenlSZXN2aEpLWTRkVHlROVpBNmpZYWZ5V3EwZ2FQU2loLQ?oc=5"
           },
           {
             "type": "headline_discovery",
-            "title": "Tata Consultancy Services Limited (TCS.NS) stock price, news, quote and history - Yahoo Finance Australia",
-            "as_of": "Mon, 14 Dec 2026 14:45:35 GMT",
-            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWdmdOZjZMMXdyaFpFaVUwSzlid08zSng2ZzZZNnA3eG1LS2xpQnF6anhfbDhiaUFjZ2VMZ3dldnRGSUlONGN2SUtENk9nQ2E5TDhseA?oc=5"
+            "title": "TCS Share Price Falls Again as IT Stocks Face Selling Pressure - Kotak Neo",
+            "as_of": "Thu, 03 Dec 2026 06:18:19 GMT",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONi1OeldvWkxtWmxWRHpQM2QxSnVGMnJGdDZISWdTSkEyY3A4SFNVbkVaWTNTNy1ZVFRCa1d2OGxIeDlZTVhoa0xpdUt2NWZnTDlkMFo4TG5NR1NhSzVpM3h1ZGtmeUx4cEc1VXprUnVES09UVG9mNGx3cVJpWWpmM25URnJWWHNNekpnbmkyRFg4VFZLTVlvZmhhTTc0Zw?oc=5"
           },
           {
             "type": "headline_discovery",
-            "title": "TCS Outlook for the Week - Equitypandit",
-            "as_of": "Fri, 04 Dec 2026 08:00:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9SNFp3SFI0WTNJcElOelBiT2I0Tzd2SDIzZWMzNzZTM21qeHpEWGVfTVkwaU4tTWJsakdKRHVVdGpzb21HS3JWcXlsMWZiYk1qSXUxcVZSX2k2Y1J6M3RFZ3lGYjk?oc=5"
+            "title": "Stock Market Highlights: Sensex Closes Over 800 Points Lower, Nifty Settles Above 25,600; TCS, IndiGo Top Laggards - NDTV Profit",
+            "as_of": "Wed, 02 Dec 2026 08:00:00 GMT",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeUs5QktBNENPSUJoa012OFI2VEt4TEt2ejlQN0ctWUtIb0hmS3pIWlJMbk5xdFhrRHctWUNVNDAyQ05JaDVUMVVxZm10RU52em5LaUg4MllWX0RJbUpDZnl6WU1fRTZObTRsWl9ZZVh5MzlKUzFuenZqTnFnd2MxVFRLQklhUEVpSUczWVVyaHpTVGwwTWpodmVqXzhyOUoy0gGoAUFVX3lxTE1oY1FDWDN6cWtDZ0JCLTJVSW01TjhDX21tM2FXaXE4SDBUZTFPM05UeUh6UEdpQmJHbzAzUlVLSmdIanlWcXQxM19taThhUW1SaFFIUjVVN3E0S0F2bWtKdWFEVmNGN1pKajhrdUViSWFFalltOUVSQmZZS193cmVnMGxpRl9pb0c3cHp3cFZjcDdvUmszY2JNSjY2Z1U1LS1icmwta3Uzag?oc=5"
           }
         ],
         "uncertainty": "Incomplete primary financial evidence: verified official filing documents and company-specific accounting metrics are required before issuing a research ranking."
@@ -756,19 +848,19 @@
       "pillars": {
         "technical": {
           "status": "VERIFIED_HISTORICAL_OHLCV",
-          "as_of": "2026-12-14",
+          "as_of": "2026-12-15",
           "currency": "INR",
-          "close_formatted": "INR \u20b92,614.65",
-          "ma20_formatted": "INR \u20b92,543.61",
-          "ma50_formatted": "INR \u20b92,435.34",
-          "return20_pct": 8.492,
+          "close_formatted": "INR \u20b92,631.95",
+          "ma20_formatted": "INR \u20b92,555.16",
+          "ma50_formatted": "INR \u20b92,446.39",
+          "return20_pct": 9.619,
           "trend": "POSITIVE",
           "latest_ohlcv": {
-            "open": 2639.8999,
-            "high": 2645.1001,
-            "low": 2602.55,
-            "close": 2614.6499,
-            "volume": 65788
+            "open": 2635.0,
+            "high": 2671.7,
+            "low": 2597.0,
+            "close": 2631.95,
+            "volume": 154802
           }
         },
         "fundamental": {
@@ -793,11 +885,11 @@
         "sentiment": {
           "status": "HEADLINE_DISCOVERY_ONLY",
           "headlines_count": 6,
-          "latest_published": "Sat, 12 Dec 2026 16:06:10 GMT",
+          "latest_published": "Mon, 14 Dec 2026 16:27:26 GMT",
           "note": "Company-filtered RSS headlines indicate topic activity only; article claims are unverified and never used alone to rank stocks."
         },
         "risk": {
-          "annualized_volatility_20d_pct": 37.09,
+          "annualized_volatility_20d_pct": 36.82,
           "data_quality_tier": "PARTIAL_EVIDENCE",
           "research_outcome": "PARTIAL",
           "uncertainties": [
@@ -808,19 +900,19 @@
       "five_pillar_summary": {
         "technical": {
           "status": "VERIFIED_HISTORICAL_OHLCV",
-          "as_of": "2026-12-14",
+          "as_of": "2026-12-15",
           "currency": "INR",
-          "close_formatted": "INR \u20b92,614.65",
-          "ma20_formatted": "INR \u20b92,543.61",
-          "ma50_formatted": "INR \u20b92,435.34",
-          "return20_pct": 8.492,
+          "close_formatted": "INR \u20b92,631.95",
+          "ma20_formatted": "INR \u20b92,555.16",
+          "ma50_formatted": "INR \u20b92,446.39",
+          "return20_pct": 9.619,
           "trend": "POSITIVE",
           "latest_ohlcv": {
-            "open": 2639.8999,
-            "high": 2645.1001,
-            "low": 2602.55,
-            "close": 2614.6499,
-            "volume": 65788
+            "open": 2635.0,
+            "high": 2671.7,
+            "low": 2597.0,
+            "close": 2631.95,
+            "volume": 154802
           }
         },
         "fundamental": {
@@ -845,11 +937,11 @@
         "sentiment": {
           "status": "HEADLINE_DISCOVERY_ONLY",
           "headlines_count": 6,
-          "latest_published": "Sat, 12 Dec 2026 16:06:10 GMT",
+          "latest_published": "Mon, 14 Dec 2026 16:27:26 GMT",
           "note": "Company-filtered RSS headlines indicate topic activity only; article claims are unverified and never used alone to rank stocks."
         },
         "risk": {
-          "annualized_volatility_20d_pct": 37.09,
+          "annualized_volatility_20d_pct": 36.82,
           "data_quality_tier": "PARTIAL_EVIDENCE",
           "research_outcome": "PARTIAL",
           "uncertainties": [
@@ -857,7 +949,7 @@
           ]
         }
       },
-      "finished_at": "2026-12-15T08:22:18.756915+00:00"
+      "finished_at": "2026-12-16T04:58:13.544079+00:00"
     },
     {
       "ticker": "HDFCBANK",
@@ -888,21 +980,21 @@
         "provider_symbol": "HDFCBANK.BSE",
         "exchange": "BSE (Alpha Vantage .BSE) / NSE (HDFCBANK)"
       },
-      "started_at": "2026-12-15T08:22:20.529984+00:00",
+      "started_at": "2026-12-16T04:58:15.378146+00:00",
       "agents": {
         "news": {
           "status": "COMPLETE",
-          "at": "2026-12-15T08:22:20.892197+00:00",
+          "at": "2026-12-16T04:58:15.852016+00:00",
           "market": "IN"
         },
         "filings": {
           "status": "COMPLETE",
-          "at": "2026-12-15T08:22:25.266675+00:00",
+          "at": "2026-12-16T04:58:16.729313+00:00",
           "market": "IN"
         },
         "fundamentals": {
           "status": "COMPLETE",
-          "at": "2026-12-15T08:22:25.266728+00:00",
+          "at": "2026-12-16T04:58:16.729349+00:00",
           "market": "IN"
         },
         "market_data": {
@@ -926,34 +1018,25 @@
           "title": "HDFC Bank Stock Price Slips as Senior Executive Rakesh Singh Resigns After 15 Years Amid Leadership Changes - Kotak Neo",
           "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOemZocGxCUkJLNFNJWlNlejNNQTViOTNtSkkxMU9zXzFFaW1zOUZSWG5zRl9sQUFReC1KR2w2d01iTG0zTmVyUmZGaDR1VmxnWEZKRndhS3YxN0NxT3hESWo2Y05wVlhlbG1CTGktb3Fob1F2TmRGTGxVWVI0SktrNXRvaTZPUzEzUlN4c3IzWWxrN1dYbVl2LUdhRkk4X2Q2T1pjUlhtdW02aDNVdGJ6VE9vNDFaUGpqVldkTGptV3JhQXJqRV9QaDBUWFNBVDZzcnY3R0p0WHdMaFhmcVE?oc=5",
           "published": "Wed, 09 Dec 2026 05:12:35 GMT",
-          "retrieved_at": "2026-12-15T08:22:20.891971+00:00",
+          "retrieved_at": "2026-12-16T04:58:15.851906+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         },
         {
           "source": "Google News RSS India (company-filtered headline)",
-          "title": "HDFC Bank Limited (HDFCBANK.NS) stock price, news, quote and history - Yahoo Finance Australia",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80THE4Tnh0UmxseTFGd0VrenBtcFp6VVNNWHE3aEUtd0x0dDluMUstTUI2MUx5Q1hiek9HWGs2QXhRRUZ0bS1xM1FGZVNMY19jZmZyX09LSjZ6SmM?oc=5",
-          "published": "Fri, 11 Dec 2026 20:11:34 GMT",
-          "retrieved_at": "2026-12-15T08:22:20.892024+00:00",
+          "title": "HDFC Bank Limited (HDFCBANK.BO) stock price, news, quote and history - Yahoo Finance Singapore",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GSVR1ekN3QUROc0VST2hNakViUnlEVkluMGpNZXU3MDZ6WFI1UWZsY1FoTkVHSmNxbVZXbnZwR3hmR1VVRzFCZjNhaGI0QnVtWWNsQzNzNkRZVzg?oc=5",
+          "published": "Fri, 11 Dec 2026 06:00:17 GMT",
+          "retrieved_at": "2026-12-16T04:58:15.851938+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         },
         {
           "source": "Google News RSS India (company-filtered headline)",
-          "title": "HDFC Bank flat as stock hovers near \u20b9854 - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNHl2NkpwTXhNNV9qeVN5NDEtRmFCQ1FwUWNRbUdaRm1UNDhYaFFCeUxtc0ZLT2ZHQjI3bldFdFY0N1hMV1VUOW1QcTNKbHJqT09FTmYxR0dTMGJQNTh3WmdpSmVETFFNREM4VTVidGpiUVRldWRaRnJTX2Uyd1ljSi1YWHlicWhFQmN5MHZjNkZ5UFctX3RLZjdONlI?oc=5",
-          "published": "Fri, 11 Dec 2026 06:06:00 GMT",
-          "retrieved_at": "2026-12-15T08:22:20.892061+00:00",
-          "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
-          "is_primary_regulatory_evidence": false
-        },
-        {
-          "source": "Google News RSS India (company-filtered headline)",
-          "title": "HDFC Bank Limited Reports Change in Senior Management Personnel - Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNnBZMmZvUzdfVGN2WUNfSzExTDh0OHlydTdEMVhjeHFHX1lQT3B5Y3E5NGgzdlpsblU1eDVpalNIUDNwVmtRUHh4UGJwQ05kSzNpMnc3aDAwY0VSZm5VeXFvX3R3NjlsSUp0cm1fSi1NbjFycFdYYnFHSFc2OV8tU3F4NTNCOXUzMXJPNW9MU1NLVDFldkVN?oc=5",
-          "published": "Tue, 08 Dec 2026 13:10:00 GMT",
-          "retrieved_at": "2026-12-15T08:22:20.892078+00:00",
+          "title": "HDFC Bank Limited Reports Grant of Equity Stock Options and Restricted Stock Units - Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOFFrYWh2T3lYZW5ObzNzRFFoSEFoMy0wT21iV2F2T3dKc3dtaDhKSk1MSUVwZHFMNGZlMGpFYlFwY0RPS0FwMy1wQ0ljNXRZeUtDY3pSRmZzbUpoX3ZNeURnWVNtVDhRTEM2ZlhjVDFLNkppUW9FM2xWRWtnYzV5MnJWTjFGb3gycTZhMV80UzRjNXJ3MFo4OVdreldUY2RLcllCdnNCbjQyTkFsTmtmcA?oc=5",
+          "published": "Tue, 15 Dec 2026 11:49:00 GMT",
+          "retrieved_at": "2026-12-16T04:58:15.851951+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         },
@@ -962,16 +1045,25 @@
           "title": "HDFC Bank shares flat as stock hovers near \u20b9854 - BusinessLine",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYU9wT2NHelhnS3IxS2pnNnJSUVNRdF9Nd0pFZDBwM0w1cXNlMzYyekV6dFVPSWdCUS0zUTN6US1aZGJ4YVBFSlVwUmc4aU5wclRIRXBPZ2NKODZIQmMwQW1Fa09SRHJFcFhNNnBIeWVQQW9IeHdNQ01DV2dzYTJIS3dNWjVlTWNiZEdVdlFLakNSQkg1RkpaZG5QZ0lTbzE2UE5zNjNLQmpka3pmVlF3RU9kOWd6cjdCV1HSAcABQVVfeXFMT3JPY1RzZHNHOGEyVTAwMDBfcV9yRFJMc0ZsYUhqRXpuRGtyOUhJOVIyWFRsVFJmcE9UektWOXN4U2JfRXRrbDFIUUtLejBlN01HVVJob3gteGdCbWZQZVA1Q1lKcl9PckpBYVh6RlltcWhhMnBaeVZwd1lDN041WXRYNnpTdnlOYjF1a3ZfaUZxc1F5ZElqQnFQNlhhX3FOZzVKMXpxaEtBa3F0WEpBT1F6TC1uMDFkT2FqUUtLb0cz?oc=5",
           "published": "Fri, 11 Dec 2026 05:51:48 GMT",
-          "retrieved_at": "2026-12-15T08:22:20.892100+00:00",
+          "retrieved_at": "2026-12-16T04:58:15.851963+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         },
         {
           "source": "Google News RSS India (company-filtered headline)",
-          "title": "HDFC Bank Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xVWhRc1lydXNhZjJSREw0VlJKSTRIbUxQejRMLXlrbDFla2F6azZJd1l5eUUyM3hYaVlLT1hvNjdlMU5rVWQzUTh3azUzaF9nUlNMSjk5MTBrN3pyVXgwaEpScnR4RU02SDVXVGs3Tm9QQQ?oc=5",
-          "published": "Sat, 12 Dec 2026 08:00:00 GMT",
-          "retrieved_at": "2026-12-15T08:22:20.892116+00:00",
+          "title": "HDFC Bank flat as stock hovers near \u20b9854 - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNHl2NkpwTXhNNV9qeVN5NDEtRmFCQ1FwUWNRbUdaRm1UNDhYaFFCeUxtc0ZLT2ZHQjI3bldFdFY0N1hMV1VUOW1QcTNKbHJqT09FTmYxR0dTMGJQNTh3WmdpSmVETFFNREM4VTVidGpiUVRldWRaRnJTX2Uyd1ljSi1YWHlicWhFQmN5MHZjNkZ5UFctX3RLZjdONlI?oc=5",
+          "published": "Fri, 11 Dec 2026 06:06:00 GMT",
+          "retrieved_at": "2026-12-16T04:58:15.851972+00:00",
+          "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
+          "is_primary_regulatory_evidence": false
+        },
+        {
+          "source": "Google News RSS India (company-filtered headline)",
+          "title": "Stock Picks Today: Coforge, HDFC Bank, JSW Infra, Shoppers Stop, And More On Brokerages' Radar - NDTV Profit",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPUHdZcWVGcXVIRDMyakxTc2dlaFM3Rzk2ajhqRDhGUG5Yam1idzk2cUhuWnJmTDhrVkpDRkNmU3NRSlR3NHdRNzdwZHYtQXFYbVBFbUFVVFF6Q2JrTFYtaEVqRUVUZVBaNWVYNkpKWldnQXRIZHVfRk1XZkdrbDVtRTlXZEt2QlZpTTAtNm9fazAzQmFkc2czM0VwZXhxdFlISk9mcERlblc2aGJRSDJJZmVUXy1kR1VRLXNBVnp4Y2xZSzZJWnlydFlVQWEzUDM1bDAyNGVXUTRkLVNRcjg1VjRFZDhrSHdwUFBvN3lEdFpFRGdkbmJfVnd2WnZNMjhFeUHSAYoCQVVfeXFMTllwR2w1dWlkaVkyRHc5enVTaDZsZ2VuQmFJVlFIUUNNenVadTdEajJUcGIteGRZR3QtZkZBRzU5S29RU1RveU45ckVOVWxHWmxDM05lTUZlSFBpNmlfVTNhajJDY252VDA1N0VxdTBFUGc4TWlJczd4MXJiaEFqYjVoYjFsNG5wMG1ZZmVBdHNlRVhVR0hWMlBEUHJTQVViajVDMExHbnh6QmlUaDJFMXJHVHBEZS1RSGhvZmNvdUkxa21fdVBwMHpWWWN5Qmd1RnpBalFZbHYzd0pXTjY0MW9wd2xMRHJTMk1kTU1OV0JsZXMydTRzNnBtNGF4NGhialB6ZnpzOThyV3c?oc=5",
+          "published": "Thu, 10 Dec 2026 01:15:19 GMT",
+          "retrieved_at": "2026-12-16T04:58:15.851983+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         }
@@ -993,10 +1085,19 @@
         "filings": [
           {
             "source": "Official BSE Corporate Filing (Corporate Announcement / Filing (SEBI LODR Reg 30))",
+            "title": "HDFC Bank Ltd \u2014 Announcement under Regulation 30 (LODR)-Change in Directorate",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/cd719304-3f1f-455b-9976-63202256a92b.pdf",
+            "published": "2026-12-15T17:43:35.223",
+            "retrieved_at": "2026-12-16T04:58:16.233602+00:00",
+            "summary": "Verified company-specific official BSE PDF filing | NSE: HDFCBANK | BSE Scrip: 500180 | ISIN: INE040A01034",
+            "is_primary_regulatory_evidence": true
+          },
+          {
+            "source": "Official BSE Corporate Filing (Corporate Announcement / Filing (SEBI LODR Reg 30))",
             "title": "HDFC Bank Ltd \u2014 Announcement under Regulation 30 (LODR)-Change in Management",
             "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/84272419-aaf1-4ace-9e10-73bcf80d806d.pdf",
             "published": "2026-12-14T20:02:53.463",
-            "retrieved_at": "2026-12-15T08:22:24.899880+00:00",
+            "retrieved_at": "2026-12-16T04:58:16.233658+00:00",
             "summary": "Verified company-specific official BSE PDF filing | NSE: HDFCBANK | BSE Scrip: 500180 | ISIN: INE040A01034",
             "is_primary_regulatory_evidence": true
           },
@@ -1005,7 +1106,7 @@
             "title": "HDFC Bank Ltd \u2014 Grant Of Stock Options And Restricted Stock Units Under ESOP/RSU Scheme",
             "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/15d45ee8-6e62-4da2-a3c8-b04f6634b670.pdf",
             "published": "2026-12-14T19:47:19.2",
-            "retrieved_at": "2026-12-15T08:22:24.899949+00:00",
+            "retrieved_at": "2026-12-16T04:58:16.233683+00:00",
             "summary": "Verified company-specific official BSE PDF filing | NSE: HDFCBANK | BSE Scrip: 500180 | ISIN: INE040A01034",
             "is_primary_regulatory_evidence": true
           },
@@ -1014,7 +1115,7 @@
             "title": "HDFC Bank Ltd \u2014 Announcement under Regulation 30 (LODR)-Newspaper Publication",
             "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/118f949f-6550-42df-9214-a44214df2ba3.pdf",
             "published": "2026-12-10T12:05:27.333",
-            "retrieved_at": "2026-12-15T08:22:24.899984+00:00",
+            "retrieved_at": "2026-12-16T04:58:16.233703+00:00",
             "summary": "Verified company-specific official BSE PDF filing | NSE: HDFCBANK | BSE Scrip: 500180 | ISIN: INE040A01034",
             "is_primary_regulatory_evidence": true
           },
@@ -1023,7 +1124,7 @@
             "title": "HDFC Bank Ltd \u2014 Shareholder Meeting / Postal Ballot-Notice of Postal Ballot",
             "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7b2b0061-b678-45bc-a01f-95223854b3cb.pdf",
             "published": "2026-12-09T16:00:16.13",
-            "retrieved_at": "2026-12-15T08:22:24.900015+00:00",
+            "retrieved_at": "2026-12-16T04:58:16.233721+00:00",
             "summary": "Verified company-specific official BSE PDF filing | NSE: HDFCBANK | BSE Scrip: 500180 | ISIN: INE040A01034",
             "is_primary_regulatory_evidence": true
           },
@@ -1032,16 +1133,7 @@
             "title": "HDFC Bank Ltd \u2014 Announcement under Regulation 30 (LODR)-Change in Management",
             "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/23ca8487-b83b-415e-8d65-2d89771b9ba7.pdf",
             "published": "2026-12-07T23:23:06.12",
-            "retrieved_at": "2026-12-15T08:22:24.900090+00:00",
-            "summary": "Verified company-specific official BSE PDF filing | NSE: HDFCBANK | BSE Scrip: 500180 | ISIN: INE040A01034",
-            "is_primary_regulatory_evidence": true
-          },
-          {
-            "source": "Official BSE Corporate Filing (Corporate Announcement / Filing (SEBI LODR Reg 30))",
-            "title": "HDFC Bank Ltd \u2014 Announcement under Regulation 30 (LODR)-Change in Management",
-            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8e7b8326-b1a4-4195-bc42-788b891b4f00.pdf",
-            "published": "2026-11-30T20:31:49.78",
-            "retrieved_at": "2026-12-15T08:22:24.900122+00:00",
+            "retrieved_at": "2026-12-16T04:58:16.233739+00:00",
             "summary": "Verified company-specific official BSE PDF filing | NSE: HDFCBANK | BSE Scrip: 500180 | ISIN: INE040A01034",
             "is_primary_regulatory_evidence": true
           }
@@ -1052,7 +1144,25 @@
             "title": "HDFC Bank Stock Price Slips as Senior Executive Rakesh Singh Resigns After 15 Years Amid Leadership Changes - Kotak Neo",
             "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOemZocGxCUkJLNFNJWlNlejNNQTViOTNtSkkxMU9zXzFFaW1zOUZSWG5zRl9sQUFReC1KR2w2d01iTG0zTmVyUmZGaDR1VmxnWEZKRndhS3YxN0NxT3hESWo2Y05wVlhlbG1CTGktb3Fob1F2TmRGTGxVWVI0SktrNXRvaTZPUzEzUlN4c3IzWWxrN1dYbVl2LUdhRkk4X2Q2T1pjUlhtdW02aDNVdGJ6VE9vNDFaUGpqVldkTGptV3JhQXJqRV9QaDBUWFNBVDZzcnY3R0p0WHdMaFhmcVE?oc=5",
             "published": "Wed, 09 Dec 2026 05:12:35 GMT",
-            "retrieved_at": "2026-12-15T08:22:25.262346+00:00",
+            "retrieved_at": "2026-12-16T04:58:16.726480+00:00",
+            "summary": "Company-specific secondary mention (HDFC Bank Limited); not an official BSE/NSE filing document.",
+            "is_primary_regulatory_evidence": false
+          },
+          {
+            "source": "Secondary Disclosure Mention (Corporate Announcement / Filing (SEBI LODR Reg 30) \u2014 unverified news source)",
+            "title": "HDFC bank\u2019s private and international banking chief Rakesh Singh resigns - TradingView",
+            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdXlvdnhaT0xsMDlMSkoyRlFVdVg2d1hVbnptWTZWcjgta3JQLVJ4d3VwTVdqajJFcWhzaFBIaHRvdVd2MnJlVjlYcDl2RmQwVURzTi1QNWc3QjRZT3JWeFlVelNjUDNRN04wSlZPYV9xLXNsdnk0X0VxUGtQcFkyWmx4YlVhc1Fubmd0eGZ1bWhLeHZjOHU2N3BMTGRWbXdmNzYybzFISV9kZUo2OXVmWkowa05NdW1TN2d0cVNOOFdOMGVfRzkyTg?oc=5",
+            "published": "Tue, 08 Dec 2026 08:12:18 GMT",
+            "retrieved_at": "2026-12-16T04:58:16.727617+00:00",
+            "summary": "Company-specific secondary mention (HDFC Bank Limited); not an official BSE/NSE filing document.",
+            "is_primary_regulatory_evidence": false
+          },
+          {
+            "source": "Secondary Disclosure Mention (Corporate Announcement / Filing (SEBI LODR Reg 30) \u2014 unverified news source)",
+            "title": "HDFC Bank senior executive Rakesh Singh resigns after a 15-year stint - The Morning Context",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNN3AwZlloaUFPMW1FVVVOTFBKdHkxY3ZaeHJDM0VhdGJsUUwxNHhKTW1VYkhMSjY1bHd2SzViSjZ6R2ZuSWwweG5YaDhWeVFzWXZJOFJGc0Nha2xaT3lTNU9ueThRN2pYLXFaeXk2TzdwUEwxdk5IbHJkUHh0SURySVBHWUpRU0tlZFhfQVdjak4zZTloRFB2TDBTc0xYSERvQVE0YWhiaTJHTkZ4?oc=5",
+            "published": "Tue, 08 Dec 2026 11:20:15 GMT",
+            "retrieved_at": "2026-12-16T04:58:16.727643+00:00",
             "summary": "Company-specific secondary mention (HDFC Bank Limited); not an official BSE/NSE filing document.",
             "is_primary_regulatory_evidence": false
           },
@@ -1061,16 +1171,7 @@
             "title": "HDFC Bank Q2 net profit rises 4.7% to \u20b919,510 crore as NII grows - Business Standard",
             "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMWhQRUJwV3c3QWNDWk9rVGdVb2M1RWZkdWJNaDhfek05aFpuR19GbVBzMExmcEZBdEszWUU2RWF5TGx3WElWUnN5Ty1LbFVKNmhIWHlRVFN5Z25lVndPT1FoOWZHUGVJMGhxd2JNeEh4ZjZNbHRRWVRXdXpaSmNtWWFmdkI5WlhoYkxhTkw5bUYtTWpCUFoxbzBYYnpBWXhRTXVmSXpEMzBOYTlZbHBZRHU0TkRqT0FaYzdxaDVwMER6ZDB5SXFucm85YjJBZHNXcGpSdUZLYWpFN0ZqX3ZsZ3g3ZDPSAeoBQVVfeXFMTUlSVFphdmpSeWhfMkhOUnZybUVMSWxjcmRNd0d5ZTZsZUxhXzAySEtuVzg0eHgtcUo1ZzZLNlVvOXNiYTh0ejJOVVFEd0V5YVhXRFIyMXJKM01hcXlpcGN4NExsVmVTaXcwenVLR2YyUG51cTVfQ3hXRnkwSnJFM19pOEl3QkVBRXpOeVdFNVFiR2FiZ1k1VnU3RDFJbXJYaXotMXphMUpsVG9HLTRhU25TanlUcnA3M1JJejJqcjRlUURFNTkxSzUzQUsyTVI4YzRqUjJTVEh4SHpzNUdzV010enNiNWhmcU5n?oc=5",
             "published": "Sat, 17 Oct 2026 07:00:00 GMT",
-            "retrieved_at": "2026-12-15T08:22:25.262426+00:00",
-            "summary": "Company-specific secondary mention (HDFC Bank Limited); not an official BSE/NSE filing document.",
-            "is_primary_regulatory_evidence": false
-          },
-          {
-            "source": "Secondary Disclosure Mention (Corporate Announcement / Filing (SEBI LODR Reg 30) \u2014 unverified news source)",
-            "title": "Who is Rakesh Singh? Meet top executive who has quit HDFC Bank in first major senior management exit under Anup Bagchi - Livemint",
-            "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNVnlmc0JYazN4YzRFelpSc1dPbU9YalVwU21hV293eWphMWs0U0JUcDk1OExOVFJHbHdjNVB6N3Q0cjJYYUQ5Sl82dzQyUDEyYmZiWDZKNUFDWHpmWm5oYlFBbEFJLWdPQjZ3TC1zWXBTNXVXSXQ4SXFreTB1TDNIRnNhcjJaNXpva19neFBFVC1WNDlDcGhVVUE5aW9DWHhrcFY0cEczQ215eDVQamVqTE1GeFc4Mkx5amI4Nm9CeV9maGhSSF9RVkxDd3RNeU5rZHhMTmxZcDRDVEUyNkRXOHVwdjJLbVdBX3ZLMl9WNFE1S3JHUDg5RG9WSFhpYmJscENCZjZocG5lUTDSAZACQVVfeXFMUEFiR1c5UVViREl3VTFTN0VmWXh2Y0hDOFFDRVZGNThfa04wVkRPSlFxSG0xZDBIU1JGbzFFak5aRVRFbHhlVTlhOWJLcXhwMVlxWEw3NTMwU09jZ0NKc1hsYzBybTJCQlVwUmw3VGNSVGFwUndQQmxXdzJQUGJJSDR0dE1TTWUwQ1JCX2o5RVUzUnVibWx3d3NjdGs5cWw2WXNQbnBWU2xFVEE0UjM4WW9abUdpdVFIejVuOFA1cDB6SlRfV0Y3Q1FFTVdDZ0ljeTMzYXZTV0FmbUNVR0Z4SENIVmpxenZkcUVNeWFPNng2YWhvQzdzZHV1ekJUR3VCclRtazR4c0k3SHZnMGJ6ZEs?oc=5",
-            "published": "Tue, 08 Dec 2026 16:38:37 GMT",
-            "retrieved_at": "2026-12-15T08:22:25.262470+00:00",
+            "retrieved_at": "2026-12-16T04:58:16.727665+00:00",
             "summary": "Company-specific secondary mention (HDFC Bank Limited); not an official BSE/NSE filing document.",
             "is_primary_regulatory_evidence": false
           },
@@ -1079,7 +1180,7 @@
             "title": "HDFC Bank Q2 results: Net profit rises 4.7% to Rs 19,510 crore, broadly meets estimates; asset quality... - Moneycontrol.com",
             "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZjQ0dnpBQ2JjWEVTMnc1MWxyTFcyY0NJTW4tVFhub3AzVERNX2xFbWp2M25GWFlpSnVFXzZRUUgwc2NOTW9XY2xXazF0ZEVXWm12Q0ZOaTdvdWtIbzdST0dpTDVOWTlsbThHcVkySk1SQTZSUk43R3J3MFg2ZXFIQ2VKY2tOY0FSemdQY1UtS2hZMFl3UkpWTDlFZTFPUWp1R0VWWWZEVmtsWERIVTNCRDQ1dkx1SUlZLVFEZF95MEZTZkxNbHJna3hqZ0p6UGdaMXNfYm1ycFdid3VoWm8tajhITmZoNVd60gHuAUFVX3lxTFBjcmtVZnM2MjdpV3hCMkxGalNIeHUtX0Z6NnlqSHlNLXE5azd1c2F5aW5vUXRWczJtTHZ6SVhkUFAtd3hwd292RG5HTk9keUo3NUFuZDhLbG1DUnB6Mm1iM25XQmxnMmtaX3Y1bVZ3RDgzRWNOUU1QeF93MGs3VUlzQktUaUM1NTJHZGRzZk1ZYk9FdWtjZFpFS1JWMTNvT19rR0ZnLTNucDZjT0NfYTJ6OEUtdXlFOE1qQm5aamlBZXhCaVBlYzZabUItV1pBVnpvSEgzRllGc2dkU08xLXVpRnRlWnpUajlWXzRjUmc?oc=5",
             "published": "Sat, 17 Oct 2026 07:00:00 GMT",
-            "retrieved_at": "2026-12-15T08:22:25.262502+00:00",
+            "retrieved_at": "2026-12-16T04:58:16.727683+00:00",
             "summary": "Company-specific secondary mention (HDFC Bank Limited); not an official BSE/NSE filing document.",
             "is_primary_regulatory_evidence": false
           },
@@ -1088,16 +1189,7 @@
             "title": "HDFC Bank Q2 FY27 Results: The \u20b91,610-Crore Treasury Drop Behind 4.7% Profit Growth - NiftyTrader",
             "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMHFjbmZ4TWhKak5fX2FWaDd6RTdxdWtFcm4tZ1NJQjBOaXhQcHhJd0hOU0J0LTZnZjFRV0JSeXRJN18waTdfMUlOVy1ubzJUc08wbFNkdFlxU19EZU5McTk3MUNnNmNLUVdkbkhhdzZXcVpHcXdrd0N3Umg3THFrSg?oc=5",
             "published": "Sat, 17 Oct 2026 07:00:00 GMT",
-            "retrieved_at": "2026-12-15T08:22:25.262532+00:00",
-            "summary": "Company-specific secondary mention (HDFC Bank Limited); not an official BSE/NSE filing document.",
-            "is_primary_regulatory_evidence": false
-          },
-          {
-            "source": "Secondary Disclosure Mention (Corporate Announcement / Filing (SEBI LODR Reg 30) \u2014 unverified news source)",
-            "title": "Anup Bagchi takes charge as HDFC Bank MD & CEO amid growth, governance challenges - Fortune India",
-            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNekJ5cjA2aVdBbGVzT1lRdmhSWktXb0xrM2lrSzJWdTNkM3lfN3R3dU4tMWRnVzZqOTBIcGRjYzZaRlJvSnM3NDdGc01nZHluZ3JERjQ5bGszR2ZNUGZUSGRLTDU5YVA5M2tDUFpRbXVCbEthalpoVHdVRVVJU1dmUVExMmVZTWRlNkJnWlQxSlVVVGZGUWRGWUJRYlZrRGhRdTBhTzgxeEkyQjM0U2pOOHhqY19LaWNIQXkzemdWc1QyVHVuWnl30gHUAUFVX3lxTFBMeEx0YXR3RVM3aXVidl9mYzZPV3lBTXJha1VxRU9wRl8xeVc0OVdBWUw2dm9kcmJDQUhWOFp2SnZxdk9lSm9sRGRGUGtpTXZWTllHb0lqYVJKOEFYd05ZNEUxRklTQ3RhRWhxZHNKdGZnTGZMMFdlODg3dXpsYm5YSWM3c2JyZnV2ekdOdV9xV0ZCNUcwakhEbFRuNV81aVY4a2kyRlVXcnhrVG9UV2tQZFpvQ0FTd29uR3ZyekFtVlExNXU4cUVQNko2WTJ1c2JCd2lJ?oc=5",
-            "published": "Tue, 27 Oct 2026 07:00:00 GMT",
-            "retrieved_at": "2026-12-15T08:22:25.265162+00:00",
+            "retrieved_at": "2026-12-16T04:58:16.727700+00:00",
             "summary": "Company-specific secondary mention (HDFC Bank Limited); not an official BSE/NSE filing document.",
             "is_primary_regulatory_evidence": false
           }
@@ -1132,21 +1224,21 @@
         "price_basis": "UNADJUSTED_DAILY_OHLCV (Alpha Vantage TIME_SERIES_DAILY)",
         "ohlcv_verified": true,
         "latest_ohlcv": {
-          "open": 871.0,
-          "high": 880.15,
-          "low": 865.3,
-          "close": 875.15,
-          "volume": 592404
+          "open": 879.2,
+          "high": 886.0,
+          "low": 874.15,
+          "close": 875.0,
+          "volume": 1027594
         },
-        "as_of": "2026-12-14",
-        "close": 875.15,
-        "ma20": 850.73,
-        "ma50": 775.688,
-        "return20_pct": 8.978,
-        "volatility_pct": 26.35,
+        "as_of": "2026-12-15",
+        "close": 875.0,
+        "ma20": 853.68,
+        "ma50": 778.801,
+        "return20_pct": 7.23,
+        "volatility_pct": 26.29,
         "trend": "POSITIVE",
         "source_url": "https://www.alphavantage.co/documentation/",
-        "retrieved_at": "2026-12-15T08:22:20.529246+00:00",
+        "retrieved_at": "2026-12-16T04:58:15.377482+00:00",
         "is_realtime": false
       },
       "quality": "PARTIAL_EVIDENCE",
@@ -1159,14 +1251,20 @@
         "reason": "Primary official exchange filings and verified company-specific IND-AS financial metrics not both present; companies are never ranked on portal URLs or news headlines alone",
         "market": "IN",
         "currency": "INR",
-        "as_of": "2026-12-14",
+        "as_of": "2026-12-15",
         "evidence_count": 10,
         "evidence_citations": [
           {
             "type": "market_data",
             "title": "Alpha Vantage Daily OHLCV Close (HDFCBANK.BSE)",
-            "as_of": "2026-12-14",
+            "as_of": "2026-12-15",
             "url": "https://www.alphavantage.co/documentation/"
+          },
+          {
+            "type": "regulatory_filing",
+            "title": "HDFC Bank Ltd \u2014 Announcement under Regulation 30 (LODR)-Change in Directorate",
+            "as_of": "2026-12-15T17:43:35.223",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/cd719304-3f1f-455b-9976-63202256a92b.pdf"
           },
           {
             "type": "regulatory_filing",
@@ -1187,12 +1285,6 @@
             "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/118f949f-6550-42df-9214-a44214df2ba3.pdf"
           },
           {
-            "type": "regulatory_filing",
-            "title": "HDFC Bank Ltd \u2014 Shareholder Meeting / Postal Ballot-Notice of Postal Ballot",
-            "as_of": "2026-12-09T16:00:16.13",
-            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7b2b0061-b678-45bc-a01f-95223854b3cb.pdf"
-          },
-          {
             "type": "secondary_disclosure_mention",
             "title": "HDFC Bank Stock Price Slips as Senior Executive Rakesh Singh Resigns After 15 Years Amid Leadership Changes - Kotak Neo",
             "as_of": "Wed, 09 Dec 2026 05:12:35 GMT",
@@ -1200,9 +1292,9 @@
           },
           {
             "type": "secondary_disclosure_mention",
-            "title": "HDFC Bank Q2 net profit rises 4.7% to \u20b919,510 crore as NII grows - Business Standard",
-            "as_of": "Sat, 17 Oct 2026 07:00:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMWhQRUJwV3c3QWNDWk9rVGdVb2M1RWZkdWJNaDhfek05aFpuR19GbVBzMExmcEZBdEszWUU2RWF5TGx3WElWUnN5Ty1LbFVKNmhIWHlRVFN5Z25lVndPT1FoOWZHUGVJMGhxd2JNeEh4ZjZNbHRRWVRXdXpaSmNtWWFmdkI5WlhoYkxhTkw5bUYtTWpCUFoxbzBYYnpBWXhRTXVmSXpEMzBOYTlZbHBZRHU0TkRqT0FaYzdxaDVwMER6ZDB5SXFucm85YjJBZHNXcGpSdUZLYWpFN0ZqX3ZsZ3g3ZDPSAeoBQVVfeXFMTUlSVFphdmpSeWhfMkhOUnZybUVMSWxjcmRNd0d5ZTZsZUxhXzAySEtuVzg0eHgtcUo1ZzZLNlVvOXNiYTh0ejJOVVFEd0V5YVhXRFIyMXJKM01hcXlpcGN4NExsVmVTaXcwenVLR2YyUG51cTVfQ3hXRnkwSnJFM19pOEl3QkVBRXpOeVdFNVFiR2FiZ1k1VnU3RDFJbXJYaXotMXphMUpsVG9HLTRhU25TanlUcnA3M1JJejJqcjRlUURFNTkxSzUzQUsyTVI4YzRqUjJTVEh4SHpzNUdzV010enNiNWhmcU5n?oc=5"
+            "title": "HDFC bank\u2019s private and international banking chief Rakesh Singh resigns - TradingView",
+            "as_of": "Tue, 08 Dec 2026 08:12:18 GMT",
+            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdXlvdnhaT0xsMDlMSkoyRlFVdVg2d1hVbnptWTZWcjgta3JQLVJ4d3VwTVdqajJFcWhzaFBIaHRvdVd2MnJlVjlYcDl2RmQwVURzTi1QNWc3QjRZT3JWeFlVelNjUDNRN04wSlZPYV9xLXNsdnk0X0VxUGtQcFkyWmx4YlVhc1Fubmd0eGZ1bWhLeHZjOHU2N3BMTGRWbXdmNzYybzFISV9kZUo2OXVmWkowa05NdW1TN2d0cVNOOFdOMGVfRzkyTg?oc=5"
           },
           {
             "type": "headline_discovery",
@@ -1212,15 +1304,15 @@
           },
           {
             "type": "headline_discovery",
-            "title": "HDFC Bank Limited (HDFCBANK.NS) stock price, news, quote and history - Yahoo Finance Australia",
-            "as_of": "Fri, 11 Dec 2026 20:11:34 GMT",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80THE4Tnh0UmxseTFGd0VrenBtcFp6VVNNWHE3aEUtd0x0dDluMUstTUI2MUx5Q1hiek9HWGs2QXhRRUZ0bS1xM1FGZVNMY19jZmZyX09LSjZ6SmM?oc=5"
+            "title": "HDFC Bank Limited (HDFCBANK.BO) stock price, news, quote and history - Yahoo Finance Singapore",
+            "as_of": "Fri, 11 Dec 2026 06:00:17 GMT",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GSVR1ekN3QUROc0VST2hNakViUnlEVkluMGpNZXU3MDZ6WFI1UWZsY1FoTkVHSmNxbVZXbnZwR3hmR1VVRzFCZjNhaGI0QnVtWWNsQzNzNkRZVzg?oc=5"
           },
           {
             "type": "headline_discovery",
-            "title": "HDFC Bank flat as stock hovers near \u20b9854 - TradingView",
-            "as_of": "Fri, 11 Dec 2026 06:06:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNHl2NkpwTXhNNV9qeVN5NDEtRmFCQ1FwUWNRbUdaRm1UNDhYaFFCeUxtc0ZLT2ZHQjI3bldFdFY0N1hMV1VUOW1QcTNKbHJqT09FTmYxR0dTMGJQNTh3WmdpSmVETFFNREM4VTVidGpiUVRldWRaRnJTX2Uyd1ljSi1YWHlicWhFQmN5MHZjNkZ5UFctX3RLZjdONlI?oc=5"
+            "title": "HDFC Bank Limited Reports Grant of Equity Stock Options and Restricted Stock Units - Nasdaq",
+            "as_of": "Tue, 15 Dec 2026 11:49:00 GMT",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOFFrYWh2T3lYZW5ObzNzRFFoSEFoMy0wT21iV2F2T3dKc3dtaDhKSk1MSUVwZHFMNGZlMGpFYlFwY0RPS0FwMy1wQ0ljNXRZeUtDY3pSRmZzbUpoX3ZNeURnWVNtVDhRTEM2ZlhjVDFLNkppUW9FM2xWRWtnYzV5MnJWTjFGb3gycTZhMV80UzRjNXJ3MFo4OVdreldUY2RLcllCdnNCbjQyTkFsTmtmcA?oc=5"
           }
         ],
         "uncertainty": "Incomplete primary financial evidence: verified official filing documents and company-specific accounting metrics are required before issuing a research ranking."
@@ -1237,19 +1329,19 @@
       "pillars": {
         "technical": {
           "status": "VERIFIED_HISTORICAL_OHLCV",
-          "as_of": "2026-12-14",
+          "as_of": "2026-12-15",
           "currency": "INR",
-          "close_formatted": "INR \u20b9875.15",
-          "ma20_formatted": "INR \u20b9850.73",
-          "ma50_formatted": "INR \u20b9775.69",
-          "return20_pct": 8.978,
+          "close_formatted": "INR \u20b9875.00",
+          "ma20_formatted": "INR \u20b9853.68",
+          "ma50_formatted": "INR \u20b9778.80",
+          "return20_pct": 7.23,
           "trend": "POSITIVE",
           "latest_ohlcv": {
-            "open": 871.0,
-            "high": 880.15,
-            "low": 865.3,
-            "close": 875.15,
-            "volume": 592404
+            "open": 879.2,
+            "high": 886.0,
+            "low": 874.15,
+            "close": 875.0,
+            "volume": 1027594
           }
         },
         "fundamental": {
@@ -1278,7 +1370,7 @@
           "note": "Company-filtered RSS headlines indicate topic activity only; article claims are unverified and never used alone to rank stocks."
         },
         "risk": {
-          "annualized_volatility_20d_pct": 26.35,
+          "annualized_volatility_20d_pct": 26.29,
           "data_quality_tier": "PARTIAL_EVIDENCE",
           "research_outcome": "PARTIAL",
           "uncertainties": [
@@ -1289,19 +1381,19 @@
       "five_pillar_summary": {
         "technical": {
           "status": "VERIFIED_HISTORICAL_OHLCV",
-          "as_of": "2026-12-14",
+          "as_of": "2026-12-15",
           "currency": "INR",
-          "close_formatted": "INR \u20b9875.15",
-          "ma20_formatted": "INR \u20b9850.73",
-          "ma50_formatted": "INR \u20b9775.69",
-          "return20_pct": 8.978,
+          "close_formatted": "INR \u20b9875.00",
+          "ma20_formatted": "INR \u20b9853.68",
+          "ma50_formatted": "INR \u20b9778.80",
+          "return20_pct": 7.23,
           "trend": "POSITIVE",
           "latest_ohlcv": {
-            "open": 871.0,
-            "high": 880.15,
-            "low": 865.3,
-            "close": 875.15,
-            "volume": 592404
+            "open": 879.2,
+            "high": 886.0,
+            "low": 874.15,
+            "close": 875.0,
+            "volume": 1027594
           }
         },
         "fundamental": {
@@ -1330,7 +1422,7 @@
           "note": "Company-filtered RSS headlines indicate topic activity only; article claims are unverified and never used alone to rank stocks."
         },
         "risk": {
-          "annualized_volatility_20d_pct": 26.35,
+          "annualized_volatility_20d_pct": 26.29,
           "data_quality_tier": "PARTIAL_EVIDENCE",
           "research_outcome": "PARTIAL",
           "uncertainties": [
@@ -1338,7 +1430,7 @@
           ]
         }
       },
-      "finished_at": "2026-12-15T08:22:25.266817+00:00"
+      "finished_at": "2026-12-16T04:58:16.729415+00:00"
     },
     {
       "ticker": "INFY",
@@ -1369,21 +1461,21 @@
         "provider_symbol": "INFY.BSE",
         "exchange": "BSE (Alpha Vantage .BSE) / NSE (INFY)"
       },
-      "started_at": "2026-12-15T08:22:27.141866+00:00",
+      "started_at": "2026-12-16T04:58:18.744118+00:00",
       "agents": {
         "news": {
           "status": "COMPLETE",
-          "at": "2026-12-15T08:22:27.511238+00:00",
+          "at": "2026-12-16T04:58:19.285568+00:00",
           "market": "IN"
         },
         "filings": {
           "status": "COMPLETE",
-          "at": "2026-12-15T08:22:28.346385+00:00",
+          "at": "2026-12-16T04:58:20.159460+00:00",
           "market": "IN"
         },
         "fundamentals": {
           "status": "COMPLETE",
-          "at": "2026-12-15T08:22:28.346440+00:00",
+          "at": "2026-12-16T04:58:20.159492+00:00",
           "market": "IN"
         },
         "market_data": {
@@ -1406,8 +1498,8 @@
           "source": "Google News RSS India (company-filtered headline)",
           "title": "Infosys Limited (INFY.NS) stock price, news, quote and history - Yahoo Finance UK",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GOEV1amlGdG5lR3Y1YVgydHJWMTlvWGZqSWlWMlIxLV9JbE5XNV85VXo4bHUxaHZwc2FGUVpvNjV5TGNXQjZ5aTdmSlJkNHhMZVNCZDZn?oc=5",
-          "published": "Mon, 14 Dec 2026 02:28:20 GMT",
-          "retrieved_at": "2026-12-15T08:22:27.511040+00:00",
+          "published": "Mon, 14 Dec 2026 20:37:03 GMT",
+          "retrieved_at": "2026-12-16T04:58:19.285463+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         },
@@ -1416,16 +1508,25 @@
           "title": "Infosys Share Price Gains Nearly 7% in Three Sessions as IT Stocks Rally Ahead of US Fed Decision - Kotak Neo",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPR0FtRXBRSmlxSFctbm5VTV9KaUp2YWo0TExWTk83TWlQXzJrWThwbzlEMW1tSnhaODhUX0FnU0JHWUlLMzFKOU4zTkNZLU9tLS1fbEdNWXVKUjF0MUJ2cEhCazBIbng3cWRyY0gwY1RKOHdrRUNnTGx0QTlUVjhOM1ZpWUt0b25pVWg5eERVb2wxcEVVbndkM3Z4SEswQkdtbVNmS2plbGV6dkxYYXRUUEdjZU9tSHM?oc=5",
           "published": "Tue, 08 Dec 2026 11:07:15 GMT",
-          "retrieved_at": "2026-12-15T08:22:27.511102+00:00",
+          "retrieved_at": "2026-12-16T04:58:19.285491+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         },
         {
           "source": "Google News RSS India (company-filtered headline)",
-          "title": "Infosys Limited (INFY) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zVTBfd1BXNDZZLWNrVTQySDYwME0wN2dYRENjeU9TZDBWZGg1SGpRZnUyWHJqcHFiRlpLd21tMXk0RFN0eG95dEFGeU9WMDA1V0E?oc=5",
-          "published": "Mon, 14 Dec 2026 09:02:56 GMT",
-          "retrieved_at": "2026-12-15T08:22:27.511120+00:00",
+          "title": "Infosys Q3 Results: Date, Time, Dividend News, Earnings Call Schedule And More - NDTV Profit",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVzg4b2VVYTVhT19VS0JJNjRtV0x4WFF6RXJuNTUtVjlRSS1xcVp5Y3hLN0thVV94NmFGanpjQ0w1X014cHo1d29OTkZWSTFuZ0xiR0t6Q0ZTcWo2ZklXTnc3N3htLWh0dE9jaUVzYnVqTVdJMkloNWRCcjc5V3lEVXppZjZEX3BNUnJiZmptaWFKS1JXUE0zbXMzQTlBd1JyZ1d6cXdwQmZaT0FfU1hKU0xtemZ0a1dndkHSAcIBQVVfeXFMTnRhY0ktZmhYaVRLRVhyMmRmUmFJNEtIaUYyQXdobHBEelVhZk1JRDdWWEJNTEZKc0ZOM0lHTnhxX2NnSnFNc3pBd2hOZk9KWVpkai0tb211TUU1NzBDM25Dek9jb1drWUlPN1VKajdpVHFOMzhvT2xsSi1sYmJ5a0VZY2hMZVpmSHZxYk1UbzZjMVNrOXlTMVZ2M3RIcWpYb2FzNE42cm9MdlQ5cVlVVkVGb0tvc1lScmdaMWM2eC1CN0E?oc=5",
+          "published": "Tue, 15 Dec 2026 12:28:13 GMT",
+          "retrieved_at": "2026-12-16T04:58:19.285503+00:00",
+          "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
+          "is_primary_regulatory_evidence": false
+        },
+        {
+          "source": "Google News RSS India (company-filtered headline)",
+          "title": "Infosys Q3 FY27 results schedule: Check date, time, share price trend and past performance - Upstox",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRFEwbzlNYlVYSmRRWWt0MnlWcTZGVE5VT3NCUU9STjJkVzBVUkw1LVJSeXAzT0V4bWpwZDNUeU15UnRzbE8wcmpqamlTeHJPTFJTcTJMVTA1bTZrYkU4NGhHZV9rSUJqT2pGQ1JaUWd3V2JleVVndFNaWTFqMFRHRnhLNUo2T0FqOTBGLVh2a0MwU3ZTVEtaS0xrWWRfTWUtVmFTYlRTYXVPQmZ0X2dUWnUxZnFQNGFsWUJKMlllZjIzbk9CWUlSN1VZaXJkZ0NzQzNWWlpsZEM0ZVFtckxPdQ?oc=5",
+          "published": "Tue, 15 Dec 2026 10:34:17 GMT",
+          "retrieved_at": "2026-12-16T04:58:19.285512+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         },
@@ -1434,25 +1535,16 @@
           "title": "Why Is Infosys Stock Gaining Tuesday? - TradingView",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbnJDMFNxNnVQTjVXSEVHaW9SQUxTem9CUkRWcklQLUdVWEZjMFdQVjhSMnViRnVHOFpiZ2dVNWJiWkVqcTFFVXBzSzlfU0JhQ1c0RXhEekhEZ0Z1NEUycTVoT1l1TXJYeGE5Nndsb3RiSW5HN0s2dEVqSGh4dGh4blFXanhCb2tOVjZac0FsRHpKdUsyUGhaTjRSZw?oc=5",
           "published": "Tue, 08 Dec 2026 15:40:59 GMT",
-          "retrieved_at": "2026-12-15T08:22:27.511135+00:00",
+          "retrieved_at": "2026-12-16T04:58:19.285522+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         },
         {
           "source": "Google News RSS India (company-filtered headline)",
-          "title": "Infosys Ltd. Share Price Today - Infosys Ltd. Stock Price Live NSE/BSE - CNBC TV18",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2V1U1ZktaS0l6MzBNR3g0aFBIYXh5SnVaN2w0Mnptdi1yWlB1bFZnU01sZFpEaFJudnJ1LVZfWUxfZFctR0VqMHcxU0ZhNktNNHhTVnRhQ0R6YWFzV1VLNkZQaUx2aElMQ1dUbUhDNDk3Rnoz?oc=5",
-          "published": "Fri, 11 Dec 2026 10:29:00 GMT",
-          "retrieved_at": "2026-12-15T08:22:27.511149+00:00",
-          "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
-          "is_primary_regulatory_evidence": false
-        },
-        {
-          "source": "Google News RSS India (company-filtered headline)",
-          "title": "Indian IT Rally Didn't Stop At NSE. Infosys, Wipro ADRs Jump Up To 4% Amid AI Selloff - NDTV Profit",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOHROYnpiOVJObGs1bUszQ252SnRtQ1Z5Y3VySTVUdG95dnotcEFNdnR1cXdFY2g5MDlSS2ozQVE5ZVBfZ3k2Qnp5eGYzWlF5aUtCTHJoMl9jRU5LNTVZUWdrWGd2a0pBa1g1WVFXU0xjLWdOeFpZTkJSaVhZell1NlBsWnNKSHN5QTJMcy1EVElrVUVVQ2JrZnFJYWVFLW1ONmxSVXhfVEg1d2NTX3lzSmNlZkJ4X3BGZ0JTclNfV1lxdVnSAcsBQVVfeXFMTW92NnVIWFFiOThReHo2UXRJNENxNE55Tmk1LUZtSlp0akpBSkpTUVlHRjVzeWloYTU5T2Y3THNHa25uNmJhVFBCZHY3d3RDbHNOOGZPLWpVYnd2TDRadE1ZakZuN3pqRC03bzhDX0txSjNyUlFDeG5sSzBDY3hRcVNzSmVpVGFzWWtzRXFpTmlPM193dWlnR2UtX1BLbV9WenYyZU45VE96eF9CRHpiOWV3V3A0eG1fT1JqaUdBbGVYRy1JQjRwWnVHdHc?oc=5",
-          "published": "Mon, 07 Dec 2026 15:25:34 GMT",
-          "retrieved_at": "2026-12-15T08:22:27.511164+00:00",
+          "title": "India's Infosys tightens return-to-office mandate, raises minimum hours, memo shows - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQ2R0bmdGaUYzNXdyVEprcllueFdFbW5ScnE2ZkpWNEJ4OTY0ZE9iNEVsd2JiN2Y5TUhOMWVVTkJfdkp3RnhEMHV1V3ZxNXE0WVlqSXkzZnFPVXZ4VnFneXJVbngyY3FQQzM3TkxyajU1cElqYWZIMURWNnhPR2p5aF9kVDNxVko2bEpQM015WHlqbFpsWVN5YU4tTUMtd3hGVnZ0dzd2STM2SW1uM29wTklTYTZBX2lMM1N1MllRZFVDU1BOVlZVVkVZZm5EY3l6ZDVPMzF3?oc=5",
+          "published": "Wed, 16 Dec 2026 04:30:36 GMT",
+          "retrieved_at": "2026-12-16T04:58:19.285531+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         }
@@ -1474,10 +1566,28 @@
         "filings": [
           {
             "source": "Official BSE Corporate Filing (Corporate Announcement / Filing (SEBI LODR Reg 30))",
+            "title": "Infosys Ltd \u2014 Board Meeting Intimation for Notice Of Board Meeting",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e96e64cc-0af3-4598-9fef-ebc9670ac93c.pdf",
+            "published": "2026-12-15T15:14:59.223",
+            "retrieved_at": "2026-12-16T04:58:19.684596+00:00",
+            "summary": "Verified company-specific official BSE PDF filing | NSE: INFY | BSE Scrip: 500209 | ISIN: INE009A01021",
+            "is_primary_regulatory_evidence": true
+          },
+          {
+            "source": "Official BSE Corporate Filing (Corporate Announcement / Filing (SEBI LODR Reg 30))",
+            "title": "Infosys Ltd \u2014 Infosys Recognized As A Leader In Infrastructure Outsourcing Services By Independent Research Firm",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3dc81fdb-2ea6-4219-b001-cce710132936.pdf",
+            "published": "2026-12-15T15:02:01.263",
+            "retrieved_at": "2026-12-16T04:58:19.684639+00:00",
+            "summary": "Verified company-specific official BSE PDF filing | NSE: INFY | BSE Scrip: 500209 | ISIN: INE009A01021",
+            "is_primary_regulatory_evidence": true
+          },
+          {
+            "source": "Official BSE Corporate Filing (Corporate Announcement / Filing (SEBI LODR Reg 30))",
             "title": "Infosys Ltd \u2014 Announcement under Regulation 30 (LODR)-Newspaper Publication",
             "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4376ea70-9937-48b9-b646-49ae42383906.pdf",
             "published": "2026-12-11T20:32:50.223",
-            "retrieved_at": "2026-12-15T08:22:27.958240+00:00",
+            "retrieved_at": "2026-12-16T04:58:19.684662+00:00",
             "summary": "Verified company-specific official BSE PDF filing | NSE: INFY | BSE Scrip: 500209 | ISIN: INE009A01021",
             "is_primary_regulatory_evidence": true
           },
@@ -1486,7 +1596,7 @@
             "title": "Infosys Ltd \u2014 Infosys And TITAN Group Enter Strategic Collaboration To Drive AI-Led Digital Transformation",
             "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/996e313e-8028-4939-8529-63d1aa38851f.pdf",
             "published": "2026-12-08T15:30:31.443",
-            "retrieved_at": "2026-12-15T08:22:27.958310+00:00",
+            "retrieved_at": "2026-12-16T04:58:19.684682+00:00",
             "summary": "Verified company-specific official BSE PDF filing | NSE: INFY | BSE Scrip: 500209 | ISIN: INE009A01021",
             "is_primary_regulatory_evidence": true
           },
@@ -1495,7 +1605,7 @@
             "title": "Infosys Ltd \u2014 Investor Conference",
             "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e3dbae2b-9f68-4299-8ff2-89926332ebc3.pdf",
             "published": "2026-12-01T20:38:13.603",
-            "retrieved_at": "2026-12-15T08:22:27.958345+00:00",
+            "retrieved_at": "2026-12-16T04:58:19.684700+00:00",
             "summary": "Verified company-specific official BSE PDF filing | NSE: INFY | BSE Scrip: 500209 | ISIN: INE009A01021",
             "is_primary_regulatory_evidence": true
           },
@@ -1504,25 +1614,7 @@
             "title": "Infosys Ltd \u2014 Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
             "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/26cb672f-1efe-4641-bda0-b71525d6ef1e.pdf",
             "published": "2026-12-01T07:59:45.947",
-            "retrieved_at": "2026-12-15T08:22:27.958377+00:00",
-            "summary": "Verified company-specific official BSE PDF filing | NSE: INFY | BSE Scrip: 500209 | ISIN: INE009A01021",
-            "is_primary_regulatory_evidence": true
-          },
-          {
-            "source": "Official BSE Corporate Filing (Corporate Announcement / Filing (SEBI LODR Reg 30))",
-            "title": "Infosys Ltd \u2014 Investor Conference",
-            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f6b51a77-e738-41f9-b13f-f4918c12c46f.pdf",
-            "published": "2026-11-26T22:16:13.707",
-            "retrieved_at": "2026-12-15T08:22:27.958406+00:00",
-            "summary": "Verified company-specific official BSE PDF filing | NSE: INFY | BSE Scrip: 500209 | ISIN: INE009A01021",
-            "is_primary_regulatory_evidence": true
-          },
-          {
-            "source": "Official BSE Corporate Filing (Corporate Announcement / Filing (SEBI LODR Reg 30))",
-            "title": "Infosys Ltd \u2014 Infosys Becomes The World'S First Organization To Achieve CMMI AI Maturity (AIM) Level 5",
-            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f86ff4b5-e639-40f4-86ce-a1aa56b9576c.pdf",
-            "published": "2026-11-25T15:00:38.92",
-            "retrieved_at": "2026-12-15T08:22:27.958437+00:00",
+            "retrieved_at": "2026-12-16T04:58:19.684718+00:00",
             "summary": "Verified company-specific official BSE PDF filing | NSE: INFY | BSE Scrip: 500209 | ISIN: INE009A01021",
             "is_primary_regulatory_evidence": true
           }
@@ -1533,16 +1625,7 @@
             "title": "India's Infosys falls after revenue growth view cut flags AI, competitive pressures - Reuters",
             "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWkVSX0U4bzJ0NS15dGRlUG96cGItNW5zNXZ0bF84bmRiNmJQOEdubGdlVkZUVnUzNDl1UFNvZHhZRVJZMXpzanBGRGtCQnRueTZKR3gweTdWYXlCWE4zOUZ1Q3RoUjBZaHpobVlNZHo5SXhzbTF1ZmpOODlnUWFJUER1TVp6Z1Jnc0QyemxOdEhOdzlyYndvVFNjelI2Rnpicm14U2pjSU1zM1ZFVWJOYU51NWctdnlJRnc?oc=5",
             "published": "Sun, 25 Oct 2026 07:00:00 GMT",
-            "retrieved_at": "2026-12-15T08:22:28.342234+00:00",
-            "summary": "Company-specific secondary mention (Infosys Limited); not an official BSE/NSE filing document.",
-            "is_primary_regulatory_evidence": false
-          },
-          {
-            "source": "Secondary Disclosure Mention (Quarterly Financial Results (SEBI LODR Reg 33) \u2014 unverified news source)",
-            "title": "Dividend rush next week! Infosys, Nippon, Sagility, Cyient among 11 firms in focus for reward, Q2 results | List - Livemint",
-            "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPdGZEV1JpaGY2V2RlVm11SEtLbTJ0a0xKSmhWUXNlZjloak5BdFJRT0RhSndFd2s1Mk80aTF4YVhJckVlQ3lNV0xzM0NXd1I2SXU1MjlCX2VSenVybjZrNDJ2aFdrd0l6b1dsQkhfcEg0MGN5RFRaY2VnTFRLSC1TbUsxZEpEYnlPb0prRmhrN3lOVWxqV21vYXc4cDJZa191RWJGdktyVG02ZDMxLVlrSE5OTUlaN1J5MF84V2lheEFRajBrNkd2a2NXRW1mOC12ZmxZUG1qSmloWGRPVE9zMnBOTkJfZWxmUVRHVU04TmpjaDVFVG52Mm9NbDVVTk1UUE1oODNR0gGLAkFVX3lxTE1UZjI3a0xnVWpGeWpNN01ZblM5aTZyVXNRSk5NNmNTdG5aVVRGdkhtUm1rdUxiNlByYkJyc1NseUdFeFdYYzJiTFp5emVobE1SYTUxWVF6TzUxZVkyUm5iR3NWZjNnY21qUWQ3UUxldVZSOXhSQThicjc2cFRaWGRHMVFFSXA3WlhhRFZzSDdtYW85NnNZUFlJY2xZN2VNTE5fcXpDUGE1NHVKYTNhWVlwQXlOeTF5SW5NV3FDSS1JMFRfNlJob3BxZ1VWWkp3SFJydFk1ajBBTjhJTEM3S091WU9UbE41emRkWDY5MzJoalpyVEY2RWNEcEJIX1A2bFdnY2k1djFkNnNhaw?oc=5",
-            "published": "Sat, 17 Oct 2026 07:00:00 GMT",
-            "retrieved_at": "2026-12-15T08:22:28.342301+00:00",
+            "retrieved_at": "2026-12-16T04:58:20.157174+00:00",
             "summary": "Company-specific secondary mention (Infosys Limited); not an official BSE/NSE filing document.",
             "is_primary_regulatory_evidence": false
           },
@@ -1551,7 +1634,16 @@
             "title": "Infosys cuts FY27 guidance; Q2 net profit rises 6.2% to \u20b97,828 crore - Business Standard",
             "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQaTlkcXBCRmt1SmIzMjhUVXZhbjl2ajZzWm1ZV3NvMnFTN0VvWjVkX0dEOWpYUU9xTXR1LUllQko0THJITFJ2Vmx4LWZ6OXFWZmVuTFlfcHNEOS05QUhhckJqQkFwOU1lT251Y2JxTnVScHAydDBNdm9EZzVlLTBVNUF6dWlBS0ZSdnMzcVg1WldncGNmV1lndkhtclVmVGNZV1ZsaUxuN1EzMGZrV3ZpQ0JkdG53cUpNT3NVWkQ2SnRBdHB3YjNNYmZlNWIzWWt4OUYwaTZIOVlQYl9RMElDSUMwSdIB6AFBVV95cUxNaTNvV2gtSk4tYmEya01vaU0xY1FMY0Q1d3VZM3dZYjJXSXBmVXc4SjliVzh3S1FmdjFLeTNIdUJmRm93VzFYQlB0QXVwZ2JfdTRtXzRHZXhkbm02Ml9WTWdYZV94SjFxNFYwYWhHSURUOHpEM2RValc5bndNMmlxSXBCOU1nZWpYeVVsaXd1cEw3WERuS1V1LUViZGcwLXhVbi1WVW9XZk02QTlrT3Z0LV9ZckVoUU9RbVhkMDVmSEI0ZFJVNnFkT3F6Y25FakkyZnNURzFiTjc1Z1A1Y0FPeWwtMmdCcm5B?oc=5",
             "published": "Fri, 23 Oct 2026 07:00:00 GMT",
-            "retrieved_at": "2026-12-15T08:22:28.342338+00:00",
+            "retrieved_at": "2026-12-16T04:58:20.157213+00:00",
+            "summary": "Company-specific secondary mention (Infosys Limited); not an official BSE/NSE filing document.",
+            "is_primary_regulatory_evidence": false
+          },
+          {
+            "source": "Secondary Disclosure Mention (Quarterly Financial Results (SEBI LODR Reg 33) \u2014 unverified news source)",
+            "title": "Infosys Q2 net jumps 6%to \u20b97,823 crore, to pay interim dividend of \u20b926/share - The Hindu",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaHlaa1o1Z3hvOWZ2VUtrNlMxbTl5bHN1SGZPM0g1T3lKd2hPM2E3RGRocm90NkdpOF8wZXJSMXVyUVMtOUpRNWd0eXN6Zkl2dEdvVXg0NnhKa3dOYmJRbnc3eXFIN2lGRGRNQ0UySlkxVHpPSklpNjdnRTNIWXZqVEtQYnpUNjUyRjhKVUtmLXRPejczNHZhYjY0QklSZ040d0lYNWZOMzBLZDU3UW9lRHl5dTVoTmFMM2hEN1g0UWRCZ9IByAFBVV95cUxPSzhQQlUydXRtYkxpUjVmZTBpakx4RVFHUy1lYms1RlNzN1U5MURrYXNuVEFkN0lfWG5mTWxyYm9tY2lWUWYwR0RrdURCdnQxeDhVYWswWC1CMVpSQnlUdmZYS0xIQm9oZ2lYOTdWYmxrOXZXRUFzYWxKc3g2SVRnNzhKVDUtWFpQTEVuT2xselh4QlU1YzVaRTY0QWlTbEdTRWpxRmJ1UWJlOXhoaHlmandpVVRqWHd6T3FGYWM4WkdBZDlqdUM5Vw?oc=5",
+            "published": "Fri, 23 Oct 2026 07:00:00 GMT",
+            "retrieved_at": "2026-12-16T04:58:20.157236+00:00",
             "summary": "Company-specific secondary mention (Infosys Limited); not an official BSE/NSE filing document.",
             "is_primary_regulatory_evidence": false
           },
@@ -1560,7 +1652,16 @@
             "title": "Stocks to Watch Today, Oct 23: Jio IPO, Infosys, Swiggy, HPCL in focus - NiftyTrader",
             "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaUloRU9leWVkcG5WcjRPNm1NR3ZXdzRQblZ0eGdiVVpQYlByXzY2ZDV3ZG9HM0lqZm5yUXNrQW45NEJUV2ZrVUlUTTdJc0VNZ0RnOTFQYlFXYWpiUFZ0WUFzbFNpTHQxd0VDSURpaVVXS0VUQ2VfWmxxWkZtdDlGd1hmajc?oc=5",
             "published": "Fri, 23 Oct 2026 07:00:00 GMT",
-            "retrieved_at": "2026-12-15T08:22:28.342372+00:00",
+            "retrieved_at": "2026-12-16T04:58:20.157257+00:00",
+            "summary": "Company-specific secondary mention (Infosys Limited); not an official BSE/NSE filing document.",
+            "is_primary_regulatory_evidence": false
+          },
+          {
+            "source": "Secondary Disclosure Mention (Quarterly Financial Results (SEBI LODR Reg 33) \u2014 unverified news source)",
+            "title": "Infosys Q3 Results: Date, Time, Dividend News, Earnings Call Schedule And More - NDTV Profit",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVzg4b2VVYTVhT19VS0JJNjRtV0x4WFF6RXJuNTUtVjlRSS1xcVp5Y3hLN0thVV94NmFGanpjQ0w1X014cHo1d29OTkZWSTFuZ0xiR0t6Q0ZTcWo2ZklXTnc3N3htLWh0dE9jaUVzYnVqTVdJMkloNWRCcjc5V3lEVXppZjZEX3BNUnJiZmptaWFKS1JXUE0zbXMzQTlBd1JyZ1d6cXdwQmZaT0FfU1hKU0xtemZ0a1dndkHSAcIBQVVfeXFMTnRhY0ktZmhYaVRLRVhyMmRmUmFJNEtIaUYyQXdobHBEelVhZk1JRDdWWEJNTEZKc0ZOM0lHTnhxX2NnSnFNc3pBd2hOZk9KWVpkai0tb211TUU1NzBDM25Dek9jb1drWUlPN1VKajdpVHFOMzhvT2xsSi1sYmJ5a0VZY2hMZVpmSHZxYk1UbzZjMVNrOXlTMVZ2M3RIcWpYb2FzNE42cm9MdlQ5cVlVVkVGb0tvc1lScmdaMWM2eC1CN0E?oc=5",
+            "published": "Tue, 15 Dec 2026 12:28:13 GMT",
+            "retrieved_at": "2026-12-16T04:58:20.157275+00:00",
             "summary": "Company-specific secondary mention (Infosys Limited); not an official BSE/NSE filing document.",
             "is_primary_regulatory_evidence": false
           },
@@ -1569,16 +1670,7 @@
             "title": "What do the children of Huawei, Apple and Infosys founders do? - Open Magazine",
             "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPejFZVUxsTDA4WW5TOWRCMkl6QUdkNXZxTVBpUDJwWjRIY1NEaUpSSEZHZmFUX3hKRENEV1RQQWxJUWdpUFhlR19hd0NaaUZrb3VmMDZYbTczUmFqejBKcldrYi1XWi1EbVpCdk9qcjVRQU9mS3hHUXlUZ1JRWWFYbGdZUGZLNnI0U3c5cXFob1R2WDQ3b3RybmVZaFJnZw?oc=5",
             "published": "Fri, 11 Dec 2026 11:32:37 GMT",
-            "retrieved_at": "2026-12-15T08:22:28.342405+00:00",
-            "summary": "Company-specific secondary mention (Infosys Limited); not an official BSE/NSE filing document.",
-            "is_primary_regulatory_evidence": false
-          },
-          {
-            "source": "Secondary Disclosure Mention (Corporate Announcement / Filing (SEBI LODR Reg 30) \u2014 unverified news source)",
-            "title": "Infosys upbeat on deals, cautious on growth as competition intensifies - The Economic Times",
-            "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeHhEbXhFbDVVU3NKV3JmWlRVWmZFRG83VnlHODM5OE5ieHF6VExEWHVzSmJTSEF2LU1VU2swZWxDSGhBeWFyLTlvOFNtdHQtdEYzY3R0Y0RsSGtoUjdsN0RfQ2EyMHEyWWdITGtheWdEN3NScE8xcHpzNVFyZnZyb2dRbGZVbmQxTE9naG92N085c25QbEhaaFczRG9uMHlLdTdPVkVSSU9OWTNuUTB2amVSUGIwVDlzM0NWZXl5WFZfUlJna0RISXcxZHNybDlWbkl30gHYAUFVX3lxTE5YekxibDJfdE8wd2hvTFVXUmU0QkRGS01FVFV5bzh6WTJXLXYtOFg1dk1CNTJMcFgwc3VxZjkyaVhBSV9ET0NhR0ppcGtXNDBfMGh3TDV4VkJDWVdTZC10cjAzUUNURWRDQkVOeEJLX2dKekNEUFQtTVg4aHItN1Q5czZKVmM2NFRsSDBLMkNYVDR1SjdrakQzS0pLVFUzWXNqNEFPaDN5a0t2Z01kbXBRNkVxLW11RVhHY2dGWUk3NFVwbGtibjFuUjViQmZlRGw5X3BtSEFOdA?oc=5",
-            "published": "Sat, 24 Oct 2026 07:00:00 GMT",
-            "retrieved_at": "2026-12-15T08:22:28.343781+00:00",
+            "retrieved_at": "2026-12-16T04:58:20.157919+00:00",
             "summary": "Company-specific secondary mention (Infosys Limited); not an official BSE/NSE filing document.",
             "is_primary_regulatory_evidence": false
           }
@@ -1613,21 +1705,21 @@
         "price_basis": "UNADJUSTED_DAILY_OHLCV (Alpha Vantage TIME_SERIES_DAILY)",
         "ohlcv_verified": true,
         "latest_ohlcv": {
-          "open": 1194.95,
-          "high": 1205.7,
-          "low": 1180.0,
-          "close": 1189.45,
-          "volume": 254141
+          "open": 1185.0,
+          "high": 1186.85,
+          "low": 1164.3,
+          "close": 1166.0,
+          "volume": 400973
         },
-        "as_of": "2026-12-14",
-        "close": 1189.45,
-        "ma20": 1164.8275,
-        "ma50": 1131.323,
-        "return20_pct": 4.338,
-        "volatility_pct": 34.83,
+        "as_of": "2026-12-15",
+        "close": 1166.0,
+        "ma20": 1165.9425,
+        "ma50": 1134.743,
+        "return20_pct": 1.95,
+        "volatility_pct": 35.38,
         "trend": "POSITIVE",
         "source_url": "https://www.alphavantage.co/documentation/",
-        "retrieved_at": "2026-12-15T08:22:27.141147+00:00",
+        "retrieved_at": "2026-12-16T04:58:18.743457+00:00",
         "is_realtime": false
       },
       "quality": "PARTIAL_EVIDENCE",
@@ -1640,14 +1732,26 @@
         "reason": "Primary official exchange filings and verified company-specific IND-AS financial metrics not both present; companies are never ranked on portal URLs or news headlines alone",
         "market": "IN",
         "currency": "INR",
-        "as_of": "2026-12-14",
+        "as_of": "2026-12-15",
         "evidence_count": 10,
         "evidence_citations": [
           {
             "type": "market_data",
             "title": "Alpha Vantage Daily OHLCV Close (INFY.BSE)",
-            "as_of": "2026-12-14",
+            "as_of": "2026-12-15",
             "url": "https://www.alphavantage.co/documentation/"
+          },
+          {
+            "type": "regulatory_filing",
+            "title": "Infosys Ltd \u2014 Board Meeting Intimation for Notice Of Board Meeting",
+            "as_of": "2026-12-15T15:14:59.223",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e96e64cc-0af3-4598-9fef-ebc9670ac93c.pdf"
+          },
+          {
+            "type": "regulatory_filing",
+            "title": "Infosys Ltd \u2014 Infosys Recognized As A Leader In Infrastructure Outsourcing Services By Independent Research Firm",
+            "as_of": "2026-12-15T15:02:01.263",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3dc81fdb-2ea6-4219-b001-cce710132936.pdf"
           },
           {
             "type": "regulatory_filing",
@@ -1662,18 +1766,6 @@
             "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/996e313e-8028-4939-8529-63d1aa38851f.pdf"
           },
           {
-            "type": "regulatory_filing",
-            "title": "Infosys Ltd \u2014 Investor Conference",
-            "as_of": "2026-12-01T20:38:13.603",
-            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e3dbae2b-9f68-4299-8ff2-89926332ebc3.pdf"
-          },
-          {
-            "type": "regulatory_filing",
-            "title": "Infosys Ltd \u2014 Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
-            "as_of": "2026-12-01T07:59:45.947",
-            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/26cb672f-1efe-4641-bda0-b71525d6ef1e.pdf"
-          },
-          {
             "type": "secondary_disclosure_mention",
             "title": "India's Infosys falls after revenue growth view cut flags AI, competitive pressures - Reuters",
             "as_of": "Sun, 25 Oct 2026 07:00:00 GMT",
@@ -1681,14 +1773,14 @@
           },
           {
             "type": "secondary_disclosure_mention",
-            "title": "Dividend rush next week! Infosys, Nippon, Sagility, Cyient among 11 firms in focus for reward, Q2 results | List - Livemint",
-            "as_of": "Sat, 17 Oct 2026 07:00:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPdGZEV1JpaGY2V2RlVm11SEtLbTJ0a0xKSmhWUXNlZjloak5BdFJRT0RhSndFd2s1Mk80aTF4YVhJckVlQ3lNV0xzM0NXd1I2SXU1MjlCX2VSenVybjZrNDJ2aFdrd0l6b1dsQkhfcEg0MGN5RFRaY2VnTFRLSC1TbUsxZEpEYnlPb0prRmhrN3lOVWxqV21vYXc4cDJZa191RWJGdktyVG02ZDMxLVlrSE5OTUlaN1J5MF84V2lheEFRajBrNkd2a2NXRW1mOC12ZmxZUG1qSmloWGRPVE9zMnBOTkJfZWxmUVRHVU04TmpjaDVFVG52Mm9NbDVVTk1UUE1oODNR0gGLAkFVX3lxTE1UZjI3a0xnVWpGeWpNN01ZblM5aTZyVXNRSk5NNmNTdG5aVVRGdkhtUm1rdUxiNlByYkJyc1NseUdFeFdYYzJiTFp5emVobE1SYTUxWVF6TzUxZVkyUm5iR3NWZjNnY21qUWQ3UUxldVZSOXhSQThicjc2cFRaWGRHMVFFSXA3WlhhRFZzSDdtYW85NnNZUFlJY2xZN2VNTE5fcXpDUGE1NHVKYTNhWVlwQXlOeTF5SW5NV3FDSS1JMFRfNlJob3BxZ1VWWkp3SFJydFk1ajBBTjhJTEM3S091WU9UbE41emRkWDY5MzJoalpyVEY2RWNEcEJIX1A2bFdnY2k1djFkNnNhaw?oc=5"
+            "title": "Infosys cuts FY27 guidance; Q2 net profit rises 6.2% to \u20b97,828 crore - Business Standard",
+            "as_of": "Fri, 23 Oct 2026 07:00:00 GMT",
+            "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQaTlkcXBCRmt1SmIzMjhUVXZhbjl2ajZzWm1ZV3NvMnFTN0VvWjVkX0dEOWpYUU9xTXR1LUllQko0THJITFJ2Vmx4LWZ6OXFWZmVuTFlfcHNEOS05QUhhckJqQkFwOU1lT251Y2JxTnVScHAydDBNdm9EZzVlLTBVNUF6dWlBS0ZSdnMzcVg1WldncGNmV1lndkhtclVmVGNZV1ZsaUxuN1EzMGZrV3ZpQ0JkdG53cUpNT3NVWkQ2SnRBdHB3YjNNYmZlNWIzWWt4OUYwaTZIOVlQYl9RMElDSUMwSdIB6AFBVV95cUxNaTNvV2gtSk4tYmEya01vaU0xY1FMY0Q1d3VZM3dZYjJXSXBmVXc4SjliVzh3S1FmdjFLeTNIdUJmRm93VzFYQlB0QXVwZ2JfdTRtXzRHZXhkbm02Ml9WTWdYZV94SjFxNFYwYWhHSURUOHpEM2RValc5bndNMmlxSXBCOU1nZWpYeVVsaXd1cEw3WERuS1V1LUViZGcwLXhVbi1WVW9XZk02QTlrT3Z0LV9ZckVoUU9RbVhkMDVmSEI0ZFJVNnFkT3F6Y25FakkyZnNURzFiTjc1Z1A1Y0FPeWwtMmdCcm5B?oc=5"
           },
           {
             "type": "headline_discovery",
             "title": "Infosys Limited (INFY.NS) stock price, news, quote and history - Yahoo Finance UK",
-            "as_of": "Mon, 14 Dec 2026 02:28:20 GMT",
+            "as_of": "Mon, 14 Dec 2026 20:37:03 GMT",
             "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GOEV1amlGdG5lR3Y1YVgydHJWMTlvWGZqSWlWMlIxLV9JbE5XNV85VXo4bHUxaHZwc2FGUVpvNjV5TGNXQjZ5aTdmSlJkNHhMZVNCZDZn?oc=5"
           },
           {
@@ -1699,9 +1791,9 @@
           },
           {
             "type": "headline_discovery",
-            "title": "Infosys Limited (INFY) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-            "as_of": "Mon, 14 Dec 2026 09:02:56 GMT",
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zVTBfd1BXNDZZLWNrVTQySDYwME0wN2dYRENjeU9TZDBWZGg1SGpRZnUyWHJqcHFiRlpLd21tMXk0RFN0eG95dEFGeU9WMDA1V0E?oc=5"
+            "title": "Infosys Q3 Results: Date, Time, Dividend News, Earnings Call Schedule And More - NDTV Profit",
+            "as_of": "Tue, 15 Dec 2026 12:28:13 GMT",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVzg4b2VVYTVhT19VS0JJNjRtV0x4WFF6RXJuNTUtVjlRSS1xcVp5Y3hLN0thVV94NmFGanpjQ0w1X014cHo1d29OTkZWSTFuZ0xiR0t6Q0ZTcWo2ZklXTnc3N3htLWh0dE9jaUVzYnVqTVdJMkloNWRCcjc5V3lEVXppZjZEX3BNUnJiZmptaWFKS1JXUE0zbXMzQTlBd1JyZ1d6cXdwQmZaT0FfU1hKU0xtemZ0a1dndkHSAcIBQVVfeXFMTnRhY0ktZmhYaVRLRVhyMmRmUmFJNEtIaUYyQXdobHBEelVhZk1JRDdWWEJNTEZKc0ZOM0lHTnhxX2NnSnFNc3pBd2hOZk9KWVpkai0tb211TUU1NzBDM25Dek9jb1drWUlPN1VKajdpVHFOMzhvT2xsSi1sYmJ5a0VZY2hMZVpmSHZxYk1UbzZjMVNrOXlTMVZ2M3RIcWpYb2FzNE42cm9MdlQ5cVlVVkVGb0tvc1lScmdaMWM2eC1CN0E?oc=5"
           }
         ],
         "uncertainty": "Incomplete primary financial evidence: verified official filing documents and company-specific accounting metrics are required before issuing a research ranking."
@@ -1718,19 +1810,19 @@
       "pillars": {
         "technical": {
           "status": "VERIFIED_HISTORICAL_OHLCV",
-          "as_of": "2026-12-14",
+          "as_of": "2026-12-15",
           "currency": "INR",
-          "close_formatted": "INR \u20b91,189.45",
-          "ma20_formatted": "INR \u20b91,164.83",
-          "ma50_formatted": "INR \u20b91,131.32",
-          "return20_pct": 4.338,
+          "close_formatted": "INR \u20b91,166.00",
+          "ma20_formatted": "INR \u20b91,165.94",
+          "ma50_formatted": "INR \u20b91,134.74",
+          "return20_pct": 1.95,
           "trend": "POSITIVE",
           "latest_ohlcv": {
-            "open": 1194.95,
-            "high": 1205.7,
-            "low": 1180.0,
-            "close": 1189.45,
-            "volume": 254141
+            "open": 1185.0,
+            "high": 1186.85,
+            "low": 1164.3,
+            "close": 1166.0,
+            "volume": 400973
           }
         },
         "fundamental": {
@@ -1755,11 +1847,11 @@
         "sentiment": {
           "status": "HEADLINE_DISCOVERY_ONLY",
           "headlines_count": 6,
-          "latest_published": "Mon, 14 Dec 2026 02:28:20 GMT",
+          "latest_published": "Mon, 14 Dec 2026 20:37:03 GMT",
           "note": "Company-filtered RSS headlines indicate topic activity only; article claims are unverified and never used alone to rank stocks."
         },
         "risk": {
-          "annualized_volatility_20d_pct": 34.83,
+          "annualized_volatility_20d_pct": 35.38,
           "data_quality_tier": "PARTIAL_EVIDENCE",
           "research_outcome": "PARTIAL",
           "uncertainties": [
@@ -1770,19 +1862,19 @@
       "five_pillar_summary": {
         "technical": {
           "status": "VERIFIED_HISTORICAL_OHLCV",
-          "as_of": "2026-12-14",
+          "as_of": "2026-12-15",
           "currency": "INR",
-          "close_formatted": "INR \u20b91,189.45",
-          "ma20_formatted": "INR \u20b91,164.83",
-          "ma50_formatted": "INR \u20b91,131.32",
-          "return20_pct": 4.338,
+          "close_formatted": "INR \u20b91,166.00",
+          "ma20_formatted": "INR \u20b91,165.94",
+          "ma50_formatted": "INR \u20b91,134.74",
+          "return20_pct": 1.95,
           "trend": "POSITIVE",
           "latest_ohlcv": {
-            "open": 1194.95,
-            "high": 1205.7,
-            "low": 1180.0,
-            "close": 1189.45,
-            "volume": 254141
+            "open": 1185.0,
+            "high": 1186.85,
+            "low": 1164.3,
+            "close": 1166.0,
+            "volume": 400973
           }
         },
         "fundamental": {
@@ -1807,11 +1899,11 @@
         "sentiment": {
           "status": "HEADLINE_DISCOVERY_ONLY",
           "headlines_count": 6,
-          "latest_published": "Mon, 14 Dec 2026 02:28:20 GMT",
+          "latest_published": "Mon, 14 Dec 2026 20:37:03 GMT",
           "note": "Company-filtered RSS headlines indicate topic activity only; article claims are unverified and never used alone to rank stocks."
         },
         "risk": {
-          "annualized_volatility_20d_pct": 34.83,
+          "annualized_volatility_20d_pct": 35.38,
           "data_quality_tier": "PARTIAL_EVIDENCE",
           "research_outcome": "PARTIAL",
           "uncertainties": [
@@ -1819,7 +1911,7 @@
           ]
         }
       },
-      "finished_at": "2026-12-15T08:22:28.346530+00:00"
+      "finished_at": "2026-12-16T04:58:20.159557+00:00"
     },
     {
       "ticker": "ICICIBANK",
@@ -1850,21 +1942,21 @@
         "provider_symbol": "ICICIBANK.BSE",
         "exchange": "BSE (Alpha Vantage .BSE) / NSE (ICICIBANK)"
       },
-      "started_at": "2026-12-15T08:22:30.141497+00:00",
+      "started_at": "2026-12-16T04:58:21.988970+00:00",
       "agents": {
         "news": {
           "status": "COMPLETE",
-          "at": "2026-12-15T08:22:30.477114+00:00",
+          "at": "2026-12-16T04:58:22.387225+00:00",
           "market": "IN"
         },
         "filings": {
           "status": "COMPLETE",
-          "at": "2026-12-15T08:22:32.448055+00:00",
+          "at": "2026-12-16T04:58:23.394535+00:00",
           "market": "IN"
         },
         "fundamentals": {
           "status": "COMPLETE",
-          "at": "2026-12-15T08:22:32.448121+00:00",
+          "at": "2026-12-16T04:58:23.394572+00:00",
           "market": "IN"
         },
         "market_data": {
@@ -1885,19 +1977,19 @@
       "news": [
         {
           "source": "Google News RSS India (company-filtered headline)",
-          "title": "ICICI Bank Share Price Today, ICICI Bank Stock Price Live NSE/BSE Updates - The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQX203dWxrZzRtNEZVQVFkRUVXMVdIblBYdzRjQmw5em14S3g4MVlqQkZreTRzdUtfR2oxdEplVnQ3dW1WSWl3bjNPeG5EWVhwU3dBanNmT2RReDRoRWZnRkdOamNfdTdDMUJaYmFreW0tUEduS1NmRjFUX1dyelVSbXd5bw?oc=5",
-          "published": "Thu, 10 Dec 2026 20:30:00 GMT",
-          "retrieved_at": "2026-12-15T08:22:30.475933+00:00",
+          "title": "ICICI Bank Share Price, ICICI Bank Stock Price, ICICI Bank Ltd. Stock Price, Share Price, Live BSE/NSE, ICICI Bank Ltd. Bids Offers. Buy/Sell ICICI Bank Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes - Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbTJJNG9Cdm9JcGMySjJpMnQ3dm1hTVd1STMwLWtUeUVVa3JiV1ZFQmM0dl9icDFodUZFT1diUm9WU2JDb1BDYVVBS3IwNjlhRjVlWnVoandKaG00UEFXc1J1TGd6Q3ZFRDNyRzdvSGV0NFZWbFo0S193SmJGN2liQXk4OHloQ1dFUmhkZUR4eFY?oc=5",
+          "published": "Tue, 15 Dec 2026 23:33:47 GMT",
+          "retrieved_at": "2026-12-16T04:58:22.386514+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         },
         {
           "source": "Google News RSS India (company-filtered headline)",
-          "title": "ICICI Bank Limited (IBN) stock price, news, quote and history - Yahoo Finance Australia",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBycjJoaWZYcFpPNENJMTcwWG5ieml6eFJWaThPdjJJWFZkenFTaFJ5Y3RlbVl5aEVGcFd4WjRjUF95NVlIX2FqZndjd2c4SHVx?oc=5",
-          "published": "Wed, 09 Dec 2026 23:31:09 GMT",
-          "retrieved_at": "2026-12-15T08:22:30.475983+00:00",
+          "title": "ICICI Bank Limited (ICICIBANK.BO) stock price, news, quote and history - Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5OaFFreDdDOTVvUEpkNl9JV3I2YjVRUkZRbE5PcWI4YjVUSE5yaEJIbkJ2bVlrWGUxSktTbTNKTkw3TVBSOFJpM3dtWlJYRFZKeGs1Vnh4b2VfYk1o?oc=5",
+          "published": "Thu, 10 Dec 2026 13:27:21 GMT",
+          "retrieved_at": "2026-12-16T04:58:22.386549+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         },
@@ -1906,7 +1998,7 @@
           "title": "ICICI Bank Limited announced the pricing of USD 60 million Senior Unsecured Floating Rate Notes - Nasdaq",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaVYwQ3NnVFBGbUJNdThPYnotbmw3dDdWMURwZmI3bXFNSkZNbkpmRkYwOEZvUzBpLXF5aGRNNW85ZTEwSkxjZ2J5RkdiVVJuVjlOOTV3a3V5WTdIRS1mYzVBNElXS1ZXNkZjRDRHLWU5eFJ1SjUtWFF1Q2VjUHc0XzBMMV82M3RBdlYwZ2ZsWEh2N3JMdERDMVhacC1EbGJtdXlnd1Q5MmZBZGU0TUMyd0pOUlREZWVkRnJ4QQ?oc=5",
           "published": "Fri, 11 Dec 2026 12:19:00 GMT",
-          "retrieved_at": "2026-12-15T08:22:30.476001+00:00",
+          "retrieved_at": "2026-12-16T04:58:22.386561+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         },
@@ -1915,7 +2007,16 @@
           "title": "ICICI Bank Shares Rank Among Top 10 MSCI Emerging Markets Index Constituents Alongside HDFC Bank - Kotak Neo",
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOE9EVEFiNHFjNmY0S3UzWFFVYzFxSms3U3c3a0hGNHFtY09BQ0ZIb2M3bVRySUY1cDhUWTlvUXZfRDdPTWxOSUJvTjhKdGhNNEFveE8yMUNmZkV0dmJDWHh6LXVZOUszcl9xd2lPQWh4V2lReHEwUkZyZXVJSFB4aFNkQjlRQmxNQ3Z4UzRHOHBoQ1RCMjRYaFVuTkZodjZTczd1b192eHFHR3Bxd1pRTC11TDFzZmllZGNkRFA0TTdBV0M3ZWtiU1IybEJtb0Q3eVlyUTNB?oc=5",
           "published": "Mon, 07 Dec 2026 09:57:14 GMT",
-          "retrieved_at": "2026-12-15T08:22:30.476017+00:00",
+          "retrieved_at": "2026-12-16T04:58:22.386571+00:00",
+          "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
+          "is_primary_regulatory_evidence": false
+        },
+        {
+          "source": "Google News RSS India (company-filtered headline)",
+          "title": "ICICI Bank Limited (IBN) Stock Price and Data - Business Insider",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBvbm9Tc19uWnZnd0JZTnFyNHBUeXI0clU3VmtURWQ0SkpJNzlDR09zaEpkaGlJRlJIRmNjZ19oRTYtTkU4NVU1dHQ0cTFVREM1QWc0aW5sdUdOMTRzSlZlV1loY2pHajJvdTFpOGZB?oc=5",
+          "published": "Wed, 09 Dec 2026 22:10:50 GMT",
+          "retrieved_at": "2026-12-16T04:58:22.387184+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         },
@@ -1924,16 +2025,7 @@
           "title": "Bank stocks shine: ICICI Bank hits new peak; BoI, Maha Bank at 52-wk highs - Business Standard",
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZ0w4WmY1Qm5aZ1U2dnpVb2pMZmtvcGtUZXQ2U05YcmFFdmF4OGJCUTZnZmZsUDNKWU9CbFM4RkpzNGZGTDBPM0VTM1VkTXNMdHpGQzlZU3FIb0FyN1RWdks3R25INmljYURwT1JubmFDckZteVhvRlduZWdfQkY4ck9Yck9pUTM2SlN3UHlxQnVNQk9hQnJnREZTM25rbFNuRmF2OVU1OERPRFY2c0NBVVVoQnFtUS0xMzB4MllmTW9vYTBWVUlsdndTN1ZDSzYwalcxN9IB2gFBVV95cUxPMnNfa25pUHlNdlQ0OW9TR25Kd2tsSGo4bGZMZGdSOFYzai1SNG9MZUQxY2NZUl9XaGNoSHVFZk80WS1QTk9lVHBuOE1JbnE5SW0yYmxaVFRGTnlzR0tncWdlclFrS1F3bmNoeGRDOWdkVFczX3lyT2RHQmM2ZHdneFphZ3haUmt0Vm1vc3QweG50UkpaRU9iTEpNVXJmM0E0enFJUDYwRTkyOXZQT0c0WXM3SUJFbTdQeXN3dHlnRFBNdUxrcEtIWllpLW0wSmZkODdvZW81aWxNQQ?oc=5",
           "published": "Tue, 08 Dec 2026 05:22:02 GMT",
-          "retrieved_at": "2026-12-15T08:22:30.477047+00:00",
-          "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
-          "is_primary_regulatory_evidence": false
-        },
-        {
-          "source": "Google News RSS India (company-filtered headline)",
-          "title": "ICICI Bank (NSEI:ICICIBANK) Stock Forecast & Analyst Predictions - Simply Wall St",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeHNnTVJKMndzb19YZUFPNlRKNTNUblBKUjEwUnhtQkJwRVZ3TE5Jd3Jwc3Mxd2Y5UURxNjd5R1pSdzR5Tzh1b0QwR0dNTUpUWk01ZHAxRXlLbHUxdjFfQnlTbjQyT2VGa2dmTjNKZkxOUlI3dXR6VVBWNTFhYW11WGJR?oc=5",
-          "published": "Thu, 10 Dec 2026 08:00:00 GMT",
-          "retrieved_at": "2026-12-15T08:22:30.477068+00:00",
+          "retrieved_at": "2026-12-16T04:58:22.387198+00:00",
           "summary": "Headline discovery only; article content and claim unverified; never treated as primary regulatory evidence",
           "is_primary_regulatory_evidence": false
         }
@@ -1955,10 +2047,28 @@
         "filings": [
           {
             "source": "Official BSE Corporate Filing (Corporate Announcement / Filing (SEBI LODR Reg 30))",
+            "title": "ICICI Bank Ltd \u2014 Announcement under Regulation 30 (LODR)-Credit Rating",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f71505ff-2016-4e86-acd6-5a78d1d03a54.pdf",
+            "published": "2026-12-15T21:32:47.75",
+            "retrieved_at": "2026-12-16T04:58:22.936304+00:00",
+            "summary": "Verified company-specific official BSE PDF filing | NSE: ICICIBANK | BSE Scrip: 532174 | ISIN: INE090A01021",
+            "is_primary_regulatory_evidence": true
+          },
+          {
+            "source": "Official BSE Corporate Filing (Corporate Announcement / Filing (SEBI LODR Reg 30))",
+            "title": "ICICI Bank Ltd \u2014 Announcement under Regulation 30 (LODR)-Credit Rating",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/34686a4a-1450-44bb-981e-9b326c5ec7eb.pdf",
+            "published": "2026-12-15T20:39:23.513",
+            "retrieved_at": "2026-12-16T04:58:22.936343+00:00",
+            "summary": "Verified company-specific official BSE PDF filing | NSE: ICICIBANK | BSE Scrip: 532174 | ISIN: INE090A01021",
+            "is_primary_regulatory_evidence": true
+          },
+          {
+            "source": "Official BSE Corporate Filing (Corporate Announcement / Filing (SEBI LODR Reg 30))",
             "title": "ICICI Bank Ltd \u2014 Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
             "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/dd101108-8d1c-4aa8-9343-8be5241ba8df.pdf",
             "published": "2026-12-15T10:29:30.693",
-            "retrieved_at": "2026-12-15T08:22:32.072957+00:00",
+            "retrieved_at": "2026-12-16T04:58:22.936367+00:00",
             "summary": "Verified company-specific official BSE PDF filing | NSE: ICICIBANK | BSE Scrip: 532174 | ISIN: INE090A01021",
             "is_primary_regulatory_evidence": true
           },
@@ -1967,7 +2077,7 @@
             "title": "ICICI Bank Ltd \u2014 Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
             "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f97b5bec-4bf0-44fe-a941-722f16156e56.pdf",
             "published": "2026-12-11T10:48:10.073",
-            "retrieved_at": "2026-12-15T08:22:32.073025+00:00",
+            "retrieved_at": "2026-12-16T04:58:22.936386+00:00",
             "summary": "Verified company-specific official BSE PDF filing | NSE: ICICIBANK | BSE Scrip: 532174 | ISIN: INE090A01021",
             "is_primary_regulatory_evidence": true
           },
@@ -1976,7 +2086,7 @@
             "title": "ICICI Bank Ltd \u2014 Disclosure Under Regulation 30 Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015",
             "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/32af1bf4-c288-4a73-993e-afc0febb1d25.pdf",
             "published": "2026-12-10T18:46:16.23",
-            "retrieved_at": "2026-12-15T08:22:32.073120+00:00",
+            "retrieved_at": "2026-12-16T04:58:22.936405+00:00",
             "summary": "Verified company-specific official BSE PDF filing | NSE: ICICIBANK | BSE Scrip: 532174 | ISIN: INE090A01021",
             "is_primary_regulatory_evidence": true
           },
@@ -1985,25 +2095,7 @@
             "title": "ICICI Bank Ltd \u2014 Disclosure Under Regulation 30 Read With Para A Of Schedule III And Regulation 46(2) Of The Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015",
             "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/56518bdb-da2c-4b4c-829d-20172368a8f2.pdf",
             "published": "2026-12-09T15:29:46.667",
-            "retrieved_at": "2026-12-15T08:22:32.073158+00:00",
-            "summary": "Verified company-specific official BSE PDF filing | NSE: ICICIBANK | BSE Scrip: 532174 | ISIN: INE090A01021",
-            "is_primary_regulatory_evidence": true
-          },
-          {
-            "source": "Official BSE Corporate Filing (Corporate Announcement / Filing (SEBI LODR Reg 30))",
-            "title": "ICICI Bank Ltd \u2014 Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
-            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1519add6-6abd-4506-b851-eb1cc6eeaaee.pdf",
-            "published": "2026-12-08T10:53:40.847",
-            "retrieved_at": "2026-12-15T08:22:32.073189+00:00",
-            "summary": "Verified company-specific official BSE PDF filing | NSE: ICICIBANK | BSE Scrip: 532174 | ISIN: INE090A01021",
-            "is_primary_regulatory_evidence": true
-          },
-          {
-            "source": "Official BSE Corporate Filing (Corporate Announcement / Filing (SEBI LODR Reg 30))",
-            "title": "ICICI Bank Ltd \u2014 Newspaper Advertisement - Special Window For Transfer And Dematerialisation Of Physical Securities",
-            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e7a991c3-b0df-416d-918b-641e2a96ed97.pdf",
-            "published": "2026-12-04T15:47:05.443",
-            "retrieved_at": "2026-12-15T08:22:32.073221+00:00",
+            "retrieved_at": "2026-12-16T04:58:22.936424+00:00",
             "summary": "Verified company-specific official BSE PDF filing | NSE: ICICIBANK | BSE Scrip: 532174 | ISIN: INE090A01021",
             "is_primary_regulatory_evidence": true
           }
@@ -2014,7 +2106,7 @@
             "title": "ICICI Bank Q2 net rises 20% to \u20b914,843 crore as provisions fall - Business Standard",
             "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSGZSWjZ4MmxMcV9NSkJ2OFZzdGljblo1dno5eU55NmhCTWJLaDl5Tlk5clc1ai1aY3RaNGFTVE1JRktSbURKUDlQeExfSGM0bWwxSzJUS3l5eG1oVlQwcGZDZXdZVTk3T0RueVR5NnpTOU41eUtzNEsxOWR3RWNlSXN1QmlDZGJPMUNzRUFXYnBVTUxuYS15M1dCN1RtOVhPdVFYaTY0Zi1sOFcybmNubXFuc25hanlqNVR0Z044UHY3S2F0WTJzUm9wQUh1Ny1EZEdNcExyODVpQjdjaVHSAeMBQVVfeXFMTnAzNHB3aEs3NWdzSjV1cTVtVVczNGpKT1hwZjZldmhnN21pZU9VcF90Vk9uVWlmUmZBcjVKYlVRZ21CUW5XdmJsRlEwOUJidjR1UW9EZ2Zqa3JNcDdWVDN2dVlwMkRRUF9CeFNyUUJ1eTAtUTA1a3FjdUFCLWs4Z2xTbUtzNTVMTWJ4Nm1qai1ZY0lhb3B6bm56VGNaWl83S2wwVlhMSkNwUktzamxucy1URzZuN1FBM1B1bDNtN1dNY1VkNFpTYTFWMFZiRlhXcWJPdWRSUzhDbEJqSzNHc2xObEk?oc=5",
             "published": "Sat, 17 Oct 2026 07:00:00 GMT",
-            "retrieved_at": "2026-12-15T08:22:32.447222+00:00",
+            "retrieved_at": "2026-12-16T04:58:23.394029+00:00",
             "summary": "Company-specific secondary mention (ICICI Bank Limited); not an official BSE/NSE filing document.",
             "is_primary_regulatory_evidence": false
           },
@@ -2023,7 +2115,7 @@
             "title": "ICICI Bank Q2 results: Net profit rises 20% to Rs 14,843 crore, beats estimates; NII up 18% - Moneycontrol.com",
             "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRDNXN25vSzcwbDFuTUQyZXJ2Q05Bby1Pc19ESHYyaFFyZWMwYUU1QlltZnNDTmNtSUhwQUxWczZOZUdNakhaQUxVSjRYeHNEMFJKeDMydlFYV1AyOE5INmtpeldCQXRpSWZRYkFfUWpLcmxPVHgwd1h3b25kUWowOVlWSmdldG92Wi1EZjI0ZFRNbWtyTkpheThleHlJVGZCWUJRRVYyalhQQ0xILU9pVldiLUt4Z1hHQkNkMWpFMXRMMEJhamJ2MUVxYjNCdkNmYlp5WXJFNW5JdHpSQWdzR2lNQVdYWXfSAewBQVVfeXFMTkJ2ekVwUkZGUFFHTUxpdy1IVDBZay00ZEJ0UVZDb01qd3FZNmNzVXFscG9uZEV0bXhmRjRhamFKWXIwLWVLM0NIb0N5dGhJczMwZWJIUTh1Z3V1TkFGVVNUdEpnbmE0TTlzejRDeWRWT1J5SHB3Q2dPcXpuM1o5SVNTNWZLeVd4UGNMWktqT2h6dWpGaElMOVE1Y3A5X3A4dXFIekZmOUlhZVhNSFNWWXM4eE8teWN5LURSZTZSZW4yUHZLYmxwcjBaUjFvUkxJVjFNNDljNVRNTEVhY3hwVGM1NG9OSFRWVkI2VEI?oc=5",
             "published": "Sat, 17 Oct 2026 07:00:00 GMT",
-            "retrieved_at": "2026-12-15T08:22:32.447324+00:00",
+            "retrieved_at": "2026-12-16T04:58:23.394087+00:00",
             "summary": "Company-specific secondary mention (ICICI Bank Limited); not an official BSE/NSE filing document.",
             "is_primary_regulatory_evidence": false
           },
@@ -2032,7 +2124,7 @@
             "title": "Top banking share to buy after Q2 results 2026? HDFC Bank vs Axis Bank vs ICICI Bank vs Yes Bank vs IDBI Bank - Details - Livemint",
             "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPYkgxd0FIbnRhVnhQT2NqQ2QzMmdUcjl1c1pRbUZMd3UzR0dub25HM3g5aDFDbk9pR21uYzFOdjYzekVMbTlGdUJscHRYdG85QTRKZktXdkxhZkd2OC1LYkJKbnVGejR3ekUwSkZDRDc0Rm1RSk1BX2xnYWppajRsR1diNXBmUVZpVGNrTWpLNFJKbjY1NW10RFJFVHk1V0pibVZpSzJqNDQwUEdhazdHYVNTNko4aHBLTmo3OHNLTDJBYVlvTFBWTnRRdTJydEtyNXdETG9HcU1faU5fYUR1TGYxekw3cW9aNVh5b0ZYU3ZxT3hQWFAzZThQVW92SlhQWXRBUkJ3MmFYc3Mxd0VSZkV6NHk?oc=5",
             "published": "Tue, 20 Oct 2026 07:00:00 GMT",
-            "retrieved_at": "2026-12-15T08:22:32.447352+00:00",
+            "retrieved_at": "2026-12-16T04:58:23.394107+00:00",
             "summary": "Company-specific secondary mention (ICICI Bank Limited); not an official BSE/NSE filing document.",
             "is_primary_regulatory_evidence": false
           },
@@ -2041,7 +2133,7 @@
             "title": "Top banking share to buy after Q2 results 2026? HDFC Bank vs Axis Bank vs ICICI Bank vs Yes Bank vs IDBI Bank - Details - TradingView",
             "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQSnJDYmV0UmoxZDZKVzVCYXdtUzltY0hDSVNpWjVHUldKV0w0S09fa0Y1SjU4U3JKdlNqS21BTURWRHM5ektDbW5PUkh0Q1l1b25JVVdjRFJrdTN1UVdGM0hzTWRPX1V4WFhoWFNGMFZYTjY4Uk5iOW9rLUtFNWlabERXcE5xNGpzMlMwV01tU0IyYlNBWUVNdGJqX2FzTEhsakx4ZkNVajlrR0VWWlRBOXNYSWZiUkE0R2pTYl9mYnZ6dThwek9FSzdBUHFQV09kNmhPeXJSQlBUOG9KSHNwc3pIcFoxSlVnVmpBMWFtekFSVWx3ZDFqQ1lJUGZFelBocmNn?oc=5",
             "published": "Tue, 20 Oct 2026 07:00:00 GMT",
-            "retrieved_at": "2026-12-15T08:22:32.447375+00:00",
+            "retrieved_at": "2026-12-16T04:58:23.394126+00:00",
             "summary": "Company-specific secondary mention (ICICI Bank Limited); not an official BSE/NSE filing document.",
             "is_primary_regulatory_evidence": false
           },
@@ -2050,16 +2142,16 @@
             "title": "ICICI Bank, HDFC Bank & Axis Bank: My Post Results Trading Playbook - Investing.com India",
             "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWEFFekxKbmlMRWpvVTZnTFRQaVRzTzZSc0tNTzl4Zm1hWHNsREM2ZllwanVwQklGQVpBMWFHTnpDM0g1RkZtamc2Yl8yc3dYbDR5Njh6Tl9xZXFIUy1SdzNxVDhnQmVpTjV5UHBMTU1yZjlTQl9KWUhXc1lsVlNJU21TR25SaGFDWUJ5UnAtbS1JV3RPTElaQURncU9fTlpKOWVJWGJ3Vy1WUmZJ?oc=5",
             "published": "Sun, 18 Oct 2026 07:00:00 GMT",
-            "retrieved_at": "2026-12-15T08:22:32.447400+00:00",
+            "retrieved_at": "2026-12-16T04:58:23.394143+00:00",
             "summary": "Company-specific secondary mention (ICICI Bank Limited); not an official BSE/NSE filing document.",
             "is_primary_regulatory_evidence": false
           },
           {
             "source": "Secondary Disclosure Mention (Quarterly Financial Results (SEBI LODR Reg 33) \u2014 unverified news source)",
-            "title": "ICICI Bank Q2 net profit jumps 22% to Rs 16,333 crore - Deccan Herald",
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUXpza1hwWjhGS29KMjVORzJjZHVwdHdhMEdLVDJURU9RT0ZDWTRHTFdZTkJRT1BBTDFCZHRoMGl1ZGpFNGRraElFWTBIVUxCZkdRb09zRTV5LTJTdGVublMwcG5VMEtQTXBUT1JnRU0tTzZoSUI3dVo1bzliLTBlRVlZUGxlMnRxZ0diN0xRdnBsNk9FUmVCckpmWnB5VGRKN0t6bFZLdFg0UDA?oc=5",
+            "title": "ICICI Bank Q2FY27 Preview: NII, PAT seen up 21% YoY - Multibagg AI",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQXRVRzRrN0tNb21FTWRKaUhCc2QwMmVkZWJTQVdqVkxDc2xybVVWQnAtQ1lHQXlaNEFYUXdkT202ZGVDUkp6SnBtZG82ZzhwTlpWcEVSUEtxOFl1ZFpQUWc1YjNRWEVQcXU0OE51MHBzTWphUHRFR2taT1Y2MjFrX1UxQ21nM3lNVDl2VjR5MF9DUm9UcXgwak1rTnZ3VjZkM0JTWUczTkJWUQ?oc=5",
             "published": "Sat, 17 Oct 2026 07:00:00 GMT",
-            "retrieved_at": "2026-12-15T08:22:32.447427+00:00",
+            "retrieved_at": "2026-12-16T04:58:23.394159+00:00",
             "summary": "Company-specific secondary mention (ICICI Bank Limited); not an official BSE/NSE filing document.",
             "is_primary_regulatory_evidence": false
           }
@@ -2094,21 +2186,21 @@
         "price_basis": "UNADJUSTED_DAILY_OHLCV (Alpha Vantage TIME_SERIES_DAILY)",
         "ohlcv_verified": true,
         "latest_ohlcv": {
-          "open": 1679.9,
-          "high": 1683.75,
-          "low": 1663.85,
-          "close": 1678.6,
-          "volume": 107838
+          "open": 1688.7,
+          "high": 1688.7,
+          "low": 1656.5,
+          "close": 1668.2,
+          "volume": 198511
         },
-        "as_of": "2026-12-14",
-        "close": 1678.6,
-        "ma20": 1635.78,
-        "ma50": 1500.993,
-        "return20_pct": 5.972,
-        "volatility_pct": 27.89,
+        "as_of": "2026-12-15",
+        "close": 1668.2,
+        "ma20": 1640.02,
+        "ma50": 1507.907,
+        "return20_pct": 5.356,
+        "volatility_pct": 27.97,
         "trend": "POSITIVE",
         "source_url": "https://www.alphavantage.co/documentation/",
-        "retrieved_at": "2026-12-15T08:22:30.140755+00:00",
+        "retrieved_at": "2026-12-16T04:58:21.988347+00:00",
         "is_realtime": false
       },
       "quality": "PARTIAL_EVIDENCE",
@@ -2121,14 +2213,26 @@
         "reason": "Primary official exchange filings and verified company-specific IND-AS financial metrics not both present; companies are never ranked on portal URLs or news headlines alone",
         "market": "IN",
         "currency": "INR",
-        "as_of": "2026-12-14",
+        "as_of": "2026-12-15",
         "evidence_count": 10,
         "evidence_citations": [
           {
             "type": "market_data",
             "title": "Alpha Vantage Daily OHLCV Close (ICICIBANK.BSE)",
-            "as_of": "2026-12-14",
+            "as_of": "2026-12-15",
             "url": "https://www.alphavantage.co/documentation/"
+          },
+          {
+            "type": "regulatory_filing",
+            "title": "ICICI Bank Ltd \u2014 Announcement under Regulation 30 (LODR)-Credit Rating",
+            "as_of": "2026-12-15T21:32:47.75",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f71505ff-2016-4e86-acd6-5a78d1d03a54.pdf"
+          },
+          {
+            "type": "regulatory_filing",
+            "title": "ICICI Bank Ltd \u2014 Announcement under Regulation 30 (LODR)-Credit Rating",
+            "as_of": "2026-12-15T20:39:23.513",
+            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/34686a4a-1450-44bb-981e-9b326c5ec7eb.pdf"
           },
           {
             "type": "regulatory_filing",
@@ -2141,18 +2245,6 @@
             "title": "ICICI Bank Ltd \u2014 Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
             "as_of": "2026-12-11T10:48:10.073",
             "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f97b5bec-4bf0-44fe-a941-722f16156e56.pdf"
-          },
-          {
-            "type": "regulatory_filing",
-            "title": "ICICI Bank Ltd \u2014 Disclosure Under Regulation 30 Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015",
-            "as_of": "2026-12-10T18:46:16.23",
-            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/32af1bf4-c288-4a73-993e-afc0febb1d25.pdf"
-          },
-          {
-            "type": "regulatory_filing",
-            "title": "ICICI Bank Ltd \u2014 Disclosure Under Regulation 30 Read With Para A Of Schedule III And Regulation 46(2) Of The Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015",
-            "as_of": "2026-12-09T15:29:46.667",
-            "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/56518bdb-da2c-4b4c-829d-20172368a8f2.pdf"
           },
           {
             "type": "secondary_disclosure_mention",
@@ -2168,15 +2260,15 @@
           },
           {
             "type": "headline_discovery",
-            "title": "ICICI Bank Share Price Today, ICICI Bank Stock Price Live NSE/BSE Updates - The Economic Times",
-            "as_of": "Thu, 10 Dec 2026 20:30:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQX203dWxrZzRtNEZVQVFkRUVXMVdIblBYdzRjQmw5em14S3g4MVlqQkZreTRzdUtfR2oxdEplVnQ3dW1WSWl3bjNPeG5EWVhwU3dBanNmT2RReDRoRWZnRkdOamNfdTdDMUJaYmFreW0tUEduS1NmRjFUX1dyelVSbXd5bw?oc=5"
+            "title": "ICICI Bank Share Price, ICICI Bank Stock Price, ICICI Bank Ltd. Stock Price, Share Price, Live BSE/NSE, ICICI Bank Ltd. Bids Offers. Buy/Sell ICICI Bank Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes - Moneycontrol.com",
+            "as_of": "Tue, 15 Dec 2026 23:33:47 GMT",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbTJJNG9Cdm9JcGMySjJpMnQ3dm1hTVd1STMwLWtUeUVVa3JiV1ZFQmM0dl9icDFodUZFT1diUm9WU2JDb1BDYVVBS3IwNjlhRjVlWnVoandKaG00UEFXc1J1TGd6Q3ZFRDNyRzdvSGV0NFZWbFo0S193SmJGN2liQXk4OHloQ1dFUmhkZUR4eFY?oc=5"
           },
           {
             "type": "headline_discovery",
-            "title": "ICICI Bank Limited (IBN) stock price, news, quote and history - Yahoo Finance Australia",
-            "as_of": "Wed, 09 Dec 2026 23:31:09 GMT",
-            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBycjJoaWZYcFpPNENJMTcwWG5ieml6eFJWaThPdjJJWFZkenFTaFJ5Y3RlbVl5aEVGcFd4WjRjUF95NVlIX2FqZndjd2c4SHVx?oc=5"
+            "title": "ICICI Bank Limited (ICICIBANK.BO) stock price, news, quote and history - Yahoo Finance UK",
+            "as_of": "Thu, 10 Dec 2026 13:27:21 GMT",
+            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5OaFFreDdDOTVvUEpkNl9JV3I2YjVRUkZRbE5PcWI4YjVUSE5yaEJIbkJ2bVlrWGUxSktTbTNKTkw3TVBSOFJpM3dtWlJYRFZKeGs1Vnh4b2VfYk1o?oc=5"
           },
           {
             "type": "headline_discovery",
@@ -2199,19 +2291,19 @@
       "pillars": {
         "technical": {
           "status": "VERIFIED_HISTORICAL_OHLCV",
-          "as_of": "2026-12-14",
+          "as_of": "2026-12-15",
           "currency": "INR",
-          "close_formatted": "INR \u20b91,678.60",
-          "ma20_formatted": "INR \u20b91,635.78",
-          "ma50_formatted": "INR \u20b91,500.99",
-          "return20_pct": 5.972,
+          "close_formatted": "INR \u20b91,668.20",
+          "ma20_formatted": "INR \u20b91,640.02",
+          "ma50_formatted": "INR \u20b91,507.91",
+          "return20_pct": 5.356,
           "trend": "POSITIVE",
           "latest_ohlcv": {
-            "open": 1679.9,
-            "high": 1683.75,
-            "low": 1663.85,
-            "close": 1678.6,
-            "volume": 107838
+            "open": 1688.7,
+            "high": 1688.7,
+            "low": 1656.5,
+            "close": 1668.2,
+            "volume": 198511
           }
         },
         "fundamental": {
@@ -2236,11 +2328,11 @@
         "sentiment": {
           "status": "HEADLINE_DISCOVERY_ONLY",
           "headlines_count": 6,
-          "latest_published": "Thu, 10 Dec 2026 20:30:00 GMT",
+          "latest_published": "Tue, 15 Dec 2026 23:33:47 GMT",
           "note": "Company-filtered RSS headlines indicate topic activity only; article claims are unverified and never used alone to rank stocks."
         },
         "risk": {
-          "annualized_volatility_20d_pct": 27.89,
+          "annualized_volatility_20d_pct": 27.97,
           "data_quality_tier": "PARTIAL_EVIDENCE",
           "research_outcome": "PARTIAL",
           "uncertainties": [
@@ -2251,19 +2343,19 @@
       "five_pillar_summary": {
         "technical": {
           "status": "VERIFIED_HISTORICAL_OHLCV",
-          "as_of": "2026-12-14",
+          "as_of": "2026-12-15",
           "currency": "INR",
-          "close_formatted": "INR \u20b91,678.60",
-          "ma20_formatted": "INR \u20b91,635.78",
-          "ma50_formatted": "INR \u20b91,500.99",
-          "return20_pct": 5.972,
+          "close_formatted": "INR \u20b91,668.20",
+          "ma20_formatted": "INR \u20b91,640.02",
+          "ma50_formatted": "INR \u20b91,507.91",
+          "return20_pct": 5.356,
           "trend": "POSITIVE",
           "latest_ohlcv": {
-            "open": 1679.9,
-            "high": 1683.75,
-            "low": 1663.85,
-            "close": 1678.6,
-            "volume": 107838
+            "open": 1688.7,
+            "high": 1688.7,
+            "low": 1656.5,
+            "close": 1668.2,
+            "volume": 198511
           }
         },
         "fundamental": {
@@ -2288,11 +2380,11 @@
         "sentiment": {
           "status": "HEADLINE_DISCOVERY_ONLY",
           "headlines_count": 6,
-          "latest_published": "Thu, 10 Dec 2026 20:30:00 GMT",
+          "latest_published": "Tue, 15 Dec 2026 23:33:47 GMT",
           "note": "Company-filtered RSS headlines indicate topic activity only; article claims are unverified and never used alone to rank stocks."
         },
         "risk": {
-          "annualized_volatility_20d_pct": 27.89,
+          "annualized_volatility_20d_pct": 27.97,
           "data_quality_tier": "PARTIAL_EVIDENCE",
           "research_outcome": "PARTIAL",
           "uncertainties": [
@@ -2300,11 +2392,11 @@
           ]
         }
       },
-      "finished_at": "2026-12-15T08:22:32.448213+00:00"
+      "finished_at": "2026-12-16T04:58:23.394637+00:00"
     }
   ],
   "status": "PARTIAL",
-  "finished_at": "2026-12-15T08:22:32.450912+00:00",
+  "finished_at": "2026-12-16T04:58:23.430705+00:00",
   "outcome_counts": {
     "COMPLETE": 0,
     "PARTIAL": 5,
