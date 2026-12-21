@@ -1,11 +1,11 @@
 # Autonomous Equity Research Report — Market: ALL
 
-- **Mission ID:** `GLOBAL-20261219T013336Z`
+- **Mission ID:** `GLOBAL-20261221T200639Z`
 - **Overall Mission Status:** `PARTIAL`
 - **Market Session Date:** `unknown`
 - **Native Currency:** `USD / INR`
-- **Started (UTC):** `2026-12-18T16:38:52.034569+00:00`
-- **Completed (UTC):** `2026-12-19T01:33:36.764936+00:00`
+- **Started (UTC):** `2026-12-19T01:33:21.166251+00:00`
+- **Completed (UTC):** `2026-12-21T20:06:39.845665+00:00`
 - **Policy:** historical and public sources; native currencies preserved (USD/INR); no trading
 
 ## Research Outcome Breakdown (COMPLETE vs. PARTIAL vs. FAILED)
@@ -115,12 +115,12 @@
   - [S&P 500 Today: What Investors Need to Know at the Stock Market’s Open - 24/7 Wall St.](https://news.google.com/rss/articles/CBMirwFBVV95cUxQM19qVWdGRnFZSG9JU01PYmRtOGluLWZBNEFTNTZRWWNOX1hfVy1fNmpWc1hOdmx5YmF1Y0FlUXN6WkpCcGF3THRjNXpVeTJ1c1d4Q1JKcGx1S2EwWUFnbFI4bVlYRm9qbF91ZEltaEZfaHJjLTNOeWIzcDItbk1yWEFyVm9IRjduMXFEbmcydzdSMmdWU2dId0hScHJDV0p5dUFfNWljRjhIeExoZm5B?oc=5) (as of `Fri, 18 Dec 2026 15:09:00 GMT`)
 
 ## [IN] RELIANCE (Reliance Industries Limited) — Outcome: `PARTIAL` | Ranking: `INSUFFICIENT_EVIDENCE`
-- **Evidence Tier:** `PARTIAL_EVIDENCE` | **As-Of Date:** `2026-12-17` | **Currency:** `INR`
+- **Evidence Tier:** `PARTIAL_EVIDENCE` | **As-Of Date:** `unavailable` | **Currency:** `INR`
 - **Signal Rationale:** Primary official exchange filings and verified company-specific IND-AS financial metrics not both present; companies are never ranked on portal URLs or news headlines alone
 - **Uncertainty Disclosure:** Incomplete primary financial evidence: verified official filing documents and company-specific accounting metrics are required before issuing a research ranking.
-- **Technical Summary (INR — `UNADJUSTED_DAILY_OHLCV (Alpha Vantage TIME_SERIES_DAILY)`):** Close INR ₹1,243.80 | MA20 INR ₹1,330.51 | MA50 INR ₹1,278.81 | 20D Return -8.678% | 20D Ann. Vol 20.07% | Trend: `MIXED`
+- **Technical Summary (INR):** Status `RATE_LIMITED` (no prices fabricated)
 - **Missing / Unverified Data:**
-  - Company-specific official BSE/NSE PDF or XBRL regulatory filing documents (SEBI LODR Reg 30/33/34).
+  - Verified historical daily OHLCV market data (status: RATE_LIMITED).
   - Verified company-specific IND-AS numerical accounting metrics in INR parsed from official exchange filings.
 - **Unsupported Conclusions (Explicitly Withheld):**
   - Valuation multiples (P/E, P/B, EV/EBITDA) and intrinsic value price targets (not computed without verified diluted share counts and period-aligned earnings).
@@ -128,17 +128,19 @@
   - Treating general news headlines or secondary media articles as primary regulatory evidence.
   - Directional research priority ranking (INVESTIGATE / WATCH / CAUTION) — withheld until primary filings, official financial metrics, and consistent market data are all verified.
 - **Verified Citations:**
-  - [Alpha Vantage Daily OHLCV Close (RELIANCE.BSE)](https://www.alphavantage.co/documentation/) (as of `2026-12-17`)
-  - [Reliance Industries Limited (RELIANCE.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiW0FVX3lxTE05cTlPZzV1eU5MeDQ3eW1UaXJrYkVIUlZ4MkJ6NHluLXR0WHhKTEo2Z0h3cmp6WEZSQTJaQVRfWEN3MGVQbzk2VzU0dHFOZVJPTXpzNUM4MDhYa28?oc=5) (as of `Thu, 17 Dec 2026 11:35:09 GMT`)
-  - [Reliance Industries Stock in Focus as Company Enters Venezuela Oil Production With ONGC Videsh and Repsol - Kotak Neo](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVVhDQmVZTFh4TEl6SVlKRWctZ3ZqbENQdDNoaHIzdUxTS3NoVkZwZEVibE9ZU05SNXlPV05SY091MTBhZlZOci1zOUl0cWI1X05YZzVxS040NVU4cE5LVGctYmE4c2pxZFk0UVRRUFM3VERhVV84eFQ5bWQ2LXJRaWxtTnluMXRNUm5vYXZmV2dYSGlwVE9KcExmWWN5QmpLNjdZYlE2c3pMMklUU2F1TEVxUnE5SDh6LWx5a201NFU2RGhDb0RIalpVYmM1ZWpvcVp6ajJwQVVuZVU?oc=5) (as of `Thu, 17 Dec 2026 06:59:14 GMT`)
-  - [Reliance Industries stock rating: Goldman eyes 32% rally as O2C, Jio earnings growth offset retail... - Moneycontrol.com](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQLW93NmR3ODNnSUthVnA0Zm1jMm5qMWdqa2RnbFJTT3diYmUwejZIT3NkT1FWWXhSX2dnYktmR09MV19Lc09hMW5weTJXeDZyZmRubllTWGIzYi1WVnJIQ0JVSDNIanVJVTF6SDBMS0lZcFRSQV9HdThTZ2tjR0FlN1d5ZGwzQmFod0xHa0s1Z0RtM1loMVpzUEVCa0hjamY2bERGbXhFc0UySGMteFBVZXAxWHQycy1nakdlODg1b3IzallQVThVZlpLNzc2a2ZHQ0VXQWdQVEhFMnY3ZlluQU55cGJTOHNBVVVWYTIySDgtRGZZUVl0SGRITGgzZ9IBgwJBVV95cUxOTG11MWxGUUJwLWxIMG5DekFYaVpaakViamRwZG53MS1OTEQ2cTZ2Q2VwM1hoc20zWXNtT3l6dk1LWjQyRlFpcmJzVXdWY2RRblFDXy1NZlBxb3lJd2hEWEhObG1EbUl3eVRhQjRSN0QxM0NtbVNBQVlYOG1lLUx6Tlp6aWY5SEpsbU1BWkxtRE1PTEtqb0MtREc5bjcwR1JTOFdEdEVMLXdkNy1xUnpQeVpxcGkyRzBUaHhzSExvcUxZYVpDc0ptd3c1d3ZDR2ZhQkc5c1R3bXNXRXZTZ0J1LThaOHhjeXF4VnYyS3FzRzJsbm5VSHlQa1MtTUhSc3pWZ3NV?oc=5) (as of `Mon, 07 Dec 2026 08:00:00 GMT`)
+  - [Reliance Industries Ltd — Disclosure Under Regulation 30 Of The Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015](https://www.bseindia.com/xml-data/corpfiling/AttachLive/9e009973-3373-472d-9c1f-3fda62fea5eb.pdf) (as of `2026-12-18T23:20:19.05`)
+  - [Reliance Industries Ltd — Media Release](https://www.bseindia.com/xml-data/corpfiling/AttachLive/d0a81007-1fa1-4de0-a5ef-205d5e79194f.pdf) (as of `2026-12-17T08:22:39.17`)
+  - [Reliance Industries Ltd — Announcement under Regulation 30 (LODR)-Press Release / Media Release](https://www.bseindia.com/xml-data/corpfiling/AttachLive/78a4ca53-4d20-4132-a0dc-3bd2bcae664e.pdf) (as of `2026-12-11T12:09:40.223`)
+  - [Reliance Industries Ltd — Update To Disclosure Dated March 4, 2025 On The KG D6 - Gas Migration Claims Against Reliance Industries Limited (RIL) By Government Of India (Goi)](https://www.bseindia.com/xml-data/corpfiling/AttachLive/6484253b-0cdd-4b16-9a52-2ae19f537b6e.pdf) (as of `2026-12-11T11:53:39.48`)
+  - [Reliance Industries Q2 Results Preview: 30 October Board Meeting To Review Earnings And Proposed Debt Fundraising Through NCDs - Kotak Neo](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRUhWMzA4NGRNUWxCUEhmZWRtTFp0SUo3dmY4V1lmcU9VaEJ4eVpnQWx0NExtSk9CSzJDNjZvOVFpbzdfVXBTMmNkRm9JX05NV1k2QkI0azBvUW4wR2FnV3pYa3daQXdSM010ZmFqOE04M3ZVQXdNQ2JNa1ctbVZNMHlqeDhTbWFwU1hNVFAwV1RMZ1p0ak9ZX2RR?oc=5) (as of `Tue, 27 Oct 2026 07:00:00 GMT`)
 
 ## [IN] TCS (Tata Consultancy Services Limited) — Outcome: `PARTIAL` | Ranking: `INSUFFICIENT_EVIDENCE`
-- **Evidence Tier:** `PARTIAL_EVIDENCE` | **As-Of Date:** `2026-12-17` | **Currency:** `INR`
+- **Evidence Tier:** `PARTIAL_EVIDENCE` | **As-Of Date:** `unavailable` | **Currency:** `INR`
 - **Signal Rationale:** Primary official exchange filings and verified company-specific IND-AS financial metrics not both present; companies are never ranked on portal URLs or news headlines alone
 - **Uncertainty Disclosure:** Incomplete primary financial evidence: verified official filing documents and company-specific accounting metrics are required before issuing a research ranking.
-- **Technical Summary (INR — `UNADJUSTED_DAILY_OHLCV (Alpha Vantage TIME_SERIES_DAILY)`):** Close INR ₹2,495.00 | MA20 INR ₹2,567.16 | MA50 INR ₹2,463.86 | 20D Return 4.823% | 20D Ann. Vol 38.09% | Trend: `MIXED`
+- **Technical Summary (INR):** Status `QUOTA_BLOCKED` (no prices fabricated)
 - **Missing / Unverified Data:**
+  - Verified historical daily OHLCV market data (status: QUOTA_BLOCKED).
   - Verified company-specific IND-AS numerical accounting metrics in INR parsed from official exchange filings.
 - **Unsupported Conclusions (Explicitly Withheld):**
   - Valuation multiples (P/E, P/B, EV/EBITDA) and intrinsic value price targets (not computed without verified diluted share counts and period-aligned earnings).
@@ -146,18 +148,19 @@
   - Treating general news headlines or secondary media articles as primary regulatory evidence.
   - Directional research priority ranking (INVESTIGATE / WATCH / CAUTION) — withheld until primary filings, official financial metrics, and consistent market data are all verified.
 - **Verified Citations:**
-  - [Alpha Vantage Daily OHLCV Close (TCS.BSE)](https://www.alphavantage.co/documentation/) (as of `2026-12-17`)
   - [Tata Consultancy Services Ltd — Press Release - MHADA And TCS To Shape Maharashtra'S Rental Housing Future With AI And Digital Technology](https://www.bseindia.com/xml-data/corpfiling/AttachLive/62409f6f-a4cf-43ac-9b44-6e0fd500c52c.pdf) (as of `2026-12-18T13:03:40.41`)
   - [Tata Consultancy Services Ltd — Press Release - TCS Study Finds 86% Of Manufacturers Using AI In Production See Margin Gains](https://www.bseindia.com/xml-data/corpfiling/AttachLive/1634d66f-abd3-4558-9218-cbca52171e3b.pdf) (as of `2026-12-16T11:31:52.72`)
   - [Tata Consultancy Services Ltd — Enterprise Cyber Resilience - TCS Pov](https://www.bseindia.com/xml-data/corpfiling/AttachLive/db933338-2d0d-4686-9de3-8933d5a65070.pdf) (as of `2026-12-14T18:14:41.137`)
   - [Tata Consultancy Services Ltd — Press Release - TCS Launches 10Th Gemini Experience Center Globally And First In UK&I And Europe To Help Accelerate Agentic AI Transformation](https://www.bseindia.com/xml-data/corpfiling/AttachLive/063b0181-a6ea-4891-ada1-20e0d812921b.pdf) (as of `2026-12-14T11:31:44.543`)
+  - [Tata Sons Board Meeting on November 30 Puts Tata Group Stocks in Focus; TCS, Tata Steel Gain Over 2% While Trent and Indian Hotels Decline - Kotak Neo](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTGRkSVdLZVFxb3dvcWlUM3Z3dEFrTXY4RlFTWVNvWmljbUFIMnB4Vm1sNjRLVDVtcGhWaHZGX2lUQnVqaTJSZk9NOXdSYTVMN3pBWE52ZTQ4b2xpUjhENDQwWHJHNDN6dHpfdjVaS01OazhjT0Y4U0ZzOWtnbTg2QWhneE1PUDVkcGlkTFYzVXBUeGx5T1VqQ2ZMMl9lLXZ3SFczTGhUSWZ6ajg1T2xpUFkyaVhhcDlYSXQybWxuaGtLdkd6Mk5kSGxkQW5DVkJCQy1lNGl4LXNTVHNCT19yTw?oc=5) (as of `Thu, 26 Nov 2026 08:00:00 GMT`)
 
 ## [IN] HDFCBANK (HDFC Bank Limited) — Outcome: `PARTIAL` | Ranking: `INSUFFICIENT_EVIDENCE`
-- **Evidence Tier:** `PARTIAL_EVIDENCE` | **As-Of Date:** `2026-12-17` | **Currency:** `INR`
+- **Evidence Tier:** `PARTIAL_EVIDENCE` | **As-Of Date:** `unavailable` | **Currency:** `INR`
 - **Signal Rationale:** Primary official exchange filings and verified company-specific IND-AS financial metrics not both present; companies are never ranked on portal URLs or news headlines alone
 - **Uncertainty Disclosure:** Incomplete primary financial evidence: verified official filing documents and company-specific accounting metrics are required before issuing a research ranking.
-- **Technical Summary (INR — `UNADJUSTED_DAILY_OHLCV (Alpha Vantage TIME_SERIES_DAILY)`):** Close INR ₹874.60 | MA20 INR ₹860.24 | MA50 INR ₹785.56 | 20D Return 8.283% | 20D Ann. Vol 25.7% | Trend: `POSITIVE`
+- **Technical Summary (INR):** Status `QUOTA_BLOCKED` (no prices fabricated)
 - **Missing / Unverified Data:**
+  - Verified historical daily OHLCV market data (status: QUOTA_BLOCKED).
   - Verified company-specific IND-AS numerical accounting metrics in INR parsed from official exchange filings.
 - **Unsupported Conclusions (Explicitly Withheld):**
   - Valuation multiples (P/E, P/B, EV/EBITDA) and intrinsic value price targets (not computed without verified diluted share counts and period-aligned earnings).
@@ -165,18 +168,19 @@
   - Treating general news headlines or secondary media articles as primary regulatory evidence.
   - Directional research priority ranking (INVESTIGATE / WATCH / CAUTION) — withheld until primary filings, official financial metrics, and consistent market data are all verified.
 - **Verified Citations:**
-  - [Alpha Vantage Daily OHLCV Close (HDFCBANK.BSE)](https://www.alphavantage.co/documentation/) (as of `2026-12-17`)
+  - [HDFC Bank Ltd — Board Meeting Intimation for Intimation Under Regulations 29 And 50 Of The SEBI (Listing Obligation & Disclosure Requirements) Regulations, 2015 And SEBI (Prohibition Of Insider Trading) Regulation, 2015](https://www.bseindia.com/xml-data/corpfiling/AttachLive/e0fab3ce-f364-4637-b120-8ce9ba682486.pdf) (as of `2026-12-21T16:51:28.37`)
   - [HDFC Bank Ltd — Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS](https://www.bseindia.com/xml-data/corpfiling/AttachLive/92de06fc-76e4-4cd1-834c-4d9f5a27477d.pdf) (as of `2026-12-17T14:16:58.067`)
   - [HDFC Bank Ltd — Intimation Of ESG Ratings Pursuant To Regulation 30 Of SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015](https://www.bseindia.com/xml-data/corpfiling/AttachLive/0874c7e4-431d-4726-a008-28f72cb6184f.pdf) (as of `2026-12-16T16:43:54.983`)
   - [HDFC Bank Ltd — Announcement under Regulation 30 (LODR)-Change in Directorate](https://www.bseindia.com/xml-data/corpfiling/AttachLive/cd719304-3f1f-455b-9976-63202256a92b.pdf) (as of `2026-12-15T17:43:35.223`)
-  - [HDFC Bank Ltd — Announcement under Regulation 30 (LODR)-Change in Management](https://www.bseindia.com/xml-data/corpfiling/AttachLive/84272419-aaf1-4ace-9e10-73bcf80d806d.pdf) (as of `2026-12-14T20:02:53.463`)
+  - [HDFC Bank Stock Price Slips as Senior Executive Rakesh Singh Resigns After 15 Years Amid Leadership Changes - Kotak Neo](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOemZocGxCUkJLNFNJWlNlejNNQTViOTNtSkkxMU9zXzFFaW1zOUZSWG5zRl9sQUFReC1KR2w2d01iTG0zTmVyUmZGaDR1VmxnWEZKRndhS3YxN0NxT3hESWo2Y05wVlhlbG1CTGktb3Fob1F2TmRGTGxVWVI0SktrNXRvaTZPUzEzUlN4c3IzWWxrN1dYbVl2LUdhRkk4X2Q2T1pjUlhtdW02aDNVdGJ6VE9vNDFaUGpqVldkTGptV3JhQXJqRV9QaDBUWFNBVDZzcnY3R0p0WHdMaFhmcVE?oc=5) (as of `Wed, 09 Dec 2026 08:00:00 GMT`)
 
 ## [IN] INFY (Infosys Limited) — Outcome: `PARTIAL` | Ranking: `INSUFFICIENT_EVIDENCE`
-- **Evidence Tier:** `PARTIAL_EVIDENCE` | **As-Of Date:** `2026-12-17` | **Currency:** `INR`
+- **Evidence Tier:** `PARTIAL_EVIDENCE` | **As-Of Date:** `unavailable` | **Currency:** `INR`
 - **Signal Rationale:** Primary official exchange filings and verified company-specific IND-AS financial metrics not both present; companies are never ranked on portal URLs or news headlines alone
 - **Uncertainty Disclosure:** Incomplete primary financial evidence: verified official filing documents and company-specific accounting metrics are required before issuing a research ranking.
-- **Technical Summary (INR — `UNADJUSTED_DAILY_OHLCV (Alpha Vantage TIME_SERIES_DAILY)`):** Close INR ₹1,097.80 | MA20 INR ₹1,165.19 | MA50 INR ₹1,138.13 | 20D Return -1.01% | 20D Ann. Vol 37.76% | Trend: `MIXED`
+- **Technical Summary (INR):** Status `QUOTA_BLOCKED` (no prices fabricated)
 - **Missing / Unverified Data:**
+  - Verified historical daily OHLCV market data (status: QUOTA_BLOCKED).
   - Verified company-specific IND-AS numerical accounting metrics in INR parsed from official exchange filings.
 - **Unsupported Conclusions (Explicitly Withheld):**
   - Valuation multiples (P/E, P/B, EV/EBITDA) and intrinsic value price targets (not computed without verified diluted share counts and period-aligned earnings).
@@ -184,18 +188,19 @@
   - Treating general news headlines or secondary media articles as primary regulatory evidence.
   - Directional research priority ranking (INVESTIGATE / WATCH / CAUTION) — withheld until primary filings, official financial metrics, and consistent market data are all verified.
 - **Verified Citations:**
-  - [Alpha Vantage Daily OHLCV Close (INFY.BSE)](https://www.alphavantage.co/documentation/) (as of `2026-12-17`)
   - [Infosys Ltd — Announcement under Regulation 30 (LODR)-Newspaper Publication](https://www.bseindia.com/xml-data/corpfiling/AttachLive/8ec1663e-d4b3-4053-b915-44b891cd30b0.pdf) (as of `2026-12-16T21:01:29.63`)
   - [Infosys Ltd — Board Meeting Intimation for Notice Of Board Meeting](https://www.bseindia.com/xml-data/corpfiling/AttachLive/e96e64cc-0af3-4598-9fef-ebc9670ac93c.pdf) (as of `2026-12-15T15:14:59.223`)
   - [Infosys Ltd — Infosys Recognized As A Leader In Infrastructure Outsourcing Services By Independent Research Firm](https://www.bseindia.com/xml-data/corpfiling/AttachLive/3dc81fdb-2ea6-4219-b001-cce710132936.pdf) (as of `2026-12-15T15:02:01.263`)
   - [Infosys Ltd — Announcement under Regulation 30 (LODR)-Newspaper Publication](https://www.bseindia.com/xml-data/corpfiling/AttachLive/4376ea70-9937-48b9-b646-49ae42383906.pdf) (as of `2026-12-11T20:32:50.223`)
+  - [India's Infosys falls after revenue growth view cut flags AI, competitive pressures - Reuters](https://news.google.com/rss/articles/CBMiugFBVV95cUxQWkVSX0U4bzJ0NS15dGRlUG96cGItNW5zNXZ0bF84bmRiNmJQOEdubGdlVkZUVnUzNDl1UFNvZHhZRVJZMXpzanBGRGtCQnRueTZKR3gweTdWYXlCWE4zOUZ1Q3RoUjBZaHpobVlNZHo5SXhzbTF1ZmpOODlnUWFJUER1TVp6Z1Jnc0QyemxOdEhOdzlyYndvVFNjelI2Rnpicm14U2pjSU1zM1ZFVWJOYU51NWctdnlJRnc?oc=5) (as of `Sun, 25 Oct 2026 07:00:00 GMT`)
 
 ## [IN] ICICIBANK (ICICI Bank Limited) — Outcome: `PARTIAL` | Ranking: `INSUFFICIENT_EVIDENCE`
-- **Evidence Tier:** `PARTIAL_EVIDENCE` | **As-Of Date:** `2026-12-17` | **Currency:** `INR`
+- **Evidence Tier:** `PARTIAL_EVIDENCE` | **As-Of Date:** `unavailable` | **Currency:** `INR`
 - **Signal Rationale:** Primary official exchange filings and verified company-specific IND-AS financial metrics not both present; companies are never ranked on portal URLs or news headlines alone
 - **Uncertainty Disclosure:** Incomplete primary financial evidence: verified official filing documents and company-specific accounting metrics are required before issuing a research ranking.
-- **Technical Summary (INR — `UNADJUSTED_DAILY_OHLCV (Alpha Vantage TIME_SERIES_DAILY)`):** Close INR ₹1,659.00 | MA20 INR ₹1,644.72 | MA50 INR ₹1,521.00 | 20D Return 3.687% | 20D Ann. Vol 29.62% | Trend: `POSITIVE`
+- **Technical Summary (INR):** Status `QUOTA_BLOCKED` (no prices fabricated)
 - **Missing / Unverified Data:**
+  - Verified historical daily OHLCV market data (status: QUOTA_BLOCKED).
   - Verified company-specific IND-AS numerical accounting metrics in INR parsed from official exchange filings.
 - **Unsupported Conclusions (Explicitly Withheld):**
   - Valuation multiples (P/E, P/B, EV/EBITDA) and intrinsic value price targets (not computed without verified diluted share counts and period-aligned earnings).
@@ -203,9 +208,9 @@
   - Treating general news headlines or secondary media articles as primary regulatory evidence.
   - Directional research priority ranking (INVESTIGATE / WATCH / CAUTION) — withheld until primary filings, official financial metrics, and consistent market data are all verified.
 - **Verified Citations:**
-  - [Alpha Vantage Daily OHLCV Close (ICICIBANK.BSE)](https://www.alphavantage.co/documentation/) (as of `2026-12-17`)
   - [ICICI Bank Ltd — Filing Of Semi-Annual Report With Director Of Kanto Regional Finance Bureau](https://www.bseindia.com/xml-data/corpfiling/AttachLive/0b07a4ba-827d-4711-b425-588b437fd2fa.pdf) (as of `2026-12-18T17:43:19.68`)
   - [ICICI Bank Ltd — Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS](https://www.bseindia.com/xml-data/corpfiling/AttachLive/dabbb60e-b6af-457d-aa1d-a5715f710f63.pdf) (as of `2026-12-18T10:54:06.64`)
   - [ICICI Bank Ltd — Disclosure Under Regulation 30 Of The Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015](https://www.bseindia.com/xml-data/corpfiling/AttachLive/c38177f0-c55f-452f-a5cc-b56502a001cf.pdf) (as of `2026-12-17T22:30:19.32`)
   - [ICICI Bank Ltd — Disclosure Under Regulation 30 Of The SEBI (Listing Obligations
 And Disclosure Requirements) Regulations, 2015 (SEBI Listing Regulations)](https://www.bseindia.com/xml-data/corpfiling/AttachLive/d0fa24be-248f-4fad-ac9f-3ee484ed2f48.pdf) (as of `2026-12-17T15:33:07.797`)
+  - [SC asks HDFC, ICICI bank to grant prosecution sanction in subvention fraud - Business Standard](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPaUJhczJKa1FZbkY0a1NlVzlPd1lGVDFSTVJBeEM3TmpZbDNZSnJ4clJmNjN0WFRyTXVMdUtEZjEzUmtSR0g5b3hFQmRkSnBPUjgyMVhXcUctNVFQWHJ5SG50eGtQOWVCMDBBTVpibjMtaWhkQVYzZ2VrN0UzdUlCYTMwekpkOUlaLUxUakZXU0pOZlZVX04tdG1LWEM4a3dKRGJTUnRmSWdSNUQyVUpKeU5CV0dEa3hxdGJqWWlydmhERVpYQTRDc0xsdnM5emhyT2dKZm53YzFOYlV6RHo1dVNncEd4b1k2d1Rv0gHwAUFVX3lxTFBGTUQ1aFBSMXJSNWt0R3hhbXRJa3pHRlhEY3JqX1kwSHpSM21yNHZjVnBPeTdlVTlTaVB4QTFZTUh1ZVdZR1ZqZk9QZWNkMi01TTVBeVVpYngwWkpISFJFWmxJVFcxMlVVZkpfa3hQUlEwVmo2VnlxRXV3NEhzalRTMllYaHBGaUo5TE5qUXFEN1pLMG4yWHFMYXhQcWlxNVVGOWdnLUNoelk4ei1IZGJKRmljc21aTXpQbUZOWTd1dGdlQVdyS0xMUVhRSktVc1pBQUNoelJEb0pRMTROOVBBZERwRGRrSU1qVlU5RUkwMQ?oc=5) (as of `Thu, 26 Nov 2026 08:00:00 GMT`)
