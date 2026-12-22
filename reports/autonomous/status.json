@@ -1,25 +1,23 @@
 {
   "status": "PARTIAL",
   "outcome_counts": {
-    "COMPLETE": 5,
-    "PARTIAL": 1,
+    "COMPLETE": 0,
+    "PARTIAL": 5,
     "FAILED": 0
   },
   "outcomes_by_symbol": {
-    "COMPLETE": [
-      "AAPL",
-      "MSFT",
-      "NVDA",
-      "AMZN",
-      "GOOGL"
-    ],
+    "COMPLETE": [],
     "PARTIAL": [
-      "SPY"
+      "RELIANCE",
+      "TCS",
+      "HDFCBANK",
+      "INFY",
+      "ICICIBANK"
     ],
     "FAILED": []
   },
-  "market": "US",
-  "market_session_date": "2026-12-21",
-  "completed_at": "2026-12-22T03:28:28.206166+00:00",
-  "mission_id": "20261222T032813Z-US"
+  "market": "IN",
+  "market_session_date": "2026-12-22",
+  "completed_at": "2026-12-22T17:52:55.289094+00:00",
+  "mission_id": "20261222T175241Z-IN"
 }
